@@ -253,7 +253,10 @@ def features(f: pd.DataFrame, t: int, st: dict, bench_side: float = 0.0, bench_r
 def trend_ok(st: dict, r: pd.Series | dict) -> bool:
     """Harter Trendfilter (Framework v3): nur mit dem übergeordneten EMA-Trend handeln."""
     tc = trend_class(r)
-    return (st["setup"] == "long" and tc == "auf") or (st["setup"] == "short" and tc == "ab")
+    # v3.3 (01.12.2026): Longs auch im Seitwärtsmarkt. Backtest: Long „seitwärts“ 58,0 % Ziel 1 vor Stop
+    # (in der Zone 60 %, Test 12 M 57 %) = gleich gut wie Long im Aufwärtstrend (58,0 %). Long im Abwärtstrend
+    # nur 51,5 % → bleibt ausgeschlossen. Shorts bleiben auf den Abwärtstrend beschränkt (seitwärts 50 %).
+    return (st["setup"] == "long" and tc in ("auf", "seitwärts")) or (st["setup"] == "short" and tc == "ab")
 
 
 def bench_ret_series(bench: pd.DataFrame | None, index: pd.Index) -> pd.Series:

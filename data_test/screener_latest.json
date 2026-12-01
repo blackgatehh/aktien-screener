@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-20 14:56",
+ "generated_utc": "2026-12-01 17:00",
  "version": "screener-v3 / framework v3.0",
  "universe_size": 4,
  "analysed": 4,
@@ -88,14 +88,14 @@
    "ema200": 63.366,
    "stack": -2.0,
    "trend": "seitwärts",
-   "trend_ok": false,
+   "trend_ok": true,
    "ema_text": "50 > 20 > 200 > 13 > 5",
    "x5_13": -42.0,
    "x20_50": -22.0,
    "x50_200": 107.0,
    "p_win": 0.0002,
    "p_avg3": 0.0002,
-   "days_valid": 0,
+   "days_valid": 10,
    "setup_key": "long|2026-05-20",
    "retrace_pct": 60.1887,
    "zone_dist_pct": 0.0
