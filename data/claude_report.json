@@ -2,7 +2,7 @@
  "date": "04.12.2026",
  "market_line": "USA Risk-on (S&P 7.406 über SMA 200) · DE Risk-on (DAX 25.801) · Europa Risk-on · VIX 18,5 · Schluss 03.12.",
  "base_rate": 49.6,
- "summary": "Einstieg jetzt: Genuine Parts, Deutsche Bank, Northern Trust, Amcor, Prudential (alle Long). Limit am Zonenrand: Paychex (Long). Alle Shorts ohne zwei News-Faktoren → beobachten. Fraport-Short: Stop nachziehen.",
+ "summary": "Einstieg jetzt: Genuine Parts, Deutsche Bank, Northern Trust, Amcor, Prudential (alle Long). Limit am Zonenrand: Paychex (Long). Alle Shorts ohne zwei News-Faktoren → beobachten. Fraport-Short am 1.12. per Stop auf Einstand geschlossen.",
  "removed": [
   {
    "name": "Raymond James Financial",
@@ -23,6 +23,10 @@
   {
    "name": "L3Harris Technologies",
    "reason": "Kurs durch die Zone Richtung Stop"
+  },
+  {
+   "name": "Fraport AG (Short)",
+   "reason": "Rest am 1.12. per Stop 0,79 € auf Einstand geschlossen"
   }
  ],
  "picks": [
@@ -305,34 +309,6 @@
    "comment": "Chart 47 % · 4 Chartgründe · 0 News-Faktoren · Short ohne News-Rückenwind; Kurs 1 % unter der Zone",
    "risks": "Starke Zahlen/Prognose im Nov.",
    "news": "Nur Ex-Dividende 3.12.; 4-Wochen-Tief, aber keine Short-News"
-  },
-  {
-   "rank": 11,
-   "ticker": "FRA.DE",
-   "name": "Fraport AG",
-   "isin": "DE0005773303",
-   "wkn": "577330",
-   "setup": "short",
-   "category": "Offene Position",
-   "probability": null,
-   "confidence": null,
-   "status_report": "offen",
-   "in_report_since": "2026-11-18",
-   "ema_text": "Schluss 3.12. 65,95 € unter EMA 20 (66,18) und EMA 200 (66,91), über EMA 50 (65,13); EMA 5 kreuzt unter 13, Bear-Engulfing",
-   "trend": "seitwärts",
-   "close": 65.95,
-   "currency": "EUR",
-   "zone_lo": 66.68,
-   "zone_hi": 69.01,
-   "stop": 67.6,
-   "t1": 64.7,
-   "t2": 63.0,
-   "crv": null,
-   "weeks": "Zeit-Stop 9.12.",
-   "instrument": "GS Turbo DE000GN063Q2",
-   "comment": "Rest 316 Stk · Schein ca. 0,91 € (Einstand 0,79) · Stop auf ca. 0,75 € (Aktie 67,60 = 1 ATR) nachziehen, Ziel-Limit 1,22 € (Aktie 63,00) im Markt",
-   "risks": "Jefferies-Abstufung auf Hold (2.12.), Aktie pendelt um EMA 20/200",
-   "news": "Keine neue Nachricht seit 2.12."
   }
  ]
 }
