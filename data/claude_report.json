@@ -57,7 +57,7 @@
    "t2": 85.0,
    "crv": 1.8,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Direkt (Stop 5,1 %) · KO ≤ 69,38 €, Hebel ca. 9, Größe so, dass Stop ≤ 1 % Depot",
+   "instrument": "Direkt · KO ≤ 69,38 €, ≤ 9x",
    "comment": "Chart 53 % · 5 Chartgründe · 0 News-Faktoren · Zone trifft EMA 20/50/200, Rücksetzer bis in die Zone, EMA 5 kreuzt 13 nach oben. Ziel 2: keine Zwischenmarke bis zum Hoch 85 €",
    "risks": "Heute (7.12.) Lieferung neuer UniCredit-Aktien an Commerzbank-Aktionäre → möglicher Abgabedruck",
    "news": "9M-Gewinn +16 % auf 9,4 Mrd. €; alle Bedingungen des Commerzbank-Angebots erfüllt, Abwicklung bis 7.12. (ad-hoc-news) · nichts klar dagegen"
@@ -85,7 +85,7 @@
    "t2": 33.87,
    "crv": 3.2,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Direkt (Stop 3,9 %) · KO ≤ 27,01 €, Hebel ca. 9,7, Größe so, dass Stop ≤ 1 % Depot",
+   "instrument": "Direkt · KO ≤ 27,01 €, ≤ 9x",
    "comment": "Chart 52 % · 4 Chartgründe · 1 News-Faktor · Zone trifft EMA 20/50/200, Rücksetzer bis in die Zone. Ziel 2 = Gap-Unterkante 31,78 €",
    "risks": "„Inside Deutsche Bank“-Leak: Datenschutzprüfung läuft; Bankensektor zuletzt schwächster Sektor Europas",
    "news": "RBC bestätigt Outperform, Ziel 40 € (4.12., aktiencheck) · Schwäche am 4.12. sektorweit (Bitcoin/Cyber), keine Firmennachricht"
@@ -113,7 +113,7 @@
    "t2": 533.0,
    "crv": 3.0,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Limit/Alarm bei 485,51 USD · Direkt (Stop ca. 4,8 % ab Zonenrand) · KO ≤ 438,03 USD",
+   "instrument": "Limit 485,51 · KO ≤ 438,03",
    "comment": "Chart 50 % · 4 Chartgründe · 1 News-Faktor · Kurs 1,2 % über der Zone; Zone trifft EMA 20/50/200 + offenes Gap 485–489 USD. Ziel 2 = Gap 501,88 USD",
    "risks": "CEO-Verkauf 1.737 Stk. (10b5-1-Plan, 1.12.); Q3-EPS verfehlt",
    "news": "Morgan Stanley Ziel 480 → 510 USD, Equal Weight (3.12., MarketBeat)"
@@ -141,7 +141,7 @@
    "t2": 49.71,
    "crv": 3.0,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Limit/Alarm bei 45,25 USD · Direkt (Stop ca. 4,8 % ab Zonenrand) · KO ≤ 40,79 USD",
+   "instrument": "Limit 45,25 · KO ≤ 40,79",
    "comment": "Chart 52 % · 4 Chartgründe · 0 News-Faktoren · Kurs 0,3 % über der Zone; Zone trifft EMA 20/50/200, EMA-Fächer aufwärts. Ziel 2 = Gap-Schluss 48,03 USD",
    "risks": "Kostendruck in der Verpackung; Ziel 1 nur ca. +2 %",
    "news": "Citi-Konferenz 1.12.: Integration Berry „on track“ (Investing.com) – neutral"
