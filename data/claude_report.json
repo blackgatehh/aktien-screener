@@ -53,7 +53,7 @@
    "t2": 43.66,
    "crv": 2.9,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Direktinvestment (Stop 5,5 %); alternativ Long-KO ≤ 32,46 €, Hebel ca. 7",
+   "instrument": "Direkt (Stop 5,5 %) o. KO ≤ 32,46",
    "comment": "5 Chartgründe (Zone = EMA 20/50/200, EMA 5 über 13) + 2 News: BofA hebt Kursziel (01.12.), 68-MW-Auftrag Deinste (07.12.). Ziel 2 41,20 (Fib 23,6 %), Ziel 3 43,66.",
    "risks": "Seitwärtstrend, ATR 4,2 %; Windbranche zinssensibel",
    "news": "BofA Kursziel rauf 01.12.; Auftrag 68 MW 07.12.; Konsens ca. 52 €"
@@ -81,7 +81,7 @@
    "t2": 24.53,
    "crv": 3.8,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Short-KO, Schwelle ≥ 29,19 € (bei max. 10x ca. 30,1 €); Schein vor Kauf prüfen",
+   "instrument": "Short-KO ≥ 29,19 €, max. 10x",
    "comment": "5 Chartgründe (Zone = EMA 20/50/200, Gap) + 2 News: Goldman auf Neutral, Ziel 36→30 (07.12.); Deutsche Bank Ziel 40→35 (26.11.). Ziel 2 25,40 (Gap), Ziel 3 24,53.",
    "risks": "Laufender Aktienrückkauf stützt; Fusionsfantasie T-Mobile US",
    "news": "Goldman Neutral 07.12.; DB Ziel 35 € 26.11."
@@ -109,7 +109,7 @@
    "t2": 49.71,
    "crv": 3.0,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Direktinvestment (Stop 3,7 %)",
+   "instrument": "Direktinvestment",
    "comment": "4 Chartgründe (Zone = EMA 20/50/200, EMA-Fächer aufwärts), keine News dagegen. Ziel 2 48,03 (Gap-Schluss), Ziel 3 49,71.",
    "risks": "Gap 46,46–48,03 als Widerstand",
    "news": "Refinanzierung für Anleihefälligkeiten (8-K Dez.) – neutral"
@@ -137,7 +137,7 @@
    "t2": 172.29,
    "crv": 1.9,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Limit 161,16 $ (Zonenrand); Direktinvestment (Stop 4,1 %)",
+   "instrument": "Limit 161,16 $ · Direkt",
    "comment": "4 Chartgründe + JPMorgan hebt Ziel auf 190 $. Kurs 1,2 % über Zone, Setup nur noch 2 Tage gültig. Ziel 2 = Ziel 3 = 172,29 (keine Marke dazwischen).",
    "risks": "Zone evtl. nicht erreicht",
    "news": "JPMorgan Ziel 190 $"
@@ -165,7 +165,7 @@
    "t2": 40.52,
    "crv": 5.1,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Limit 37,78 € (Zonenrand); Direktinvestment (Stop 1,6 %)",
+   "instrument": "Limit 37,78 € · Direkt",
    "comment": "4 Chartgründe (Zone = EMA 20/50/200, bull. Engulfing), Chart 59 %. Ziel 2 39,23 (Fib 23,6 %), Ziel 3 40,52.",
    "risks": "Frasers 50 %, CEO-Wechsel 01.01.; enger Stop",
    "news": "keine neuen News seit CEO-Wechsel (12.11.)"
