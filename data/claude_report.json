@@ -49,7 +49,7 @@
    "t2": 104.25,
    "crv": 3.0,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Short nur per Knock-out möglich · Confidence 65 < 70 → nach Regel kein Hebel-KO; wenn, dann sehr klein (Stop-Treffer ≤ 0,5 % Depot), KO über 124,70",
+   "instrument": "KO-Short, sehr klein (Conf. < 70) · KO > 124,70",
    "comment": "Chart 45 % · 4 Chartgründe · 2 News-Faktoren. Chart: Zone trifft EMA 20 (116.62); Zone trifft EMA 50 (114.54); Zone trifft EMA 200 (117.59); offenes Gap in der Zone. Ziel 2 106.80 (offenes Gap 106,45–106,80), Ziel 3 104.25.",
    "risks": "Politische Einigung zu Maut/Steuer → Short-Squeeze; Kurs genau an EMA 20/200",
    "news": "Citi stuft auf Neutral ab, Ziel 135→125 € (03.12., Idéal Investisseur); Steuer TEITLD soll laut Haushaltsentwurf 2027 von 4,6 auf 12,2 % steigen, Regierung lehnt Mauterhöhungen ab (12.–14.12., Économie Matin). Gegen: Mehrheit der Analysten weiter Kaufen (JPMorgan Neutral 142 €)"
@@ -77,7 +77,7 @@
    "t2": 61.54,
    "crv": 1.9,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Direkt (Stop 3,3 %) · KO möglich: Schwelle ≤ 53,48 €, max. 10x (kein Schein verifiziert)",
+   "instrument": "Direkt (Stop 3,3 %) · KO ≤ 53,48, max. 10x",
    "comment": "Chart 55 % · 3 Chartgründe · 2 News-Faktoren. Chart: Zone trifft EMA 20 (58.71); Zone trifft EMA 50 (58.40); Rücksetzer unter die EMA 20 bis in die Zone. Ziel 2 60.70 (Mitte bis Ziel 3), Ziel 3 61.54.",
    "risks": "Weiter fallende Gas-/Strompreise; Zweifel an KI-Stromnachfrage",
    "news": "Aufsichtsrätin Gerbaulet kauft am 09./10.12. bei 59,63 und 58,73 € (Goldesel 14.12.); Jefferies Ziel 75→81 €, Buy (14.12.). Rückgang KW50 ohne Firmennews (Ölpreis, KI-Strom-Zweifel)"
@@ -133,7 +133,7 @@
    "t2": 78.88,
    "crv": 2.1,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Direkt (Stop 4,8 %) · KO möglich: Schwelle ≤ 64,15 USD, max. 9,5x (kein Schein verifiziert)",
+   "instrument": "Direkt (Stop 4,8 %) · KO ≤ 64,15, max. 9,5x",
    "comment": "Chart 54 % · 3 Chartgründe · 1 News-Faktoren. Chart: Zone trifft EMA 50 (71.98); Zone trifft EMA 200 (71.00); Rücksetzer unter die EMA 20 bis in die Zone. Ziel 2 76.95 (Mitte bis Ziel 3 (EMA 20 bei 73,69 vor Ziel 1)), Ziel 3 78.88.",
    "risks": "Versicherungsmakler-Sektor unter Preisdruck (fallende Prämien); EMA 20 als Deckel",
    "news": "Im letzten Monat 2 Hochstufungen, keine Abstufung (Stand 11.12., AAII); Konsens Hold"
@@ -161,7 +161,7 @@
    "t2": 687.45,
    "crv": 2.3,
    "weeks": "ca. 1 Wo.",
-   "instrument": "Limit am Zonenrand 638 USD · Direkt (Stop 4,6 % ab Zonenoberkante) · KO möglich: Schwelle ≤ 573,88 USD",
+   "instrument": "Limit 638 · Direkt (Stop 4,6 %) · KO ≤ 573,88",
    "comment": "Chart 55 % · 3 Chartgründe · 0 News-Faktoren (1 dagegen). Chart: Zone trifft EMA 50 (640.59); Zone trifft EMA 200 (623.82); offenes Gap in der Zone. Ziel 2 671.70 (Mitte bis Ziel 3), Ziel 3 687.45.",
    "risks": "Kurs 0,9 % über der Zone – Rücksetzer bleibt evtl. aus; Insiderverkäufe",
    "news": "Insiderverkäufe: EVP Cibik 1,54 Mio. USD (03.12.), Director 2,0 Mio. USD (MarketBeat); Ø-Kursziel ca. 770 USD"
