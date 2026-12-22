@@ -366,6 +366,68 @@ def region_of(indices: str) -> str:
     return "USA"
 
 
+# ------------------------------------------------------------------ Rebound-Radar (ab 22.12.2026)
+REBOUND_LOG = os.path.join(DATA, "rebound_log.csv")
+REBOUND_PROB = 0.49  # Backtest 6 J., 44.000 Signale: Ziel 1 = 1 R vor Stop 48,8 %, Test 50,7 % (claude/aktien-analyse-framework.md)
+
+
+def rebound_radar(res: pd.DataFrame, prices: dict, asof: str, n_max: int = 8) -> list[dict]:
+    """Aufwärtstrend (Kurs > EMA 200, EMA 50 > EMA 200, EMA 200 steigt) + RSI 2 < 10.
+
+    Chart allein ≈ Münzwurf. Der Bericht macht daraus nur mit ≥ 2 News-Faktoren dafür „Einstieg jetzt“;
+    alle Kandidaten werden als Papier-Trades in data/rebound_log.csv protokolliert.
+    """
+    out = []
+    meta = res.set_index("ticker")
+    for t in res["ticker"]:
+        df = prices.get(t)
+        if df is None or len(df) < 260:
+            continue
+        try:
+            f = chart.chart_frame(df)
+        except Exception:  # noqa: BLE001
+            continue
+        r = f.iloc[-1]
+        if not (r["close"] > r["ema200"] and r["ema50"] > r["ema200"] and r["slope200"] > 0 and r["rsi2"] < 10):
+            continue
+        a = float(r["atr"])
+        stop = float(r["low"] - a)
+        risk = float(r["close"]) - stop
+        if risk <= 0 or risk / r["close"] > 0.10:
+            continue
+        hi10 = float(f["high"].iloc[-11:-1].max())
+        m = meta.loc[t]
+        out.append({
+            "ticker": t, "name": m.get("name") or t, "isin": m.get("isin"), "wkn": m.get("wkn"),
+            "currency": m.get("currency"), "date": asof, "close": round(float(r["close"]), 4),
+            "rsi2": round(float(r["rsi2"]), 1), "drop_10d_pct": round((float(r["close"]) / hi10 - 1) * 100, 1),
+            "drop_atr": round((hi10 - float(r["close"])) / a, 1), "ema200": round(float(r["ema200"]), 4),
+            "dist_ema200_pct": round((float(r["close"]) / float(r["ema200"]) - 1) * 100, 1),
+            "stop": round(stop, 4), "risk_pct": round(risk / float(r["close"]) * 100, 1),
+            "t1": round(float(r["close"]) + risk, 4), "t2": round(float(r["close"]) + 2 * risk, 4),
+            "rel_bench_pp": m.get("rel_bench_pp"), "probability": REBOUND_PROB,
+            "gap_below_from": m.get("gap_below_from"), "gap_above_from": m.get("gap_above_from"),
+            "earnings_days": m.get("earnings_days"),
+        })
+    # Sortierung: relative Stärke (im Test leicht besser, kein Filter)
+    out.sort(key=lambda x: -(x["rel_bench_pp"] if isinstance(x["rel_bench_pp"], (int, float)) and np.isfinite(x["rel_bench_pp"]) else -999))
+    out = out[:n_max]
+    if out:
+        log = pd.DataFrame(out)[["date", "ticker", "name", "close", "stop", "t1", "t2", "risk_pct", "rsi2", "drop_atr"]]
+        if os.path.exists(REBOUND_LOG):
+            old = pd.read_csv(REBOUND_LOG)
+            log = pd.concat([old[~((old["date"] == asof) & old["ticker"].isin(log["ticker"]))], log])
+        log.to_csv(REBOUND_LOG, index=False)
+    print(f"[rebound] {len(out)} Kandidaten")
+    def clean(v):
+        if isinstance(v, (np.floating, np.integer)):
+            v = float(v)
+        if isinstance(v, float) and not np.isfinite(v):
+            return None
+        return v
+    return [{k: clean(v) for k, v in x.items()} for x in out]
+
+
 # ------------------------------------------------------------------ Hauptlauf
 def run(refresh_fund: bool) -> None:
     os.makedirs(DATA, exist_ok=True)
@@ -445,6 +507,7 @@ def run(refresh_fund: bool) -> None:
     # Top 10 mit Gedächtnis (Framework v3)
     asof = str(res["date"].max())
     top10 = selection.select(res, MODEL, STATE_FILE, asof)
+    top10["rebound_radar"] = rebound_radar(res, prices, asof)
     top10["generated_utc"] = now.strftime("%Y-%m-%d %H:%M")
     top10["market"] = regime
     with open(os.path.join(DATA, "top10.json"), "w", encoding="utf-8") as fh:
