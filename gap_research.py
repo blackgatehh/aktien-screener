@@ -221,12 +221,17 @@ if __name__ == "__main__":
             "aktie_n_gaps": int(st["n"]), "aktie_zu20_pct": st["zu20_alle"], "aktie_zu250_pct": st["zu250_alle"],
             "aktie_zu20_lern": st["zu20_lern"], "aktie_zu20_test": st["zu20_test"],
             "alle_zu20_wenn_offen_seit_k_pct": rate(ref[f"open{k}_fill20"]),
+            "volumen_gap_tag": round(r["vol_ratio"], 2) if np.isfinite(r["vol_ratio"]) else None,
+            # Einzige Nische mit positiver Erwartung in Lern UND Test (22.12.2026): Gap darüber, normales Volumen,
+            # ≥ 20 Tage offen, 1–2 ATR entfernt → 69 % / 68 % Treffer, +0,21 R. Papier-Phase.
+            "nische_long": bool(r["dir"] == "unten" and np.isfinite(r["vol_ratio"]) and r["vol_ratio"] < 1.5
+                                and age >= 20 and 1 <= abs(c_last - r["level"]) / a <= 2),
         })
     cg = pd.DataFrame(cur_rows)
     if len(cg):
         cg = cg.sort_values(["aktie_zu20_pct", "abstand_atr"], ascending=[False, True])
         cg.to_csv(os.path.join(DATA, "gaps_current.csv"), index=False)
-        watch = cg[(cg["aktie_n_gaps"] >= 20) & (cg["abstand_atr"] <= 3)].head(25)
+        watch = pd.concat([cg[cg["nische_long"]], cg[~cg["nische_long"] & (cg["aktie_n_gaps"] >= 20) & (cg["abstand_atr"] <= 3)]]).head(30)
         with open(os.path.join(DATA, "gaps_watch.json"), "w", encoding="utf-8") as fh:
             json.dump({"generated": pd.Timestamp.today().strftime("%Y-%m-%d"),
                        "hinweis": "Forschungsliste, noch kein Signal. Siehe data/gap_research.md.",
@@ -276,7 +281,9 @@ if __name__ == "__main__":
     L += ["Höchste Schließquoten 20 T gesamt (≥ 40 Gaps):", "",
           ps[ps["n"] >= 40].sort_values("zu20_alle", ascending=False).head(30).to_markdown(), "",
           "## 5. Aktuell offene Gaps (nächste zuerst, Aktien mit hoher Quote oben)", "",
-          cg.head(40).to_markdown(index=False) if len(cg) else "keine", ""]
+          cg.head(40).to_markdown(index=False) if len(cg) else "keine", "",
+          "Davon in der Long-Nische (Gap darüber, normales Volumen, ≥ 20 T offen, 1–2 ATR):", "",
+          cg[cg["nische_long"]].to_markdown(index=False) if len(cg) and cg["nische_long"].any() else "keine", ""]
     with open(os.path.join(DATA, "gap_research.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")
     print("\n".join(L[:60]))
