@@ -1,4 +1,7 @@
-"""Aktien-Universum: DAX, MDAX, Euro Stoxx 50, Nasdaq-100, S&P 500.
+"""Aktien-Universum: DAX, MDAX, Euro Stoxx 50, AEX, SMI, FTSE 100, Nasdaq-100, S&P 500.
+
+Seit 22.12.2026 mit AEX, SMI und FTSE 100: Große europäische Werte außerhalb der Eurozone bzw.
+mit Sitz in UK (z. B. Shell, Unilever, AstraZeneca, Nestlé) fehlten vorher komplett.
 
 Lädt die aktuellen Indexmitglieder von Wikipedia. Schlägt das fehl, wird
 die zuletzt erfolgreich geladene Liste (data/universe.csv) bzw. die
@@ -24,12 +27,32 @@ SEED = {
                     "TTE.PA", "SAN.PA", "AI.PA", "SU.PA", "BNP.PA", "CS.PA", "DG.PA", "EL.PA", "SAF.PA", "AIR.PA",
                     "BN.PA", "RI.PA", "SGO.PA", "ITX.MC", "IBE.MC", "SAN.MC", "BBVA.MC", "ENEL.MI", "ENI.MI",
                     "ISP.MI", "UCG.MI", "RACE.MI", "STLAM.MI", "NOKIA.HE", "NDA-FI.HE", "ABI.BR"],
+    "AEX": ["ADYEN.AS", "AD.AS", "AKZA.AS", "ASM.AS", "ASML.AS", "ASRNL.AS", "BESI.AS", "EXO.AS", "HEIA.AS",
+            "IMCD.AS", "INGA.AS", "KPN.AS", "NN.AS", "PHIA.AS", "PRX.AS", "RAND.AS", "REN.AS", "SHELL.AS", "UMG.AS",
+            "UNA.AS", "WKL.AS", "ABN.AS", "INPST.AS", "AGN.AS"],
+    "SMI": ["NESN.SW", "NOVN.SW", "ROG.SW", "UBSG.SW", "ZURN.SW", "ABBN.SW", "CFR.SW", "LONN.SW", "SIKA.SW",
+            "GIVN.SW", "ALC.SW", "HOLN.SW", "SREN.SW", "PGHN.SW", "SCMN.SW", "SLHN.SW", "GEBN.SW", "KNIN.SW",
+            "LOGN.SW", "SOON.SW"],
+    "FTSE100": ["AZN.L", "HSBA.L", "BP.L", "GSK.L", "RIO.L", "LSEG.L", "DGE.L", "BATS.L", "GLEN.L", "NG.L",
+                "BARC.L", "LLOY.L", "RR.L", "BA.L", "CPG.L", "PRU.L", "AAL.L", "TSCO.L", "VOD.L", "NWG.L", "EXPN.L",
+                "HLN.L", "ANTO.L", "SSE.L", "STAN.L", "IMB.L", "III.L", "AHT.L", "BT-A.L", "LGEN.L", "AV.L", "IHG.L",
+                "SGE.L", "BRBY.L", "JD.L", "KGF.L", "MNG.L", "NXT.L", "PSN.L", "RKT.L", "SMIN.L", "SN.L", "SVT.L",
+                "UU.L", "WPP.L", "ADM.L", "ABF.L", "AUTO.L", "BNZL.L", "BKG.L", "CCH.L", "CNA.L", "CRDA.L", "DCC.L",
+                "ENT.L", "FRES.L", "HLMA.L", "HIK.L", "HWDN.L", "IAG.L", "ITRK.L", "LAND.L", "BLND.L", "MKS.L",
+                "MNDI.L", "PSON.L", "PHNX.L", "RTO.L", "SBRY.L", "SDR.L", "SGRO.L", "SMT.L", "SPX.L", "STJ.L",
+                "TW.L", "WTB.L", "ICG.L", "INF.L", "BEZ.L", "EZJ.L", "BME.L", "DPLM.L", "HSX.L"],
 }
+
+# Doppelt gelistete Titel: nur die Euro-Linie (Amsterdam) behalten
+DUPLICATES = {"SHEL.L", "ULVR.L", "REL.L"}
 
 INDEX_BENCHMARK = {
     "DAX": "^GDAXI",
     "MDAX": "^MDAXI",
     "EUROSTOXX50": "^STOXX50E",
+    "AEX": "^AEX",
+    "SMI": "^SSMI",
+    "FTSE100": "^FTSE",
     "NASDAQ100": "^NDX",
     "SP500": "^GSPC",
 }
@@ -128,10 +151,46 @@ def fetch_eurostoxx50() -> list[str]:
     raise RuntimeError("Euro Stoxx 50 Tabelle nicht gefunden")
 
 
+def _fetch_suffix(url: str, min_len: int, max_len: int, suffix: str) -> list[str]:
+    """Indexliste mit fester Börsen-Endung (AEX .AS, SMI .SW, FTSE .L)."""
+    for df in _tables(url):
+        col = _pick_col(df, ["ticker", "symbol", "epic"])
+        if col is None or not (min_len <= len(df) <= max_len):
+            continue
+        out = []
+        for s in df[col]:
+            s = _clean(s)
+            if not s or s.lower() == "nan":
+                continue
+            s = s.split(":")[-1].strip().split(" ")[0]
+            if s.endswith(suffix):
+                out.append(s)
+                continue
+            out.append(s.rstrip(".").replace(".", "-") + suffix)
+        if len(out) >= min_len - 3:
+            return out
+    raise RuntimeError(f"Tabelle nicht gefunden: {url}")
+
+
+def fetch_aex() -> list[str]:
+    return _fetch_suffix("https://en.wikipedia.org/wiki/AEX_index", 22, 30, ".AS")
+
+
+def fetch_smi() -> list[str]:
+    return _fetch_suffix("https://en.wikipedia.org/wiki/Swiss_Market_Index", 18, 22, ".SW")
+
+
+def fetch_ftse100() -> list[str]:
+    return _fetch_suffix("https://en.wikipedia.org/wiki/FTSE_100_Index", 95, 105, ".L")
+
+
 FETCHERS = {
     "DAX": fetch_dax,
     "MDAX": fetch_mdax,
     "EUROSTOXX50": fetch_eurostoxx50,
+    "AEX": fetch_aex,
+    "SMI": fetch_smi,
+    "FTSE100": fetch_ftse100,
     "NASDAQ100": fetch_nasdaq100,
     "SP500": fetch_sp500,
 }
@@ -150,10 +209,12 @@ def load_universe(refresh: bool = True) -> pd.DataFrame:
             except Exception as exc:  # noqa: BLE001
                 print(f"[universe] {idx}: Live-Abruf fehlgeschlagen ({exc}), nutze Fallback")
         if not tickers and saved is not None:
-            tickers = saved.loc[saved["indices"].str.contains(idx), "ticker"].tolist()
+            tickers = saved.loc[saved["indices"].str.split("|").apply(lambda v: idx in v), "ticker"].tolist()
         if not tickers and idx in SEED:
             tickers = [t if "." in t else f"{t}.DE" for t in SEED[idx]]
         for t in tickers:
+            if t in DUPLICATES:
+                continue
             members.setdefault(t, set()).add(idx)
     df = pd.DataFrame(
         [{"ticker": t, "indices": "|".join(sorted(v))} for t, v in sorted(members.items())]
@@ -165,7 +226,7 @@ def load_universe(refresh: bool = True) -> pd.DataFrame:
 
 
 def benchmark_for(indices: str) -> str:
-    order = ["MDAX", "DAX", "EUROSTOXX50", "NASDAQ100", "SP500"]
+    order = ["MDAX", "DAX", "EUROSTOXX50", "AEX", "SMI", "FTSE100", "NASDAQ100", "SP500"]
     for idx in order:
         if idx in indices:
             # Nasdaq-Werte, die auch im S&P sind, gegen den S&P 500 messen

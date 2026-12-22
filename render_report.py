@@ -31,7 +31,7 @@ CAT = {  # Hintergrund, Schrift
     "Beobachten": ("#fbf0dc", "#8a5a0b"),
     "Offene Position": ("#ecebe6", "#52514e"),
 }
-SYM = {"USD": "$", "EUR": "€", "GBP": "£", "CHF": "CHF "}
+SYM = {"USD": "$", "EUR": "€", "GBP": "£", "GBp": "p ", "CHF": "CHF "}
 
 
 def money(v: float, cur: str = "") -> str:

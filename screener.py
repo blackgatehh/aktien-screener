@@ -359,9 +359,9 @@ def market_regime(benchmarks: dict[str, pd.DataFrame], vix: pd.DataFrame | None)
 
 
 def region_of(indices: str) -> str:
-    if "DAX" in indices or "MDAX" in indices:
+    if "DAX" in indices.split("|") or "MDAX" in indices.split("|"):
         return "Deutschland"
-    if "EUROSTOXX50" in indices:
+    if any(i in indices for i in ("EUROSTOXX50", "AEX", "SMI", "FTSE100")):
         return "Europa"
     return "USA"
 
