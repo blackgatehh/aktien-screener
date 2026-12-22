@@ -253,6 +253,26 @@ if __name__ == "__main__":
         L += [near100.sort_values("zu250_lern", ascending=False)
               [["n_lern", "zu20_lern", "zu250_lern", "n_test", "zu20_test", "zu250_test", "trade5_test"]].head(40).to_markdown(), "",
               "Deren Test-Gaps als Trade:", "", tt_n100.to_markdown() if len(tt_n100) else "–", ""]
+    # ---------- 6. Nischen: Richtung × Volumen × Abstand, Lern vs. Test (Erwartung mit Verlust = 1 R)
+    def ev(x, k):
+        x = x[x[f"tr{k}"].notna()]
+        if len(x) < 80:
+            return None
+        w = x[f"tr{k}"] == 1
+        return len(x), round(w.mean() * 100, 1), round(x[f"crv{k}"].median(), 2), round((w * x[f"crv{k}"]).mean() - (~w).mean(), 2)
+    nrows = []
+    for k in (1, 5, 20):
+        for d in ("oben", "unten"):
+            for vb in g["volumen"].cat.categories:
+                for lo, hi in ((0, 0.5), (0.5, 1), (1, 2)):
+                    sub = g[(g["dir"] == d) & (g["volumen"] == vb) & (g[f"crv{k}"] >= lo) & (g[f"crv{k}"] < hi)]
+                    a, b = ev(sub[sub["period"] == "lern"], k), ev(sub[sub["period"] == "test"], k)
+                    if a and b:
+                        nrows.append((k, "Short" if d == "oben" else "Long", vb, f"{lo}–{hi}", *a, *b))
+    nich = pd.DataFrame(nrows, columns=["offen seit", "Trade", "Volumen Gap-Tag", "CRV", "n Lern", "Treffer Lern %",
+                                        "CRV Lern", "Erwartung R Lern", "n Test", "Treffer Test %", "CRV Test", "Erwartung R Test"])
+    L += ["## 6. Nischen (Treffer = Gap zu vor Stop 2 ATR in 15 T; Erwartung = Treffer × CRV − Fehlschläge × 1 R)", "",
+          nich.sort_values("Erwartung R Lern", ascending=False).to_markdown(index=False), ""]
     L += ["Höchste Schließquoten 20 T gesamt (≥ 40 Gaps):", "",
           ps[ps["n"] >= 40].sort_values("zu20_alle", ascending=False).head(30).to_markdown(), "",
           "## 5. Aktuell offene Gaps (nächste zuerst, Aktien mit hoher Quote oben)", "",
