@@ -26,11 +26,13 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python research_setups.py "${{ inputs.period || '6y' }}"
+      - run: sed -n '/Einzelfall Shell/,$p' data/research_setups.md
       - name: Ergebnisse speichern
         run: |
           git config user.name "screener-bot"
           git config user.email "screener-bot@users.noreply.github.com"
           git add data/research_setups.md data/research_signals.csv.gz
           git diff --cached --quiet || git commit -m "Setup-Forschung $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git stash -u -q || true
           git pull --rebase -q -X theirs
           git push
