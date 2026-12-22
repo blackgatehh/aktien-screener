@@ -24,7 +24,7 @@ DATA = os.path.join(os.path.dirname(__file__), "data")
 HORIZONS = (15, 30)
 
 
-def signals(t_name: str, df: pd.DataFrame, bench: pd.DataFrame | None) -> list[dict]:
+def signals(t_name: str, df: pd.DataFrame, bench: pd.DataFrame | None, keep_open: bool = False) -> list[dict]:
     f = chart.chart_frame(df)
     o, h, l, c = (f[k].values for k in ("open", "high", "low", "close"))
     v = df["Volume"].values.astype(float)
@@ -42,6 +42,7 @@ def signals(t_name: str, df: pd.DataFrame, bench: pd.DataFrame | None) -> list[d
     out = []
     down = (c < e200) & (e50 < e200) & (sl200 < 0)
     up = (c > e200) & (e50 > e200) & (sl200 > 0)
+    last_dip = -1  # nur das erste Umkehrsignal je Rücksetzer-Tief zählen
     for t in range(260, n - 2):
         if not np.isfinite(a[t]) or a[t] <= 0:
             continue
@@ -71,6 +72,20 @@ def signals(t_name: str, df: pd.DataFrame, bench: pd.DataFrame | None) -> list[d
                 cand.append(("L_breakout", 1, c[t] - 1.5 * a[t]))
             if rsi2[t] < 10:
                 cand.append(("L_rsi2_ueberverkauft", 1, l[t] - 1.0 * a[t]))
+        # ---------------- Kurzsturz-Rebound (ab 22.12.2026, Anlass: Shell 15.12. 41,79 € → 22.12. 45,5 €)
+        # Rücksetzer ≥ 2,5 ATR vom 10-Tage-Hoch, Tief in den letzten 1–5 Tagen, heute Umkehr:
+        # Schluss über dem Vortageshoch und über der EMA 5. Stop unter dem Rücksetzer-Tief.
+        hi10 = h[t - 10:t].max()
+        lo_idx = t - 5 + int(np.argmin(l[t - 5:t + 1]))
+        dip_lo = l[lo_idx]
+        dd_atr = (hi10 - dip_lo) / a[t]
+        if dd_atr >= 2.5 and lo_idx < t and lo_idx != last_dip and c[t] > h[t - 1] and c[t] > e5[t] and c[t] > o[t]:
+            stop = dip_lo - 0.5 * a[t]
+            last_dip = lo_idx
+            lage = "auf" if up[t] else ("ab" if down[t] else "seit")
+            cand.append((f"L_dip_rebound_{lage}", 1, stop))
+            if dd_atr >= 4:
+                cand.append((f"L_dip_rebound_stark_{lage}", 1, stop))
         if o[t] > h[t - 1] * 1.04 and c[t] >= (o[t] + h[t - 1]) / 2 and np.isfinite(vavg[t]) and v[t] > 2 * vavg[t]:
             cand.append(("L_gap_up", 1, l[t] - 0.25 * a[t]))
 
@@ -86,7 +101,7 @@ def signals(t_name: str, df: pd.DataFrame, bench: pd.DataFrame | None) -> list[d
                    "rsi2": rsi2[t], "vol_ratio": v[t] / vavg[t] if np.isfinite(vavg[t]) and vavg[t] > 0 else np.nan}
             for H in HORIZONS:
                 end = min(n, t + 1 + H)
-                if end - (t + 1) < H:
+                if end - (t + 1) < H and not keep_open:
                     break
                 mfe, stopped, mx = 0.0, False, 0.0
                 for j in range(t + 1, end):
@@ -153,6 +168,19 @@ if __name__ == "__main__":
                                           labels=["dagegen", "neutral", "eher dafür", "voll dafür"])), "f").to_markdown(), "",
                   "Relative Stärke 6 M in Tradingrichtung (Pp):", "",
                   table(g.assign(r=pd.cut(g["rs126"], [-999, -10, 0, 10, 25, 999])), "r").to_markdown(), ""]
+    # Einzelfall-Check: Shell (Anlass 22.12.2026)
+    sh = prices.get("SHELL.AS")
+    if sh is not None:
+        f = chart.chart_frame(sh).tail(30)
+        lines += ["## Einzelfall Shell (SHELL.AS), letzte 30 Tage", "",
+                  f[["open", "high", "low", "close", "ema5", "ema20", "ema50", "ema200", "atr", "stack"]].round(2).to_markdown(), "",
+                  "Signale Shell (alle Setups, letzte 90 Tage):", ""]
+        sg = pd.DataFrame(signals("SHELL.AS", sh, prices.get("^AEX"), keep_open=True))
+        if len(sg):
+            sg = sg[sg["date"] >= (pd.Timestamp.today() - pd.Timedelta(days=90)).strftime("%Y-%m-%d")]
+        lines += [sg[["date", "setup", "risk_pct", "mfe15", "ret15"]].round(2).to_markdown(index=False)
+                  if len(sg) else "keine Signale", "",
+                  "mfe15 = bestes Ergebnis in R vor dem Stop (bei jungen Signalen: bis heute).", ""]
     with open(os.path.join(DATA, "research_setups.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
     print("\n".join(lines[:12]))
