@@ -1,31 +1,31 @@
 ticker,name,isin,wkn,gap_datum,richtung_gap,trade,gap_kante,kurs,offen_tage,abstand_pct,abstand_atr,aktie_n_gaps,aktie_zu20_pct,aktie_zu250_pct,aktie_zu20_lern,aktie_zu20_test,alle_zu20_wenn_offen_seit_k_pct
-TTE.PA,TOTALENERGIES,,,2026-12-11,unten,Long (Gap darüber),79.77,79.22,7,0.69,0.38,61,88.3,96.7,92.9,77.8,41.7
-FCIT.L,FCIT.L,,,2026-04-08,oben,Short (Gap darunter),313.4189,337.604,181,-7.16,4.99,22,77.3,100.0,82.4,60.0,13.6
-BAS.DE,BASF SE,,,2026-12-11,unten,Long (Gap darüber),50.61,50.16,7,0.9,0.56,84,75.9,94.0,74.2,81.0,41.7
+TTE.PA,TOTALENERGIES,,,2026-12-11,unten,Long (Gap darüber),79.77,79.18,7,0.75,0.41,61,88.3,96.7,92.9,77.8,41.7
+FCIT.L,FCIT.L,,,2026-04-08,oben,Short (Gap darunter),313.4189,337.8,181,-7.22,5.03,22,77.3,100.0,82.4,60.0,13.6
+BAS.DE,BASF SE,,,2026-12-11,unten,Long (Gap darüber),50.61,50.05,7,1.12,0.69,84,75.9,94.0,74.2,81.0,41.7
 RDC.DE,Redcare Pharmacy N.V.,,,2026-03-31,oben,Short (Gap darunter),33.26,62.0,187,-46.35,11.46,37,75.7,88.9,66.7,80.0,13.6
 DDOG,"Datadog, Inc.",,,2026-11-04,unten,Long (Gap darüber),211.65,204.14,32,3.68,0.59,65,75.0,95.0,83.3,74.1,25.2
-DTG.DE,Daimler Truck Holding AG,,,2026-12-21,oben,Short (Gap darunter),44.23,47.12,1,-6.13,2.73,25,75.0,100.0,,75.0,55.5
+DTG.DE,Daimler Truck Holding AG,,,2026-12-21,oben,Short (Gap darunter),44.23,47.07,1,-6.03,2.69,25,75.0,100.0,,75.0,55.5
 DDOG,"Datadog, Inc.",,,2026-11-27,oben,Short (Gap darunter),158.65,204.14,16,-22.28,3.6,65,75.0,95.0,83.3,74.1,41.7
 DDOG,"Datadog, Inc.",,,2026-10-30,unten,Long (Gap darüber),260.56,204.14,35,27.64,4.47,65,75.0,95.0,83.3,74.1,25.2
 DDOG,"Datadog, Inc.",,,2026-05-07,oben,Short (Gap darunter),145.69,204.14,157,-28.63,4.63,65,75.0,95.0,83.3,74.1,13.6
 JNJ,Johnson & Johnson,,,2026-06-23,oben,Short (Gap darunter),229.1713,254.43,126,-9.93,4.79,24,75.0,91.3,84.6,63.6,13.6
 DDOG,"Datadog, Inc.",,,2026-04-16,oben,Short (Gap darunter),121.18,204.14,172,-40.64,6.57,65,75.0,95.0,83.3,74.1,13.6
 COIN,"Coinbase Global, Inc.",,,2026-11-16,unten,Long (Gap darüber),125.38,96.83,24,29.48,4.89,75,74.7,91.8,,74.7,25.2
-GLEN.L,GLEN.L,,,2026-01-09,oben,Short (Gap darunter),422.309,476.5,241,-11.37,5.08,87,74.7,93.0,76.6,72.5,13.6
+GLEN.L,GLEN.L,,,2026-01-09,oben,Short (Gap darunter),422.309,476.55,241,-11.38,5.09,87,74.7,93.0,76.6,72.5,13.6
 COIN,"Coinbase Global, Inc.",,,2026-10-30,unten,Long (Gap darüber),157.61,96.83,35,62.77,10.41,75,74.7,91.8,,74.7,25.2
 MET,"MetLife, Inc.",,,2026-04-08,oben,Short (Gap darunter),70.2424,90.48,178,-22.37,7.94,98,74.5,90.7,74.4,75.0,13.6
-ANTO.L,ANTO.L,,,2026-11-27,oben,Short (Gap darunter),2623.0,2878.0,17,-8.86,3.27,133,74.2,93.1,75.3,72.5,41.7
-ENI.MI,ENI,,,2026-07-29,oben,Short (Gap darunter),21.5607,24.48,104,-11.93,5.82,62,74.2,91.8,74.4,73.7,13.6
-ANTO.L,ANTO.L,,,2026-10-15,unten,Long (Gap darüber),3542.0,2878.0,48,23.07,8.51,133,74.2,93.1,75.3,72.5,25.2
+ANTO.L,ANTO.L,,,2026-11-27,oben,Short (Gap darunter),2623.0,2870.0,17,-8.61,3.16,133,74.2,93.1,75.3,72.5,41.7
+ENI.MI,ENI,,,2026-07-29,oben,Short (Gap darunter),21.5607,24.45,104,-11.82,5.76,62,74.2,91.8,74.4,73.7,13.6
+ANTO.L,ANTO.L,,,2026-10-15,unten,Long (Gap darüber),3542.0,2870.0,48,23.41,8.61,133,74.2,93.1,75.3,72.5,25.2
 GEV,GE Vernova Inc.,,,2026-12-17,oben,Short (Gap darunter),769.63,822.17,2,-6.39,1.79,28,74.1,92.3,,74.1,55.5
 GEV,GE Vernova Inc.,,,2026-08-18,unten,Long (Gap darüber),1064.7821,822.17,87,29.51,8.25,28,74.1,92.3,,74.1,13.6
-HEI.DE,Heidelberg Materials AG,,,2026-11-04,oben,Short (Gap darunter),159.8,166.85,34,-4.23,1.45,77,74.0,94.7,73.5,75.0,25.2
-TKA.DE,thyssenkrupp AG,,,2026-12-08,unten,Long (Gap darüber),11.12,10.48,10,6.11,1.51,132,74.0,92.1,76.0,68.6,41.7
-TKA.DE,thyssenkrupp AG,,,2026-04-29,oben,Short (Gap darunter),9.144,10.48,168,-12.75,3.15,132,74.0,92.1,76.0,68.6,13.6
-TKA.DE,thyssenkrupp AG,,,2026-04-08,oben,Short (Gap darunter),7.934,10.48,183,-24.29,6.01,132,74.0,92.1,76.0,68.6,13.6
-TKA.DE,thyssenkrupp AG,,,2026-04-01,oben,Short (Gap darunter),7.478,10.48,186,-28.65,7.08,132,74.0,92.1,76.0,68.6,13.6
-TKA.DE,thyssenkrupp AG,,,2026-10-19,unten,Long (Gap darüber),14.0,10.48,46,33.59,8.3,132,74.0,92.1,76.0,68.6,25.2
-HEI.DE,Heidelberg Materials AG,,,2026-02-04,unten,Long (Gap darüber),228.8248,166.85,226,37.14,12.79,77,74.0,94.7,73.5,75.0,13.6
+HEI.DE,Heidelberg Materials AG,,,2026-11-04,oben,Short (Gap darunter),159.8,166.75,34,-4.17,1.43,77,74.0,94.7,73.5,75.0,25.2
+TKA.DE,thyssenkrupp AG,,,2026-12-08,unten,Long (Gap darüber),11.12,10.465,10,6.26,1.55,132,74.0,92.1,76.0,68.6,41.7
+TKA.DE,thyssenkrupp AG,,,2026-04-29,oben,Short (Gap darunter),9.144,10.465,168,-12.62,3.12,132,74.0,92.1,76.0,68.6,13.6
+TKA.DE,thyssenkrupp AG,,,2026-04-08,oben,Short (Gap darunter),7.934,10.465,183,-24.19,5.97,132,74.0,92.1,76.0,68.6,13.6
+TKA.DE,thyssenkrupp AG,,,2026-04-01,oben,Short (Gap darunter),7.478,10.465,186,-28.54,7.05,132,74.0,92.1,76.0,68.6,13.6
+TKA.DE,thyssenkrupp AG,,,2026-10-19,unten,Long (Gap darüber),14.0,10.465,46,33.78,8.34,132,74.0,92.1,76.0,68.6,25.2
+HEI.DE,Heidelberg Materials AG,,,2026-02-04,unten,Long (Gap darüber),228.8248,166.75,226,37.23,12.81,77,74.0,94.7,73.5,75.0,13.6
 MSCI,MSCI Inc.,,,2026-10-20,oben,Short (Gap darunter),565.3655,637.0,43,-11.25,5.43,46,73.9,95.6,80.0,62.5,25.2
 SNDK,Sandisk Corporation,,,2026-11-27,oben,Short (Gap darunter),73.77,91.85,16,-19.68,2.52,31,73.3,100.0,,73.3,41.7
 SNDK,Sandisk Corporation,,,2026-11-05,unten,Long (Gap darüber),126.75,91.85,31,38.0,4.87,31,73.3,100.0,,73.3,25.2
@@ -38,43 +38,41 @@ FCX,"Freeport-McMoRan, Inc.",,,2026-09-10,unten,Long (Gap darüber),75.6566,51.5
 MLM,"Martin Marietta Materials, Inc.",,,2026-06-29,unten,Long (Gap darüber),609.0289,547.21,122,11.3,4.04,58,72.4,98.2,77.8,53.8,13.6
 ERIE,Erie Indemnity Company,,,2026-10-15,oben,Short (Gap darunter),231.27,256.55,46,-9.85,3.34,18,72.2,88.2,87.5,60.0,25.2
 CF,"CF Industries Holdings, Inc.",,,2026-03-02,oben,Short (Gap darunter),98.6175,110.9,204,-11.08,3.48,108,72.2,89.7,69.0,83.3,13.6
-EVD.DE,CTS Eventim AG & Co. KGaA,,,2026-10-09,oben,Short (Gap darunter),57.2,74.6,52,-23.32,10.55,50,72.0,93.9,81.5,60.9,25.2
-IFX.DE,INFINEON TECHNOLOGIES AG,,,2026-04-08,oben,Short (Gap darunter),39.98,48.645,183,-17.81,5.3,139,71.2,92.0,74.3,63.2,13.6
+EVD.DE,CTS Eventim AG & Co. KGaA,,,2026-10-09,oben,Short (Gap darunter),57.2,74.85,52,-23.58,10.7,50,72.0,93.9,81.5,60.9,25.2
 MS,Morgan Stanley,,,2026-12-17,oben,Short (Gap darunter),161.94,168.4,2,-3.84,1.66,153,71.1,88.2,75.2,57.1,55.5
-KGX.DE,KION GROUP AG,,,2026-02-26,unten,Long (Gap darüber),61.3698,31.43,210,95.26,33.24,69,71.0,89.7,57.1,80.5,13.6
-AIXA.DE,AIXTRON SE,,,2026-12-17,oben,Short (Gap darunter),29.58,30.12,3,-1.79,0.46,129,70.9,92.8,71.3,70.0,55.5
-AIXA.DE,AIXTRON SE,,,2026-12-22,unten,Long (Gap darüber),31.52,30.12,0,4.65,1.19,129,70.9,92.8,71.3,70.0,55.5
+KGX.DE,KION GROUP AG,,,2026-02-26,unten,Long (Gap darüber),61.3698,31.31,210,96.01,33.37,69,71.0,89.7,57.1,80.5,13.6
+AIXA.DE,AIXTRON SE,,,2026-12-17,oben,Short (Gap darunter),29.58,30.11,3,-1.76,0.45,129,70.9,92.8,71.3,70.0,55.5
+AIXA.DE,AIXTRON SE,,,2026-12-22,unten,Long (Gap darüber),31.52,30.11,0,4.68,1.2,129,70.9,92.8,71.3,70.0,55.5
 NXPI,NXP Semiconductors N.V.,,,2026-12-17,oben,Short (Gap darunter),255.74,272.35,2,-6.1,1.45,104,70.9,93.1,68.8,74.4,55.5
 NXPI,NXP Semiconductors N.V.,,,2026-06-23,unten,Long (Gap darüber),312.2746,272.35,126,14.66,3.48,104,70.9,93.1,68.8,74.4,13.6
 NXPI,NXP Semiconductors N.V.,,,2026-04-08,oben,Short (Gap darunter),194.5589,272.35,178,-28.56,6.77,104,70.9,93.1,68.8,74.4,13.6
-AIXA.DE,AIXTRON SE,,,2026-08-18,unten,Long (Gap darüber),41.8,30.12,90,38.78,9.91,129,70.9,92.8,71.3,70.0,13.6
-AIXA.DE,AIXTRON SE,,,2026-06-23,unten,Long (Gap darüber),59.38,30.12,130,97.14,24.83,129,70.9,92.8,71.3,70.0,13.6
+AIXA.DE,AIXTRON SE,,,2026-08-18,unten,Long (Gap darüber),41.8,30.11,90,38.82,9.92,129,70.9,92.8,71.3,70.0,13.6
+AIXA.DE,AIXTRON SE,,,2026-06-23,unten,Long (Gap darüber),59.38,30.11,130,97.21,24.84,129,70.9,92.8,71.3,70.0,13.6
 CFG,"Citizens Financial Group, Inc.",,,2026-12-03,unten,Long (Gap darüber),61.33,54.95,12,11.61,4.73,66,70.8,87.7,73.7,66.7,41.7
 USB,U.S. Bancorp,,,2026-12-03,unten,Long (Gap darüber),58.26,52.62,12,10.72,4.61,69,70.6,85.3,72.7,66.7,41.7
-JUN3.DE,JUNGHEINRICH AG,,,2026-02-26,unten,Long (Gap darüber),34.9653,20.61,210,69.65,32.31,51,70.6,90.0,66.7,75.0,13.6
-WEIR.L,WEIR.L,,,2026-11-27,oben,Short (Gap darunter),2134.0,2338.0,17,-8.73,3.78,85,70.2,93.9,70.3,70.0,41.7
-WEIR.L,WEIR.L,,,2026-11-04,unten,Long (Gap darüber),2602.0,2338.0,34,11.29,4.89,85,70.2,93.9,70.3,70.0,25.2
-WEIR.L,WEIR.L,,,2026-03-04,unten,Long (Gap darüber),3355.4834,2338.0,204,43.52,18.84,85,70.2,93.9,70.3,70.0,13.6
-BP.L,BP.L,,,2026-12-11,unten,Long (Gap darüber),569.1,565.7,7,0.6,0.29,68,70.1,98.5,68.3,73.1,41.7
-UBSG.SW,UBSG.SW,,,2026-05-13,oben,Short (Gap darunter),34.96,37.53,157,-6.85,4.29,144,70.1,90.8,72.4,64.1,13.6
-BP.L,BP.L,,,2026-07-13,oben,Short (Gap darunter),484.3346,565.7,115,-14.38,6.86,68,70.1,98.5,68.3,73.1,13.6
-UBSG.SW,UBSG.SW,,,2026-09-15,unten,Long (Gap darüber),43.29,37.53,70,15.35,9.62,144,70.1,90.8,72.4,64.1,13.6
+JUN3.DE,JUNGHEINRICH AG,,,2026-02-26,unten,Long (Gap darüber),34.9653,20.56,210,70.06,32.42,51,70.6,90.0,66.7,75.0,13.6
+IFX.DE,INFINEON TECHNOLOGIES AG,,,2026-04-08,oben,Short (Gap darunter),39.98,48.515,183,-17.59,5.22,139,70.5,91.3,73.3,63.2,13.6
+WEIR.L,WEIR.L,,,2026-11-27,oben,Short (Gap darunter),2134.0,2338.0,17,-8.73,3.77,85,70.2,93.9,70.3,70.0,41.7
+WEIR.L,WEIR.L,,,2026-11-04,unten,Long (Gap darüber),2602.0,2338.0,34,11.29,4.88,85,70.2,93.9,70.3,70.0,25.2
+WEIR.L,WEIR.L,,,2026-03-04,unten,Long (Gap darüber),3355.4834,2338.0,204,43.52,18.79,85,70.2,93.9,70.3,70.0,13.6
 NUE,Nucor Corporation,,,2026-04-08,oben,Short (Gap darunter),172.8239,265.7,178,-34.96,10.15,97,70.1,92.7,73.8,62.5,13.6
-UBSG.SW,UBSG.SW,,,2026-04-08,oben,Short (Gap darunter),30.9194,37.53,181,-17.61,11.04,144,70.1,90.8,72.4,64.1,13.6
-ZURN.SW,ZURN.SW,,,2026-05-13,oben,Short (Gap darunter),544.6,685.4,157,-20.54,14.64,60,70.0,91.5,72.7,40.0,13.6
+ZURN.SW,ZURN.SW,,,2026-05-13,oben,Short (Gap darunter),544.6,685.2,157,-20.52,14.62,60,70.0,91.5,72.7,40.0,13.6
 COHR,Coherent Corp.,,,2026-11-27,oben,Short (Gap darunter),199.92,284.54,16,-29.74,4.67,144,69.9,90.9,65.7,73.7,41.7
-EDV.L,EDV.L,,,2026-11-27,oben,Short (Gap darunter),3337.0,3545.0,17,-5.87,1.79,190,69.8,93.1,67.5,78.9,41.7
-EDV.L,EDV.L,,,2026-11-12,unten,Long (Gap darüber),4096.0,3545.0,28,15.54,4.74,190,69.8,93.1,67.5,78.9,25.2
+EDV.L,EDV.L,,,2026-11-27,oben,Short (Gap darunter),3337.0,3532.0,17,-5.52,1.67,190,69.8,93.1,67.5,78.9,41.7
+EDV.L,EDV.L,,,2026-11-12,unten,Long (Gap darüber),4096.0,3532.0,28,15.97,4.84,190,69.8,93.1,67.5,78.9,25.2
 OXY,Occidental Petroleum Corporatio,,,2026-12-11,unten,Long (Gap darüber),52.53,50.98,6,3.04,1.51,123,69.7,92.6,70.1,68.6,41.7
 OXY,Occidental Petroleum Corporatio,,,2026-02-19,oben,Short (Gap darunter),46.5334,50.98,211,-8.72,4.34,123,69.7,92.6,70.1,68.6,13.6
 DAL,"Delta Air Lines, Inc.",,,2026-03-17,oben,Short (Gap darunter),60.6276,82.21,193,-26.25,8.37,122,69.7,94.2,71.1,67.4,13.6
-BARC.L,BARC.L,,,2026-12-11,unten,Long (Gap darüber),408.75,403.25,7,1.36,0.61,116,69.6,90.4,68.7,71.9,41.7
-KGF.L,KGF.L,,,2026-09-22,oben,Short (Gap darunter),307.4645,352.162,65,-12.69,6.63,69,69.6,94.1,73.1,58.8,13.6
+BARC.L,BARC.L,,,2026-12-11,unten,Long (Gap darüber),408.75,402.65,7,1.51,0.67,116,69.6,90.4,68.7,71.9,41.7
+KGF.L,KGF.L,,,2026-09-22,oben,Short (Gap darunter),307.4645,352.2,65,-12.7,6.63,69,69.6,94.1,73.1,58.8,13.6
 ALB,Albemarle Corporation,,,2026-11-16,unten,Long (Gap darüber),92.1777,84.24,24,9.42,2.75,141,69.5,90.4,64.8,74.3,25.2
 ALB,Albemarle Corporation,,,2026-09-24,unten,Long (Gap darüber),111.7495,84.24,61,32.66,9.52,141,69.5,90.4,64.8,74.3,13.6
 ALB,Albemarle Corporation,,,2026-09-04,unten,Long (Gap darüber),130.8309,84.24,74,55.31,16.12,141,69.5,90.4,64.8,74.3,13.6
 ALB,Albemarle Corporation,,,2026-06-25,unten,Long (Gap darüber),145.1803,84.24,124,72.34,21.08,141,69.5,90.4,64.8,74.3,13.6
 ALB,Albemarle Corporation,,,2026-05-15,unten,Long (Gap darüber),186.2558,84.24,151,121.1,35.3,141,69.5,90.4,64.8,74.3,13.6
+UBSG.SW,UBSG.SW,,,2026-05-13,oben,Short (Gap darunter),34.96,37.47,157,-6.7,4.18,144,69.4,90.8,71.4,64.1,13.6
+UBSG.SW,UBSG.SW,,,2026-09-15,unten,Long (Gap darüber),43.29,37.47,70,15.53,9.69,144,69.4,90.8,71.4,64.1,13.6
+UBSG.SW,UBSG.SW,,,2026-04-08,oben,Short (Gap darunter),30.9194,37.47,181,-17.48,10.9,144,69.4,90.8,71.4,64.1,13.6
 MU,"Micron Technology, Inc.",,,2026-10-30,unten,Long (Gap darüber),927.24,800.0,35,15.9,2.74,261,69.3,89.4,71.9,65.7,25.2
 MU,"Micron Technology, Inc.",,,2026-10-12,unten,Long (Gap darüber),1016.84,800.0,49,27.11,4.67,261,69.3,89.4,71.9,65.7,25.2
 MU,"Micron Technology, Inc.",,,2026-05-04,oben,Short (Gap darunter),545.7401,800.0,160,-31.78,5.48,261,69.3,89.4,71.9,65.7,13.6
@@ -85,19 +83,18 @@ EOG,"EOG Resources, Inc.",,,2026-12-11,unten,Long (Gap darüber),147.29,143.57,6
 OMC,Omnicom Group Inc.,,,2026-02-19,oben,Short (Gap darunter),67.7337,87.5,211,-22.59,9.47,55,69.1,94.4,73.2,57.1,13.6
 PSX,Phillips 66,,,2026-01-05,oben,Short (Gap darunter),127.2989,248.6,242,-48.79,18.8,55,69.1,92.6,60.7,77.8,13.6
 PFG,Principal Financial Group Inc,,,2026-12-11,unten,Long (Gap darüber),97.96,96.58,6,1.43,0.37,101,69.0,87.0,67.5,76.5,41.7
-BC8.DE,BECHTLE AG,,,2026-02-06,unten,Long (Gap darüber),40.6933,36.02,224,12.97,5.42,58,69.0,87.7,68.4,70.0,13.6
+BC8.DE,BECHTLE AG,,,2026-02-06,unten,Long (Gap darüber),40.6933,35.94,224,13.23,5.51,58,69.0,87.7,68.4,70.0,13.6
 BEN,"Franklin Templeton, Inc.",,,2026-04-08,oben,Short (Gap darunter),23.5117,30.92,178,-23.96,7.84,87,69.0,90.7,70.1,65.0,13.6
-EXPN.L,EXPN.L,,,2026-12-10,unten,Long (Gap darüber),3318.0,3241.0,8,2.38,1.05,33,68.8,90.6,68.2,70.0,41.7
-BMW.DE,BAYERISCHE MOTOREN WERKE AG,,,2026-12-14,oben,Short (Gap darunter),57.4,61.32,6,-6.39,2.72,94,68.8,86.8,69.1,68.0,41.7
-BMW.DE,BAYERISCHE MOTOREN WERKE AG,,,2026-06-17,unten,Long (Gap darüber),66.84,61.32,134,9.0,3.83,94,68.8,86.8,69.1,68.0,13.6
-BMW.DE,BAYERISCHE MOTOREN WERKE AG,,,2026-03-02,unten,Long (Gap darüber),83.3722,61.32,208,35.96,15.28,94,68.8,86.8,69.1,68.0,13.6
-KEY,KeyCorp,,,2026-12-03,unten,Long (Gap darüber),19.92,17.98,12,10.79,4.37,84,68.7,89.2,70.2,65.4,41.7
-TEG.DE,TAG Immobilien AG,,,2026-07-08,unten,Long (Gap darüber),14.32,12.17,119,17.67,7.32,35,68.6,94.1,68.8,68.4,13.6
-MT.AS,MT.AS,,,2026-12-21,oben,Short (Gap darunter),53.54,56.44,1,-5.14,1.94,166,68.5,91.4,70.2,64.7,55.5
-MT.AS,MT.AS,,,2026-05-06,oben,Short (Gap darunter),49.2286,56.44,164,-12.78,4.84,166,68.5,91.4,70.2,64.7,13.6
-MT.AS,MT.AS,,,2026-04-01,oben,Short (Gap darunter),43.7179,56.44,186,-22.54,8.53,166,68.5,91.4,70.2,64.7,13.6
-MT.AS,MT.AS,,,2026-01-07,oben,Short (Gap darunter),39.4304,56.44,246,-30.14,11.4,166,68.5,91.4,70.2,64.7,13.6
-BAB.L,BAB.L,,,2026-11-19,oben,Short (Gap darunter),1002.4726,1234.5,23,-18.8,6.88,38,68.4,89.2,71.9,50.0,25.2
+EXPN.L,EXPN.L,,,2026-12-10,unten,Long (Gap darüber),3318.0,3238.0,8,2.47,1.09,33,68.8,90.6,68.2,70.0,41.7
+BP.L,BP.L,,,2026-12-11,unten,Long (Gap darüber),569.1,566.0,7,0.55,0.26,68,68.7,98.5,68.3,69.2,41.7
+KEY,KeyCorp,,,2026-12-03,unten,Long (Gap darüber),19.92,17.98,12,10.79,4.37,84,68.7,88.0,70.2,65.4,41.7
+BP.L,BP.L,,,2026-07-13,oben,Short (Gap darunter),484.3346,566.0,115,-14.43,6.86,68,68.7,98.5,68.3,69.2,13.6
+TEG.DE,TAG Immobilien AG,,,2026-07-08,unten,Long (Gap darüber),14.32,12.16,119,17.76,7.36,35,68.6,94.1,68.8,68.4,13.6
+MT.AS,MT.AS,,,2026-12-21,oben,Short (Gap darunter),53.54,56.32,1,-4.94,1.86,166,68.5,91.4,70.2,64.7,55.5
+MT.AS,MT.AS,,,2026-05-06,oben,Short (Gap darunter),49.2286,56.32,164,-12.59,4.75,166,68.5,91.4,70.2,64.7,13.6
+MT.AS,MT.AS,,,2026-04-01,oben,Short (Gap darunter),43.7179,56.32,186,-22.38,8.45,166,68.5,91.4,70.2,64.7,13.6
+MT.AS,MT.AS,,,2026-01-07,oben,Short (Gap darunter),39.4304,56.32,246,-29.99,11.32,166,68.5,91.4,70.2,64.7,13.6
+BAB.L,BAB.L,,,2026-11-19,oben,Short (Gap darunter),1002.4726,1234.0,23,-18.76,6.87,38,68.4,89.2,71.9,50.0,25.2
 VRT,"Vertiv Holdings, LLC",,,2026-12-04,unten,Long (Gap darüber),205.27,195.08,11,5.22,1.21,84,68.3,82.7,77.8,67.1,41.7
 VRT,"Vertiv Holdings, LLC",,,2026-12-17,oben,Short (Gap darunter),181.96,195.08,2,-6.73,1.56,84,68.3,82.7,77.8,67.1,55.5
 VRT,"Vertiv Holdings, LLC",,,2026-11-04,unten,Long (Gap darüber),227.8776,195.08,32,16.81,3.9,84,68.3,82.7,77.8,67.1,25.2
@@ -107,67 +104,67 @@ RDDT,"Reddit, Inc.",,,2026-10-30,unten,Long (Gap darüber),126.37,113.44,35,11.4
 RDDT,"Reddit, Inc.",,,2026-10-29,unten,Long (Gap darüber),133.95,113.44,36,18.08,4.33,25,68.0,100.0,,68.0,25.2
 COP,ConocoPhillips,,,2026-07-13,oben,Short (Gap darunter),107.9845,132.37,113,-18.42,8.92,98,68.0,93.8,68.8,66.7,13.6
 RDDT,"Reddit, Inc.",,,2026-01-27,unten,Long (Gap darüber),212.629,113.44,227,87.44,20.94,25,68.0,100.0,,68.0,13.6
-FRES.L,FRES.L,,,2026-11-27,oben,Short (Gap darunter),2212.0,2253.0,17,-1.82,0.51,82,67.9,83.8,59.6,79.4,41.7
+FRES.L,FRES.L,,,2026-11-27,oben,Short (Gap darunter),2212.0,2250.0,17,-1.69,0.47,82,67.9,83.8,59.6,79.4,41.7
 SLB,SLB Limited,,,2026-12-11,unten,Long (Gap darüber),46.52,45.76,6,1.66,0.59,132,67.9,91.5,72.1,51.9,41.7
 SLB,SLB Limited,,,2026-01-05,oben,Short (Gap darunter),39.5501,45.76,242,-13.57,4.81,132,67.9,91.5,72.1,51.9,13.6
-ISP.MI,INTESA SANPAOLO,,,2026-04-08,oben,Short (Gap darunter),5.0879,5.698,183,-10.71,5.56,78,67.9,89.5,72.9,52.6,13.6
-ISP.MI,INTESA SANPAOLO,,,2026-04-01,oben,Short (Gap darunter),4.8291,5.698,186,-15.25,7.92,78,67.9,89.5,72.9,52.6,13.6
-FRES.L,FRES.L,,,2026-05-15,unten,Long (Gap darüber),3657.6116,2253.0,155,62.34,17.37,82,67.9,83.8,59.6,79.4,13.6
+ISP.MI,INTESA SANPAOLO,,,2026-04-08,oben,Short (Gap darunter),5.0879,5.695,183,-10.66,5.53,78,67.9,89.5,72.9,52.6,13.6
+ISP.MI,INTESA SANPAOLO,,,2026-04-01,oben,Short (Gap darunter),4.8291,5.695,186,-15.2,7.89,78,67.9,89.5,72.9,52.6,13.6
+FRES.L,FRES.L,,,2026-05-15,unten,Long (Gap darüber),3657.6116,2250.0,155,62.56,17.41,82,67.9,83.8,59.6,79.4,13.6
 NCLH,Norwegian Cruise Line Holdings,,,2026-03-02,unten,Long (Gap darüber),24.06,19.24,204,25.05,6.88,115,67.8,93.0,66.7,69.1,13.6
+BMW.DE,BAYERISCHE MOTOREN WERKE AG,,,2026-12-14,oben,Short (Gap darunter),57.4,61.04,6,-5.96,2.52,94,67.7,86.8,67.6,68.0,41.7
+BMW.DE,BAYERISCHE MOTOREN WERKE AG,,,2026-06-17,unten,Long (Gap darüber),66.84,61.04,134,9.5,4.02,94,67.7,86.8,67.6,68.0,13.6
 STLD,"Steel Dynamics, Inc.",,,2026-04-08,oben,Short (Gap darunter),178.4371,215.5,178,-17.2,4.8,96,67.7,89.5,69.0,64.0,13.6
 HAL,Halliburton Company,,,2026-06-15,unten,Long (Gap darüber),38.9266,30.06,131,29.5,9.88,127,67.7,89.7,69.0,65.0,13.6
-ZTS,Zoetis Inc.,,,2026-05-07,unten,Long (Gap darüber),109.431,81.68,157,33.98,11.24,31,67.7,86.7,53.8,77.8,13.6
+BMW.DE,BAYERISCHE MOTOREN WERKE AG,,,2026-03-02,unten,Long (Gap darüber),83.3722,61.04,208,36.59,15.48,94,67.7,86.8,67.6,68.0,13.6
 FRA.DE,Fraport AG Ffm.Airport.Ser.AG I,,,2026-03-02,unten,Long (Gap darüber),81.8032,63.4,208,29.03,13.85,68,67.6,92.5,71.1,60.9,13.6
 CCL,Carnival Corporation Ltd.,,,2026-12-18,oben,Short (Gap darunter),29.37,31.09,1,-5.53,1.86,192,67.5,90.5,68.2,66.1,55.5
-BNP.PA,BNP PARIBAS ACT.A,,,2026-04-08,oben,Short (Gap darunter),80.0041,94.04,183,-14.93,8.68,114,67.5,95.6,72.1,53.6,13.6
+BNP.PA,BNP PARIBAS ACT.A,,,2026-04-08,oben,Short (Gap darunter),80.0041,93.93,183,-14.83,8.6,114,67.5,95.6,72.1,53.6,13.6
 CCL,Carnival Corporation Ltd.,,,2026-09-29,oben,Short (Gap darunter),22.5451,31.09,58,-27.48,9.24,192,67.5,90.5,68.2,66.1,25.2
 CVX,Chevron Corporation,,,2026-12-11,unten,Long (Gap darüber),209.68,204.29,6,2.64,1.59,90,67.4,89.8,70.1,59.1,41.7
-INVP.L,INVP.L,,,2026-12-10,unten,Long (Gap darüber),577.3169,557.442,8,3.57,1.78,44,67.4,90.7,67.6,66.7,41.7
-ADYEN.AS,ADYEN,,,2026-10-28,unten,Long (Gap darüber),925.0,847.8,39,9.11,3.83,43,67.4,92.7,66.7,67.6,25.2
+INVP.L,INVP.L,,,2026-12-10,unten,Long (Gap darüber),577.3169,556.5,8,3.74,1.87,44,67.4,90.7,67.6,66.7,41.7
+ADYEN.AS,ADYEN,,,2026-10-28,unten,Long (Gap darüber),925.0,846.5,39,9.27,3.89,43,67.4,92.7,66.7,67.6,25.2
 CVX,Chevron Corporation,,,2026-07-13,oben,Short (Gap darunter),173.4533,204.29,113,-15.09,9.08,90,67.4,89.8,70.1,59.1,13.6
 ABNB,"Airbnb, Inc.",,,2026-06-15,oben,Short (Gap darunter),132.72,185.18,131,-28.33,10.8,43,67.4,100.0,100.0,66.7,13.6
-ADYEN.AS,ADYEN,,,2026-02-12,unten,Long (Gap darüber),1156.2,847.8,220,36.38,15.3,43,67.4,92.7,66.7,67.6,13.6
-BGEO.L,BGEO.L,,,2026-06-12,oben,Short (Gap darunter),10477.748,13798.8135,136,-24.07,7.94,137,67.2,83.1,68.9,20.0,13.6
+ADYEN.AS,ADYEN,,,2026-02-12,unten,Long (Gap darüber),1156.2,846.5,220,36.59,15.36,43,67.4,92.7,66.7,67.6,13.6
+BGEO.L,BGEO.L,,,2026-06-12,oben,Short (Gap darunter),10477.748,13720.0,136,-23.63,7.66,137,67.2,83.1,68.9,20.0,13.6
 AGN.AS,AGN.AS,,,2026-04-01,oben,Short (Gap darunter),5.9374,7.912,186,-24.96,14.67,122,67.2,89.3,68.4,63.0,13.6
 MGM,MGM Resorts International,,,2026-09-24,unten,Long (Gap darüber),37.64,33.13,61,13.61,4.68,143,67.1,89.4,67.0,67.7,13.6
-STAN.L,STAN.L,,,2026-12-11,unten,Long (Gap darüber),1946.0,1884.0,7,3.29,1.53,92,67.0,89.9,69.6,62.9,41.7
+STAN.L,STAN.L,,,2026-12-11,unten,Long (Gap darüber),1946.0,1881.5,7,3.43,1.59,92,67.0,89.9,69.6,62.9,41.7
 WYNN,"Wynn Resorts, Limited",,,2026-12-01,unten,Long (Gap darüber),87.0,81.34,14,6.96,2.47,177,67.0,84.6,66.9,67.6,41.7
 WYNN,"Wynn Resorts, Limited",,,2026-11-02,oben,Short (Gap darunter),75.2582,81.34,34,-7.48,2.66,177,67.0,84.6,66.9,67.6,25.2
-STAN.L,STAN.L,,,2026-04-08,oben,Short (Gap darunter),1603.8521,1884.0,181,-14.87,6.9,92,67.0,89.9,69.6,62.9,13.6
-STAN.L,STAN.L,,,2026-11-17,unten,Long (Gap darüber),2200.0,1884.0,25,16.77,7.79,92,67.0,89.9,69.6,62.9,25.2
+STAN.L,STAN.L,,,2026-04-08,oben,Short (Gap darunter),1603.8521,1881.5,181,-14.76,6.83,92,67.0,89.9,69.6,62.9,13.6
+STAN.L,STAN.L,,,2026-11-17,unten,Long (Gap darüber),2200.0,1881.5,25,16.93,7.84,92,67.0,89.9,69.6,62.9,25.2
 VLO,Valero Energy Corporation,,,2026-03-02,oben,Short (Gap darunter),202.5344,360.98,204,-43.89,14.53,88,67.0,91.9,65.6,70.8,13.6
 VLO,Valero Energy Corporation,,,2026-01-05,oben,Short (Gap darunter),162.6587,360.98,242,-54.94,18.19,88,67.0,91.9,65.6,70.8,13.6
 GLW,Corning Incorporated,,,2026-12-17,oben,Short (Gap darunter),106.39,110.73,2,-3.92,1.02,138,66.9,89.5,61.5,74.1,55.5
 GLW,Corning Incorporated,,,2026-12-04,unten,Long (Gap darüber),116.63,110.73,11,5.33,1.38,138,66.9,89.5,61.5,74.1,41.7
 GLW,Corning Incorporated,,,2026-11-04,unten,Long (Gap darüber),125.0663,110.73,32,12.95,3.36,138,66.9,89.5,61.5,74.1,25.2
-GLW,Corning Incorporated,,,2026-01-15,oben,Short (Gap darunter),90.1104,110.73,234,-18.62,4.83,138,66.9,89.5,61.5,74.1,13.6
+GLW,Corning Incorporated,,,2026-01-15,oben,Short (Gap darunter),90.1105,110.73,234,-18.62,4.83,138,66.9,89.5,61.5,74.1,13.6
 GLW,Corning Incorporated,,,2026-07-01,unten,Long (Gap darüber),249.4434,110.73,120,125.27,32.52,138,66.9,89.5,61.5,74.1,13.6
-SPX.L,SPX.L,,,2026-03-02,unten,Long (Gap darüber),7888.1758,7776.6401,206,1.43,0.93,45,66.7,90.9,67.9,64.7,13.6
-ENR.DE,Siemens Energy AG,,,2026-12-17,oben,Short (Gap darunter),126.34,133.14,3,-5.11,1.72,40,66.7,87.2,100.0,65.8,55.5
+SPX.L,SPX.L,,,2026-03-02,unten,Long (Gap darüber),7888.1758,7790.0,206,1.26,0.82,45,66.7,90.9,67.9,64.7,13.6
+ENR.DE,Siemens Energy AG,,,2026-12-17,oben,Short (Gap darunter),126.34,132.64,3,-4.75,1.58,40,66.7,87.2,100.0,65.8,55.5
 NEE,"NextEra Energy, Inc.",,,2026-05-18,unten,Long (Gap darüber),90.6728,82.23,150,10.27,5.24,27,66.7,92.3,83.3,53.3,13.6
 DASH,"DoorDash, Inc.",,,2026-09-08,unten,Long (Gap darüber),211.18,175.56,73,20.29,5.69,33,66.7,87.5,100.0,64.5,13.6
 BR,"Broadridge Financial Solutions,",,,2026-08-03,oben,Short (Gap darunter),152.9875,192.26,98,-20.43,8.36,39,66.7,86.8,73.3,44.4,13.6
 CSGP,"CoStar Group, Inc.",,,2026-02-03,unten,Long (Gap darüber),61.04,33.13,222,84.24,19.56,54,66.7,86.8,75.9,56.0,13.6
-NDA.DE,Aurubis AG,,,2026-08-06,unten,Long (Gap darüber),189.9,120.9,98,57.07,25.83,66,66.7,93.8,65.7,67.7,13.6
-NEM,Newmont Corporation,,,2026-11-12,unten,Long (Gap darüber),117.8818,106.69,26,10.49,3.3,158,66.5,93.6,64.7,68.5,25.2
-NEM,Newmont Corporation,,,2026-11-10,unten,Long (Gap darüber),124.2551,106.69,28,16.46,5.18,158,66.5,93.6,64.7,68.5,25.2
+NDA.DE,Aurubis AG,,,2026-08-06,unten,Long (Gap darüber),189.9,120.8,98,57.2,25.87,66,66.7,93.8,65.7,67.7,13.6
 FANG,"Diamondback Energy, Inc.",,,2026-12-11,unten,Long (Gap darüber),179.8,171.13,6,5.07,2.03,84,66.3,86.7,62.0,72.7,41.7
-LHA.DE,DEUTSCHE LUFTHANSA AG,,,2026-07-08,unten,Long (Gap darüber),9.89,8.808,119,12.28,6.1,83,66.3,95.1,66.1,66.7,13.6
+LHA.DE,DEUTSCHE LUFTHANSA AG,,,2026-07-08,unten,Long (Gap darüber),9.89,8.8,119,12.39,6.13,83,66.3,95.1,66.1,66.7,13.6
 HPE,Hewlett Packard Enterprise Comp,,,2026-12-17,oben,Short (Gap darunter),44.65,48.46,2,-7.86,1.83,79,66.2,94.5,65.5,66.7,55.5
 HPE,Hewlett Packard Enterprise Comp,,,2026-11-27,oben,Short (Gap darunter),40.6928,48.46,16,-16.03,3.73,79,66.2,94.5,65.5,66.7,41.7
 HPE,Hewlett Packard Enterprise Comp,,,2026-10-30,unten,Long (Gap darüber),58.2195,48.46,35,20.14,4.68,79,66.2,94.5,65.5,66.7,25.2
 HPE,Hewlett Packard Enterprise Comp,,,2026-10-15,unten,Long (Gap darüber),62.3944,48.46,46,28.75,6.69,79,66.2,94.5,65.5,66.7,25.2
 HPE,Hewlett Packard Enterprise Comp,,,2026-05-22,oben,Short (Gap darunter),33.6835,48.46,146,-30.49,7.09,79,66.2,94.5,65.5,66.7,13.6
 HPE,Hewlett Packard Enterprise Comp,,,2026-10-14,unten,Long (Gap darüber),66.8084,48.46,47,37.86,8.81,79,66.2,94.5,65.5,66.7,25.2
+WDC,Western Digital Corporation,,,2026-12-17,oben,Short (Gap darunter),348.88,366.45,2,-4.79,0.94,194,66.1,87.9,63.4,70.0,55.5
+WDC,Western Digital Corporation,,,2026-10-30,unten,Long (Gap darüber),388.1539,366.45,35,5.92,1.16,194,66.1,87.9,63.4,70.0,25.2
 MPWR,"Monolithic Power Systems, Inc.",,,2026-12-17,oben,Short (Gap darunter),1402.1801,1532.54,2,-8.51,1.9,110,66.1,90.8,67.8,64.0,55.5
-WDC,Western Digital Corporation,,,2026-12-17,oben,Short (Gap darunter),348.88,366.45,2,-4.79,0.94,193,66.0,87.8,63.1,70.0,55.5
-WDC,Western Digital Corporation,,,2026-10-30,unten,Long (Gap darüber),388.1539,366.45,35,5.92,1.16,193,66.0,87.8,63.1,70.0,25.2
+WDC,Western Digital Corporation,,,2026-11-27,oben,Short (Gap darunter),272.8151,366.45,16,-25.55,5.0,194,66.1,87.9,63.4,70.0,41.7
+WDC,Western Digital Corporation,,,2026-07-01,unten,Long (Gap darüber),629.7634,366.45,120,71.86,14.06,194,66.1,87.9,63.4,70.0,13.6
 APA,APA Corporation,,,2026-12-11,unten,Long (Gap darüber),43.13,40.82,6,5.66,1.65,151,66.0,88.7,65.0,68.0,41.7
 FLEX,Flex Ltd.,,,2026-12-16,oben,Short (Gap darunter),76.55,87.51,3,-12.52,2.72,95,66.0,88.3,69.0,61.1,55.5
 XYL,Xylem Inc.,,,2026-10-27,unten,Long (Gap darüber),107.51,96.11,38,11.86,4.61,53,66.0,94.0,75.0,56.0,25.2
-WDC,Western Digital Corporation,,,2026-11-27,oben,Short (Gap darunter),272.8151,366.45,16,-25.55,5.0,193,66.0,87.8,63.1,70.0,41.7
 XYL,Xylem Inc.,,,2026-08-18,unten,Long (Gap darüber),116.4847,96.11,87,21.2,8.23,53,66.0,94.0,75.0,56.0,13.6
-WDC,Western Digital Corporation,,,2026-07-01,unten,Long (Gap darüber),629.7634,366.45,120,71.86,14.06,193,66.0,87.8,63.1,70.0,13.6
 XYL,Xylem Inc.,,,2026-02-10,unten,Long (Gap darüber),137.7807,96.11,217,43.36,16.84,53,66.0,94.0,75.0,56.0,13.6
 AMAT,"Applied Materials, Inc.",,,2026-12-17,oben,Short (Gap darunter),309.73,317.75,2,-2.52,0.54,171,65.9,89.7,61.2,70.6,55.5
 DVN,Devon Energy Corporation,,,2026-12-11,unten,Long (Gap darüber),42.561,42.06,6,1.19,0.54,130,65.9,90.6,68.6,60.5,41.7
@@ -181,42 +178,42 @@ DVN,Devon Energy Corporation,,,2026-11-04,unten,Long (Gap darüber),47.1445,42.0
 AMAT,"Applied Materials, Inc.",,,2026-10-30,unten,Long (Gap darüber),409.2734,317.75,35,28.8,6.17,171,65.9,89.7,61.2,70.6,25.2
 AMAT,"Applied Materials, Inc.",,,2026-10-15,unten,Long (Gap darüber),444.8697,317.75,46,40.01,8.58,171,65.9,89.7,61.2,70.6,25.2
 AMAT,"Applied Materials, Inc.",,,2026-10-13,unten,Long (Gap darüber),491.0901,317.75,48,54.55,11.69,171,65.9,89.7,61.2,70.6,25.2
-WAF.DE,Siltronic AG,,,2026-12-17,oben,Short (Gap darunter),48.96,49.34,3,-0.77,0.22,78,65.8,86.7,51.4,78.0,55.5
-WAF.DE,Siltronic AG,,,2026-12-22,unten,Long (Gap darüber),51.3,49.34,0,3.97,1.12,78,65.8,86.7,51.4,78.0,55.5
-NOKIA.HE,Nokia Corporation,,,2026-12-17,oben,Short (Gap darunter),7.212,7.612,3,-5.25,1.71,148,65.8,91.5,66.3,64.3,55.5
-NOKIA.HE,Nokia Corporation,,,2026-10-30,unten,Long (Gap darüber),8.172,7.612,37,7.36,2.39,148,65.8,91.5,66.3,64.3,25.2
-VNA.DE,Vonovia SE,,,2026-09-07,unten,Long (Gap darüber),19.1,17.64,76,8.28,4.0,38,65.8,88.6,55.6,75.0,13.6
-NOKIA.HE,Nokia Corporation,,,2026-11-27,oben,Short (Gap darunter),6.674,7.612,17,-12.32,4.01,148,65.8,91.5,66.3,64.3,41.7
-NOKIA.HE,Nokia Corporation,,,2026-10-13,unten,Long (Gap darüber),8.9733,7.612,50,17.88,5.81,148,65.8,91.5,66.3,64.3,25.2
-NOKIA.HE,Nokia Corporation,,,2026-02-18,oben,Short (Gap darunter),5.9377,7.612,214,-22.0,7.15,148,65.8,91.5,66.3,64.3,13.6
-WAF.DE,Siltronic AG,,,2026-10-15,unten,Long (Gap darüber),71.15,49.34,48,44.2,12.49,78,65.8,86.7,51.4,78.0,25.2
-VNA.DE,Vonovia SE,,,2026-07-08,unten,Long (Gap darüber),22.37,17.64,119,26.81,12.96,38,65.8,88.6,55.6,75.0,13.6
-VNA.DE,Vonovia SE,,,2026-03-19,unten,Long (Gap darüber),23.0034,17.64,195,30.4,14.69,38,65.8,88.6,55.6,75.0,13.6
-NOKIA.HE,Nokia Corporation,,,2026-06-04,unten,Long (Gap darüber),13.9892,7.612,142,83.78,27.24,148,65.8,91.5,66.3,64.3,13.6
+WAF.DE,Siltronic AG,,,2026-12-17,oben,Short (Gap darunter),48.96,49.32,3,-0.73,0.2,78,65.8,86.7,51.4,78.0,55.5
+WAF.DE,Siltronic AG,,,2026-12-22,unten,Long (Gap darüber),51.3,49.32,0,4.01,1.13,78,65.8,86.7,51.4,78.0,55.5
+NOKIA.HE,Nokia Corporation,,,2026-12-17,oben,Short (Gap darunter),7.212,7.588,3,-4.96,1.6,148,65.8,91.5,66.3,64.3,55.5
+NOKIA.HE,Nokia Corporation,,,2026-10-30,unten,Long (Gap darüber),8.172,7.588,37,7.7,2.48,148,65.8,91.5,66.3,64.3,25.2
+NOKIA.HE,Nokia Corporation,,,2026-11-27,oben,Short (Gap darunter),6.674,7.588,17,-12.05,3.88,148,65.8,91.5,66.3,64.3,41.7
+VNA.DE,Vonovia SE,,,2026-09-07,unten,Long (Gap darüber),19.1,17.595,76,8.55,4.12,38,65.8,88.6,55.6,75.0,13.6
+NOKIA.HE,Nokia Corporation,,,2026-10-13,unten,Long (Gap darüber),8.9733,7.588,50,18.26,5.88,148,65.8,91.5,66.3,64.3,25.2
+NOKIA.HE,Nokia Corporation,,,2026-02-18,oben,Short (Gap darunter),5.9377,7.588,214,-21.75,7.01,148,65.8,91.5,66.3,64.3,13.6
+WAF.DE,Siltronic AG,,,2026-10-15,unten,Long (Gap darüber),71.15,49.32,48,44.26,12.42,78,65.8,86.7,51.4,78.0,25.2
+VNA.DE,Vonovia SE,,,2026-07-08,unten,Long (Gap darüber),22.37,17.595,119,27.14,13.08,38,65.8,88.6,55.6,75.0,13.6
+VNA.DE,Vonovia SE,,,2026-03-19,unten,Long (Gap darüber),23.0034,17.595,195,30.74,14.82,38,65.8,88.6,55.6,75.0,13.6
+NOKIA.HE,Nokia Corporation,,,2026-06-04,unten,Long (Gap darüber),13.9892,7.588,142,84.36,27.17,148,65.8,91.5,66.3,64.3,13.6
 ADI,"Analog Devices, Inc.",,,2026-11-24,unten,Long (Gap darüber),370.4523,368.22,18,0.61,0.18,101,65.7,89.8,67.2,63.2,41.7
-PRU.L,PRU.L,,,2026-12-11,unten,Long (Gap darüber),958.8,939.4,7,2.07,1.14,100,65.7,89.9,69.0,61.0,41.7
+PRU.L,PRU.L,,,2026-12-11,unten,Long (Gap darüber),958.8,937.52,7,2.27,1.25,100,65.7,89.9,69.0,61.0,41.7
 ADI,"Analog Devices, Inc.",,,2026-12-17,oben,Short (Gap darunter),342.06,368.22,2,-7.1,2.16,101,65.7,89.8,67.2,63.2,55.5
 AMT,American Tower Corporation (REI,,,2026-12-04,oben,Short (Gap darunter),182.72,199.07,11,-8.21,4.82,36,65.7,91.2,77.8,52.9,41.7
 ADI,"Analog Devices, Inc.",,,2026-06-23,unten,Long (Gap darüber),433.6975,368.22,126,17.78,5.4,101,65.7,89.8,67.2,63.2,13.6
 AMT,American Tower Corporation (REI,,,2026-10-09,oben,Short (Gap darunter),167.42,199.07,50,-15.9,9.33,36,65.7,91.2,77.8,52.9,25.2
-UCG.MI,UNICREDIT,,,2026-05-06,oben,Short (Gap darunter),65.5737,81.13,164,-19.17,9.59,108,65.7,83.0,69.3,57.6,13.6
-UCG.MI,UNICREDIT,,,2026-04-08,oben,Short (Gap darunter),60.1166,81.13,183,-25.9,12.95,108,65.7,83.0,69.3,57.6,13.6
-HLMA.L,HLMA.L,,,2026-06-11,unten,Long (Gap darüber),4549.6769,3554.907,137,27.98,14.15,32,65.6,83.9,80.0,52.9,13.6
+UCG.MI,UNICREDIT,,,2026-05-06,oben,Short (Gap darunter),65.5737,81.01,164,-19.05,9.51,108,65.7,83.0,69.3,57.6,13.6
+UCG.MI,UNICREDIT,,,2026-04-08,oben,Short (Gap darunter),60.1166,81.01,183,-25.79,12.87,108,65.7,83.0,69.3,57.6,13.6
 EZJ.L,EZJ.L,,,2026-07-06,oben,Short (Gap darunter),558.2,695.6,120,-19.75,37.36,90,65.6,91.0,66.7,62.5,13.6
-WCH.DE,Wacker Chemie AG,,,2026-03-10,oben,Short (Gap darunter),65.65,76.2,202,-13.85,5.84,87,65.5,90.6,59.6,76.7,13.6
-STJ.L,STJ.L,,,2026-07-10,unten,Long (Gap darüber),1244.4342,1092.0,116,13.96,6.48,58,65.5,89.3,72.2,54.5,13.6
-STJ.L,STJ.L,,,2026-03-02,unten,Long (Gap darüber),1349.7985,1092.0,206,23.61,10.95,58,65.5,89.3,72.2,54.5,13.6
-WCH.DE,Wacker Chemie AG,,,2026-06-05,unten,Long (Gap darüber),103.5,76.2,142,35.83,15.11,87,65.5,90.6,59.6,76.7,13.6
-PRX.AS,PROSUS,,,2026-11-17,unten,Long (Gap darüber),35.38,33.64,25,5.17,2.49,108,65.4,90.6,73.1,63.0,25.2
+WCH.DE,Wacker Chemie AG,,,2026-03-10,oben,Short (Gap darunter),65.65,76.15,202,-13.79,5.81,87,65.5,90.6,59.6,76.7,13.6
+STJ.L,STJ.L,,,2026-07-10,unten,Long (Gap darüber),1244.4342,1091.5,116,14.01,6.5,58,65.5,89.3,72.2,54.5,13.6
+STJ.L,STJ.L,,,2026-03-02,unten,Long (Gap darüber),1349.7985,1091.5,206,23.66,10.97,58,65.5,89.3,72.2,54.5,13.6
+WCH.DE,Wacker Chemie AG,,,2026-06-05,unten,Long (Gap darüber),103.5,76.15,142,35.92,15.13,87,65.5,90.6,59.6,76.7,13.6
+PRX.AS,PROSUS,,,2026-11-17,unten,Long (Gap darüber),35.38,33.55,25,5.45,2.62,108,65.4,90.6,73.1,63.0,25.2
 IMI.L,IMI.L,,,2026-12-17,oben,Short (Gap darunter),2904.0,3080.0,3,-5.71,3.77,53,65.4,86.5,65.0,66.7,55.5
-DBK.DE,DEUTSCHE BANK AG,,,2026-11-17,unten,Long (Gap darüber),32.905,30.075,25,9.41,4.01,127,65.4,91.3,67.0,61.1,25.2
-PRX.AS,PROSUS,,,2026-11-27,oben,Short (Gap darunter),30.165,33.64,17,-10.33,4.97,108,65.4,90.6,73.1,63.0,41.7
-SMT.L,SMT.L,,,2026-04-01,oben,Short (Gap darunter),1199.4598,1597.5033,184,-24.92,14.33,52,65.4,86.3,66.7,63.6,13.6
+DBK.DE,DEUTSCHE BANK AG,,,2026-11-17,unten,Long (Gap darüber),32.905,30.035,25,9.56,4.07,127,65.4,91.3,67.0,61.1,25.2
+PRX.AS,PROSUS,,,2026-11-27,oben,Short (Gap darunter),30.165,33.55,17,-10.09,4.85,108,65.4,90.6,73.1,63.0,41.7
+IVZ,Invesco Ltd,,,2026-04-08,oben,Short (Gap darunter),22.4304,27.9,178,-19.6,7.11,127,65.4,89.7,67.0,60.6,13.6
+SMT.L,SMT.L,,,2026-04-01,oben,Short (Gap darunter),1199.4598,1597.0,184,-24.89,14.26,52,65.4,86.3,66.7,63.6,13.6
 TXT,Textron Inc.,,,2026-07-28,unten,Long (Gap darüber),95.4723,80.27,102,18.94,8.67,101,65.3,90.0,63.6,70.8,13.6
-G1A.DE,GEA Group AG,,,2026-07-22,oben,Short (Gap darunter),59.4,71.45,109,-16.86,12.83,75,65.3,86.3,66.7,60.0,13.6
-G1A.DE,GEA Group AG,,,2026-06-16,oben,Short (Gap darunter),57.0,71.45,135,-20.22,15.38,75,65.3,86.3,66.7,60.0,13.6
+NEM,Newmont Corporation,,,2026-11-12,unten,Long (Gap darüber),117.8818,106.69,26,10.49,3.3,158,65.2,93.6,62.4,68.5,25.2
+NEM,Newmont Corporation,,,2026-11-10,unten,Long (Gap darüber),124.2551,106.69,28,16.46,5.18,158,65.2,93.6,62.4,68.5,25.2
 STT,State Street Corporation,,,2026-04-08,oben,Short (Gap darunter),130.5452,155.83,178,-16.23,5.66,112,65.2,90.1,60.8,75.8,13.6
-SDLF.L,SDLF.L,,,2026-04-01,oben,Short (Gap darunter),681.5325,866.0,184,-21.3,12.06,46,65.2,95.6,59.1,70.8,13.6
+SDLF.L,SDLF.L,,,2026-04-01,oben,Short (Gap darunter),681.5325,866.5,184,-21.35,12.1,46,65.2,95.6,59.1,70.8,13.6
 LRCX,Lam Research Corporation,,,2026-10-30,unten,Long (Gap darüber),251.0694,191.13,35,31.36,6.52,163,65.0,86.9,57.1,72.1,25.2
 LRCX,Lam Research Corporation,,,2026-10-15,unten,Long (Gap darüber),284.2964,191.13,46,48.75,10.14,163,65.0,86.9,57.1,72.1,25.2
 LRCX,Lam Research Corporation,,,2026-10-13,unten,Long (Gap darüber),307.5193,191.13,48,60.9,12.66,163,65.0,86.9,57.1,72.1,25.2
@@ -231,35 +228,32 @@ ANET,"Arista Networks, Inc.",,,2026-11-30,oben,Short (Gap darunter),175.09,230.6
 ANET,"Arista Networks, Inc.",,,2026-11-27,oben,Short (Gap darunter),165.0,230.67,16,-28.47,6.91,105,64.7,88.1,55.6,69.7,41.7
 SCHW,Charles Schwab Corporation (The,,,2026-08-26,unten,Long (Gap darüber),111.689,94.04,81,18.77,7.85,102,64.7,92.1,67.1,57.7,13.6
 ANET,"Arista Networks, Inc.",,,2026-04-08,oben,Short (Gap darunter),133.7,230.67,178,-42.04,10.2,105,64.7,88.1,55.6,69.7,13.6
-BE,Bloom Energy Corporation,,,2026-12-04,unten,Long (Gap darüber),224.21,210.72,11,6.4,1.14,99,64.6,91.6,51.7,70.1,41.7
-BE,Bloom Energy Corporation,,,2026-12-17,oben,Short (Gap darunter),193.835,210.72,2,-8.01,1.43,99,64.6,91.6,51.7,70.1,55.5
 AMP,"Ameriprise Financial, Inc.",,,2026-04-08,oben,Short (Gap darunter),428.217,472.32,178,-9.34,3.95,113,64.6,89.3,63.5,67.9,13.6
-BE,Bloom Energy Corporation,,,2026-11-30,oben,Short (Gap darunter),163.15,210.72,15,-22.57,4.04,99,64.6,91.6,51.7,70.1,41.7
-IVZ,Invesco Ltd,,,2026-04-08,oben,Short (Gap darunter),22.4304,27.9,178,-19.6,7.11,127,64.6,88.9,66.0,60.6,13.6
-BE,Bloom Energy Corporation,,,2026-01-08,oben,Short (Gap darunter),112.342,210.72,239,-46.69,8.35,99,64.6,91.6,51.7,70.1,13.6
+ZTS,Zoetis Inc.,,,2026-05-07,unten,Long (Gap darüber),109.431,81.68,157,33.98,11.24,31,64.5,86.7,53.8,72.2,13.6
 HOOD,"Robinhood Markets, Inc.",,,2026-11-16,unten,Long (Gap darüber),76.61,75.05,24,2.08,0.43,60,64.4,87.5,,64.4,25.2
 HOOD,"Robinhood Markets, Inc.",,,2026-12-17,oben,Short (Gap darunter),64.98,75.05,2,-13.42,2.81,60,64.4,87.5,,64.4,55.5
-RCL,Royal Caribbean Cruises Ltd.,,,2026-10-27,oben,Short (Gap darunter),286.69,318.11,38,-9.88,2.99,191,64.4,85.7,66.9,56.5,25.2
 HOOD,"Robinhood Markets, Inc.",,,2026-10-30,unten,Long (Gap darüber),88.95,75.05,35,18.52,3.87,60,64.4,87.5,,64.4,25.2
 HOOD,"Robinhood Markets, Inc.",,,2026-10-28,unten,Long (Gap darüber),94.02,75.05,37,25.28,5.29,60,64.4,87.5,,64.4,25.2
 LOW,"Lowe's Companies, Inc.",,,2026-10-15,oben,Short (Gap darunter),187.4821,215.68,46,-13.07,5.37,73,64.4,90.1,62.0,69.6,25.2
-RCL,Royal Caribbean Cruises Ltd.,,,2026-09-29,oben,Short (Gap darunter),249.73,318.11,58,-21.5,6.51,191,64.4,85.7,66.9,56.5,25.2
 LOW,"Lowe's Companies, Inc.",,,2026-02-25,unten,Long (Gap darüber),272.3468,215.68,207,26.27,10.79,73,64.4,90.1,62.0,69.6,13.6
 CCI,Crown Castle Inc.,,,2026-10-09,oben,Short (Gap darunter),68.4299,89.96,50,-23.93,10.4,42,64.3,90.2,69.6,57.9,25.2
-LVS,Las Vegas Sands Corp.,,,2026-04-23,unten,Long (Gap darüber),55.1482,35.58,167,55.0,17.01,159,64.2,89.2,65.6,59.5,13.6
-LVS,Las Vegas Sands Corp.,,,2026-01-29,unten,Long (Gap darüber),59.4631,35.58,225,67.12,20.75,159,64.2,89.2,65.6,59.5,13.6
+CPG.L,CPG.L,,,2026-11-24,oben,Short (Gap darunter),33.85,36.71,20,-7.79,4.02,81,64.2,88.8,66.7,55.6,25.2
 XOM,ExxonMobil Holdings Corporation,,,2026-12-11,unten,Long (Gap darüber),160.04,155.9,6,2.66,1.56,79,64.1,90.8,63.0,66.7,41.7
-DHL.DE,DHL AG,,,2026-12-11,unten,Long (Gap darüber),59.56,57.74,7,3.15,2.01,79,64.1,89.6,59.6,71.0,41.7
+DHL.DE,DHL AG,,,2026-12-11,unten,Long (Gap darüber),59.56,57.76,7,3.12,1.99,79,64.1,89.6,59.6,71.0,41.7
 XOM,ExxonMobil Holdings Corporation,,,2026-07-13,oben,Short (Gap darunter),137.2099,155.9,113,-11.99,7.06,79,64.1,90.8,63.0,66.7,13.6
 XOM,ExxonMobil Holdings Corporation,,,2026-11-04,unten,Long (Gap darüber),176.0885,155.9,32,12.95,7.63,79,64.1,90.8,63.0,66.7,25.2
-DHL.DE,DHL AG,,,2026-05-22,oben,Short (Gap darunter),48.51,57.74,152,-15.99,10.19,79,64.1,89.6,59.6,71.0,13.6
-BOSS.DE,HUGO BOSS AG,,,2026-06-11,oben,Short (Gap darunter),36.67,37.84,138,-3.09,6.91,86,64.0,85.9,70.0,37.5,13.6
-IHG.L,IHG.L,,,2026-04-08,oben,Short (Gap darunter),132.7665,172.35,181,-22.97,10.84,75,64.0,91.9,69.1,50.0,13.6
+DHL.DE,DHL AG,,,2026-05-22,oben,Short (Gap darunter),48.51,57.76,152,-16.01,10.21,79,64.1,89.6,59.6,71.0,13.6
+BOSS.DE,HUGO BOSS AG,,,2026-06-11,oben,Short (Gap darunter),36.67,37.85,138,-3.12,6.97,86,64.0,85.9,70.0,37.5,13.6
+IHG.L,IHG.L,,,2026-04-08,oben,Short (Gap darunter),132.7665,172.55,181,-23.06,10.9,75,64.0,91.9,69.1,50.0,13.6
+G1A.DE,GEA Group AG,,,2026-07-22,oben,Short (Gap darunter),59.4,71.4,109,-16.81,12.78,75,64.0,86.3,65.0,60.0,13.6
+G1A.DE,GEA Group AG,,,2026-06-16,oben,Short (Gap darunter),57.0,71.4,135,-20.17,15.33,75,64.0,86.3,65.0,60.0,13.6
+RCL,Royal Caribbean Cruises Ltd.,,,2026-10-27,oben,Short (Gap darunter),286.69,318.11,38,-9.88,2.99,191,63.9,85.7,66.2,56.5,25.2
 TER,"Teradyne, Inc.",,,2026-10-30,unten,Long (Gap darüber),288.4868,244.31,35,18.08,3.54,147,63.9,90.1,61.6,66.2,25.2
+RCL,Royal Caribbean Cruises Ltd.,,,2026-09-29,oben,Short (Gap darunter),249.73,318.11,58,-21.5,6.51,191,63.9,85.7,66.2,56.5,25.2
 TER,"Teradyne, Inc.",,,2026-10-22,unten,Long (Gap darüber),341.2932,244.31,41,39.7,7.76,147,63.9,90.1,61.6,66.2,25.2
 TER,"Teradyne, Inc.",,,2026-10-15,unten,Long (Gap darüber),354.5148,244.31,46,45.11,8.82,147,63.9,90.1,61.6,66.2,25.2
 TER,"Teradyne, Inc.",,,2026-10-12,unten,Long (Gap darüber),399.0565,244.31,49,63.34,12.39,147,63.9,90.1,61.6,66.2,25.2
-SU.PA,SCHNEIDER ELECTRIC SE,,,2026-10-05,unten,Long (Gap darüber),295.85,230.3,56,28.46,13.62,83,63.9,87.8,61.1,69.0,25.2
+SU.PA,SCHNEIDER ELECTRIC SE,,,2026-10-05,unten,Long (Gap darüber),295.85,230.05,56,28.6,13.67,83,63.9,87.8,61.1,69.0,25.2
 TER,"Teradyne, Inc.",,,2026-10-07,unten,Long (Gap darüber),426.7689,244.31,52,74.68,14.6,147,63.9,90.1,61.6,66.2,25.2
 IBKR,"Interactive Brokers Group, Inc.",,,2026-12-17,oben,Short (Gap darunter),76.6,83.03,2,-7.74,2.56,48,63.8,87.0,53.8,76.2,55.5
 GM,General Motors Company,,,2026-10-27,oben,Short (Gap darunter),76.9199,91.43,38,-15.87,4.9,116,63.8,90.4,62.5,65.9,25.2
@@ -267,43 +261,45 @@ IBKR,"Interactive Brokers Group, Inc.",,,2026-04-08,oben,Short (Gap darunter),68
 LYB,LyondellBasell Industries NV,,,2026-12-11,unten,Long (Gap darüber),50.32,47.3,6,6.38,1.79,92,63.7,92.1,70.0,51.6,41.7
 LYB,LyondellBasell Industries NV,,,2026-05-06,unten,Long (Gap darüber),73.4588,47.3,158,55.3,15.49,92,63.7,92.1,70.0,51.6,13.6
 LYB,LyondellBasell Industries NV,,,2026-04-08,unten,Long (Gap darüber),76.6333,47.3,178,62.02,17.37,92,63.7,92.1,70.0,51.6,13.6
-INGA.AS,ING GROEP N.V.,,,2026-12-11,unten,Long (Gap darüber),27.48,27.02,7,1.7,0.91,127,63.5,89.4,66.3,53.6,41.7
+INGA.AS,ING GROEP N.V.,,,2026-12-11,unten,Long (Gap darüber),27.48,27.0,7,1.78,0.95,127,63.5,89.4,66.3,53.6,41.7
 ON,ON Semiconductor Corporation,,,2026-12-17,oben,Short (Gap darunter),65.47,71.07,2,-7.88,1.92,149,63.5,93.8,64.5,61.8,55.5
 ON,ON Semiconductor Corporation,,,2026-01-02,oben,Short (Gap darunter),54.6,71.07,243,-23.17,5.66,149,63.5,93.8,64.5,61.8,13.6
-INGA.AS,ING GROEP N.V.,,,2026-05-06,oben,Short (Gap darunter),24.0892,27.02,164,-10.85,5.8,127,63.5,89.4,66.3,53.6,13.6
-INGA.AS,ING GROEP N.V.,,,2026-04-08,oben,Short (Gap darunter),22.4009,27.02,183,-17.1,9.15,127,63.5,89.4,66.3,53.6,13.6
-INGA.AS,ING GROEP N.V.,,,2026-04-01,oben,Short (Gap darunter),21.328,27.02,186,-21.07,11.27,127,63.5,89.4,66.3,53.6,13.6
+INGA.AS,ING GROEP N.V.,,,2026-05-06,oben,Short (Gap darunter),24.0892,27.0,164,-10.78,5.76,127,63.5,89.4,66.3,53.6,13.6
+INGA.AS,ING GROEP N.V.,,,2026-04-08,oben,Short (Gap darunter),22.4009,27.0,183,-17.03,9.1,127,63.5,89.4,66.3,53.6,13.6
+INGA.AS,ING GROEP N.V.,,,2026-04-01,oben,Short (Gap darunter),21.328,27.0,186,-21.01,11.22,127,63.5,89.4,66.3,53.6,13.6
+SYF,Synchrony Financial,,,2026-01-12,unten,Long (Gap darüber),85.1041,62.67,237,35.8,12.9,74,63.5,89.0,60.5,67.7,13.6
 ON,ON Semiconductor Corporation,,,2026-06-26,unten,Long (Gap darüber),112.16,71.07,123,57.82,14.11,149,63.5,93.8,64.5,61.8,13.6
-JEN.DE,JENOPTIK AG,,,2026-12-17,oben,Short (Gap darunter),35.98,36.82,3,-2.28,0.71,83,63.4,92.5,62.5,64.7,55.5
-JEN.DE,JENOPTIK AG,,,2026-03-25,oben,Short (Gap darunter),25.3059,36.82,191,-31.27,9.69,83,63.4,92.5,62.5,64.7,13.6
-CON.DE,CONTINENTAL AG,,,2026-05-06,oben,Short (Gap darunter),62.48,77.3,164,-19.17,11.57,93,63.4,86.8,60.0,69.7,13.6
-JEN.DE,JENOPTIK AG,,,2026-01-28,oben,Short (Gap darunter),22.274,36.82,231,-39.51,12.24,83,63.4,92.5,62.5,64.7,13.6
-GBF.DE,Bilfinger SE,,,2026-09-17,unten,Long (Gap darüber),74.0,56.6,68,30.74,13.35,71,63.4,88.6,62.2,65.4,13.6
-EVK.DE,Evonik Industries AG,,,2026-03-27,oben,Short (Gap darunter),14.7931,18.61,189,-20.51,15.27,41,63.4,92.5,72.4,41.7,13.6
-CON.DE,CONTINENTAL AG,,,2026-04-01,oben,Short (Gap darunter),57.6291,77.3,186,-25.45,15.35,93,63.4,86.8,60.0,69.7,13.6
+JEN.DE,JENOPTIK AG,,,2026-12-17,oben,Short (Gap darunter),35.98,36.76,3,-2.12,0.66,83,63.4,92.5,62.5,64.7,55.5
+JEN.DE,JENOPTIK AG,,,2026-03-25,oben,Short (Gap darunter),25.3059,36.76,191,-31.16,9.64,83,63.4,92.5,62.5,64.7,13.6
+CON.DE,CONTINENTAL AG,,,2026-05-06,oben,Short (Gap darunter),62.48,77.14,164,-19.0,11.4,93,63.4,86.8,60.0,69.7,13.6
+JEN.DE,JENOPTIK AG,,,2026-01-28,oben,Short (Gap darunter),22.274,36.76,231,-39.41,12.19,83,63.4,92.5,62.5,64.7,13.6
+GBF.DE,Bilfinger SE,,,2026-09-17,unten,Long (Gap darüber),74.0,56.45,68,31.09,13.39,71,63.4,88.6,62.2,65.4,13.6
+CON.DE,CONTINENTAL AG,,,2026-04-01,oben,Short (Gap darunter),57.6291,77.14,186,-25.29,15.18,93,63.4,86.8,60.0,69.7,13.6
+EVK.DE,Evonik Industries AG,,,2026-03-27,oben,Short (Gap darunter),14.7931,18.63,189,-20.6,15.35,41,63.4,92.5,72.4,41.7,13.6
 NOW,"ServiceNow, Inc.",,,2026-10-29,unten,Long (Gap darüber),148.22,78.59,36,88.6,20.42,82,63.4,91.4,58.8,66.7,25.2
-NDA-FI.HE,Nordea Bank Abp,,,2026-12-11,unten,Long (Gap darüber),16.015,15.82,7,1.23,0.83,80,63.3,92.4,65.7,50.0,41.7
+NDA-FI.HE,Nordea Bank Abp,,,2026-12-11,unten,Long (Gap darüber),16.015,15.795,7,1.39,0.94,80,63.3,92.4,65.7,50.0,41.7
 BAC,Bank of America Corporation,,,2026-12-03,unten,Long (Gap darüber),48.1732,46.9,12,2.71,1.27,148,63.3,84.9,61.5,70.0,41.7
 BAC,Bank of America Corporation,,,2026-10-14,unten,Long (Gap darüber),53.2786,46.9,47,13.6,6.35,148,63.3,84.9,61.5,70.0,25.2
-PAH3.DE,Porsche Automobil Holding SE,,,2026-03-02,unten,Long (Gap darüber),34.0919,24.43,208,39.55,16.7,60,63.3,93.2,59.1,75.0,13.6
+PAH3.DE,Porsche Automobil Holding SE,,,2026-03-02,unten,Long (Gap darüber),34.0919,24.36,208,39.95,16.82,60,63.3,93.2,59.1,75.0,13.6
 KLAC,KLA Corporation,,,2026-12-17,oben,Short (Gap darunter),143.1,147.04,2,-2.68,0.58,126,63.2,89.4,61.3,65.1,55.5
-UMG.AS,UMG.AS,,,2026-07-31,unten,Long (Gap darüber),18.7194,18.075,102,3.57,2.05,19,63.2,94.1,,63.2,13.6
+UMG.AS,UMG.AS,,,2026-07-31,unten,Long (Gap darüber),18.7194,18.09,102,3.48,2.0,19,63.2,94.1,,63.2,13.6
 KLAC,KLA Corporation,,,2026-10-15,unten,Long (Gap darüber),177.1221,147.04,46,20.46,4.46,126,63.2,89.4,61.3,65.1,25.2
 CRM,"Salesforce, Inc.",,,2026-12-03,unten,Long (Gap darüber),190.4639,155.35,12,22.6,5.08,126,63.2,90.2,65.8,59.2,41.7
 KLAC,KLA Corporation,,,2026-10-13,unten,Long (Gap darüber),189.154,147.04,48,28.64,6.25,126,63.2,89.4,61.3,65.1,25.2
-UMG.AS,UMG.AS,,,2026-10-30,oben,Short (Gap darunter),15.95,18.075,37,-11.76,6.75,19,63.2,94.1,,63.2,25.2
+UMG.AS,UMG.AS,,,2026-10-30,oben,Short (Gap darunter),15.95,18.09,37,-11.83,6.79,19,63.2,94.1,,63.2,25.2
 CRM,"Salesforce, Inc.",,,2026-11-17,unten,Long (Gap darüber),212.9706,155.35,23,37.09,8.33,126,63.2,90.2,65.8,59.2,25.2
-DG.PA,VINCI,,,2026-03-02,unten,Long (Gap darüber),135.2886,114.45,208,18.21,11.52,57,63.2,89.3,70.7,43.8,13.6
 CRM,"Salesforce, Inc.",,,2026-10-29,unten,Long (Gap darüber),236.3448,155.35,36,52.14,11.71,126,63.2,90.2,65.8,59.2,25.2
-BBVA.MC,BANCO BILBAO VIZCAYA ARGENTARIA,,,2026-12-11,unten,Long (Gap darüber),21.77,21.39,7,1.78,0.93,85,63.1,93.9,66.7,54.2,41.7
-BBVA.MC,BANCO BILBAO VIZCAYA ARGENTARIA,,,2026-06-12,oben,Short (Gap darunter),19.2083,21.39,137,-10.2,5.35,85,63.1,93.9,66.7,54.2,13.6
-BBVA.MC,BANCO BILBAO VIZCAYA ARGENTARIA,,,2026-05-06,oben,Short (Gap darunter),17.973,21.39,164,-15.97,8.38,85,63.1,93.9,66.7,54.2,13.6
+BBVA.MC,BANCO BILBAO VIZCAYA ARGENTARIA,,,2026-12-11,unten,Long (Gap darüber),21.77,21.37,7,1.87,0.98,85,63.1,93.9,66.7,54.2,41.7
+BBVA.MC,BANCO BILBAO VIZCAYA ARGENTARIA,,,2026-06-12,oben,Short (Gap darunter),19.2083,21.37,137,-10.12,5.3,85,63.1,93.9,66.7,54.2,13.6
+BBVA.MC,BANCO BILBAO VIZCAYA ARGENTARIA,,,2026-05-06,oben,Short (Gap darunter),17.973,21.37,164,-15.9,8.33,85,63.1,93.9,66.7,54.2,13.6
 DE,Deere & Company,,,2026-06-02,oben,Short (Gap darunter),541.8691,627.04,140,-13.58,5.2,81,63.0,88.8,64.6,56.2,13.6
 EQIX,"Equinix, Inc.",,,2026-02-12,oben,Short (Gap darunter),850.7174,1055.02,215,-19.36,8.09,54,63.0,86.8,64.9,58.8,13.6
 CAT,"Caterpillar, Inc.",,,2026-11-04,unten,Long (Gap darüber),617.01,581.44,32,6.12,2.31,143,62.9,88.7,65.7,55.3,25.2
 CAT,"Caterpillar, Inc.",,,2026-10-29,unten,Long (Gap darüber),707.63,581.44,36,21.7,8.21,143,62.9,88.7,65.7,55.3,25.2
-SIE.DE,SIEMENS AG,,,2026-12-11,unten,Long (Gap darüber),264.5,258.7,7,2.24,1.15,95,62.8,92.5,63.9,60.6,41.7
-SIE.DE,SIEMENS AG,,,2026-04-08,oben,Short (Gap darunter),215.55,258.7,183,-16.68,8.52,95,62.8,92.5,63.9,60.6,13.6
+LVS,Las Vegas Sands Corp.,,,2026-04-23,unten,Long (Gap darüber),55.1482,35.58,167,55.0,17.01,159,62.9,88.5,63.9,59.5,13.6
+LVS,Las Vegas Sands Corp.,,,2026-01-29,unten,Long (Gap darüber),59.4631,35.58,225,67.12,20.75,159,62.9,88.5,63.9,59.5,13.6
+SIE.DE,SIEMENS AG,,,2026-12-11,unten,Long (Gap darüber),264.5,258.2,7,2.44,1.24,95,62.8,92.5,63.9,60.6,41.7
+SIE.DE,SIEMENS AG,,,2026-04-08,oben,Short (Gap darunter),215.55,258.2,183,-16.52,8.42,95,62.8,92.5,63.9,60.6,13.6
 MRVL,"Marvell Technology, Inc.",,,2026-12-17,oben,Short (Gap darunter),161.14,174.9,2,-7.87,1.54,162,62.7,89.1,58.5,67.1,55.5
 MRVL,"Marvell Technology, Inc.",,,2026-10-30,unten,Long (Gap darüber),214.56,174.9,35,22.68,4.43,162,62.7,89.1,58.5,67.1,25.2
 MRVL,"Marvell Technology, Inc.",,,2026-04-09,oben,Short (Gap darunter),115.5484,174.9,177,-33.93,6.63,162,62.7,89.1,58.5,67.1,13.6
@@ -311,42 +307,43 @@ XYZ,"Block, Inc.",,,2026-02-27,oben,Short (Gap darunter),54.805,73.52,205,-25.46
 MRVL,"Marvell Technology, Inc.",,,2026-10-29,unten,Long (Gap darüber),246.22,174.9,36,40.78,7.97,162,62.7,89.1,58.5,67.1,25.2
 MRVL,"Marvell Technology, Inc.",,,2026-03-06,oben,Short (Gap darunter),80.1825,174.9,200,-54.16,10.58,162,62.7,89.1,58.5,67.1,13.6
 MRVL,"Marvell Technology, Inc.",,,2026-02-06,oben,Short (Gap darunter),74.7178,174.9,219,-57.28,11.19,162,62.7,89.1,58.5,67.1,13.6
-TUI1.DE,TUI AG,,,2026-12-09,oben,Short (Gap darunter),6.902,7.123,9,-3.1,1.18,124,62.6,92.6,59.3,71.9,41.7
-HSBA.L,HSBA.L,,,2026-12-11,unten,Long (Gap darüber),1242.4,1196.6,7,3.83,2.02,100,62.6,89.9,63.1,61.8,41.7
-TUI1.DE,TUI AG,,,2026-03-02,unten,Long (Gap darüber),7.912,7.123,208,11.08,4.22,124,62.6,92.6,59.3,71.9,13.6
+TUI1.DE,TUI AG,,,2026-12-09,oben,Short (Gap darunter),6.902,7.1,9,-2.79,1.06,124,62.6,92.6,59.3,71.9,41.7
+HSBA.L,HSBA.L,,,2026-12-11,unten,Long (Gap darüber),1242.4,1197.2,7,3.78,2.0,100,62.6,89.9,63.1,61.8,41.7
+TUI1.DE,TUI AG,,,2026-03-02,unten,Long (Gap darüber),7.912,7.1,208,11.44,4.33,124,62.6,92.6,59.3,71.9,13.6
 RF,Regions Financial Corporation,,,2026-12-03,unten,Long (Gap darüber),27.06,24.09,12,12.33,5.21,92,62.6,87.9,61.1,68.4,41.7
 IP,International Paper Company,,,2026-02-23,unten,Long (Gap darüber),44.3783,28.82,209,53.98,11.84,91,62.6,88.9,65.7,54.2,13.6
 CMI,Cummins Inc.,,,2026-10-22,unten,Long (Gap darüber),537.4978,440.11,41,22.13,9.49,112,62.5,90.0,64.4,54.5,25.2
 CMI,Cummins Inc.,,,2026-09-14,unten,Long (Gap darüber),550.4597,440.11,69,25.07,10.76,112,62.5,90.0,64.4,54.5,13.6
+HLMA.L,HLMA.L,,,2026-06-11,unten,Long (Gap darüber),4549.6769,3555.1509,137,27.97,14.14,32,62.5,83.9,73.3,52.9,13.6
 TPR,"Tapestry, Inc.",,,2026-08-13,unten,Long (Gap darüber),151.5001,123.14,90,23.03,6.71,141,62.4,87.9,61.3,64.6,13.6
 PNR,Pentair plc.,,,2026-07-15,unten,Long (Gap darüber),74.746,65.63,111,13.89,5.34,82,62.2,87.3,66.7,50.0,13.6
 PNR,Pentair plc.,,,2026-10-27,oben,Short (Gap darunter),55.86,65.63,38,-14.89,5.73,82,62.2,87.3,66.7,50.0,25.2
-SYF,Synchrony Financial,,,2026-01-12,unten,Long (Gap darüber),85.1041,62.67,237,35.8,12.9,74,62.2,89.0,60.5,64.5,13.6
 PNR,Pentair plc.,,,2026-04-28,unten,Long (Gap darüber),91.2032,65.63,164,38.97,14.99,82,62.2,87.3,66.7,50.0,13.6
-BTRW.L,BTRW.L,,,2026-11-30,unten,Long (Gap darüber),310.2,282.6,16,9.77,3.03,59,62.1,89.7,62.8,60.0,41.7
-TMO,Thermo Fisher Scientific Inc,,,2026-07-23,oben,Short (Gap darunter),528.0357,721.57,105,-26.82,9.68,66,62.1,86.2,65.2,55.0,13.6
+BTRW.L,BTRW.L,,,2026-11-30,unten,Long (Gap darüber),310.2,282.3,16,9.88,3.06,59,62.1,89.7,62.8,60.0,41.7
+TMO,Thermo Fisher Scientific Inc,,,2026-07-23,oben,Short (Gap darunter),528.0356,721.57,105,-26.82,9.68,66,62.1,86.2,65.2,55.0,13.6
 LITE,Lumentum Holdings Inc.,,,2026-12-17,oben,Short (Gap darunter),636.51,688.78,2,-7.59,1.47,100,61.9,87.5,59.4,63.1,55.5
-PCT.L,PCT.L,,,2026-12-17,oben,Short (Gap darunter),555.0,577.5,3,-3.9,1.63,64,61.9,85.0,62.2,61.5,55.5
-PCT.L,PCT.L,,,2026-10-30,unten,Long (Gap darüber),623.5,577.5,37,7.97,3.33,64,61.9,85.0,62.2,61.5,25.2
+PCT.L,PCT.L,,,2026-12-17,oben,Short (Gap darunter),555.0,577.85,3,-3.95,1.65,64,61.9,85.0,62.2,61.5,55.5
+PCT.L,PCT.L,,,2026-10-30,unten,Long (Gap darüber),623.5,577.85,37,7.9,3.3,64,61.9,85.0,62.2,61.5,25.2
 LITE,Lumentum Holdings Inc.,,,2026-11-30,oben,Short (Gap darunter),516.25,688.78,15,-25.05,4.86,100,61.9,87.5,59.4,63.1,41.7
 LITE,Lumentum Holdings Inc.,,,2026-11-27,oben,Short (Gap darunter),479.98,688.78,16,-30.31,5.89,100,61.9,87.5,59.4,63.1,41.7
 LITE,Lumentum Holdings Inc.,,,2026-10-30,unten,Long (Gap darüber),899.38,688.78,35,30.58,5.94,100,61.9,87.5,59.4,63.1,25.2
-PCT.L,PCT.L,,,2026-04-01,oben,Short (Gap darunter),483.5,577.5,184,-16.28,6.8,64,61.9,85.0,62.2,61.5,13.6
-PCT.L,PCT.L,,,2026-10-15,unten,Long (Gap darüber),675.44,577.5,48,16.96,7.09,64,61.9,85.0,62.2,61.5,25.2
-ABI.BR,AB INBEV,,,2026-05-05,oben,Short (Gap darunter),63.3638,70.94,165,-10.68,7.24,551,61.5,75.8,61.9,46.7,13.6
-EVT.DE,Evotec SE,,,2026-07-14,unten,Long (Gap darüber),4.866,2.894,115,68.14,19.55,96,61.5,88.4,65.6,53.1,13.6
-BESI.AS,BESI.AS,,,2026-12-22,unten,Long (Gap darüber),142.35,137.45,0,3.56,1.11,151,61.3,83.6,62.6,58.8,55.5
+PCT.L,PCT.L,,,2026-04-01,oben,Short (Gap darunter),483.5,577.85,184,-16.33,6.83,64,61.9,85.0,62.2,61.5,13.6
+PCT.L,PCT.L,,,2026-10-15,unten,Long (Gap darüber),675.44,577.85,48,16.89,7.06,64,61.9,85.0,62.2,61.5,25.2
+EVT.DE,Evotec SE,,,2026-07-14,unten,Long (Gap darüber),4.866,2.9,115,67.79,19.49,96,61.5,88.4,65.6,53.1,13.6
+DG.PA,VINCI,,,2026-03-02,unten,Long (Gap darüber),135.2886,114.35,208,18.31,11.55,57,61.4,89.3,68.3,43.8,13.6
+BESI.AS,BESI.AS,,,2026-12-22,unten,Long (Gap darüber),142.35,137.3,0,3.68,1.14,151,61.3,83.6,62.6,58.8,55.5
 ROP,"Roper Technologies, Inc.",,,2026-10-22,oben,Short (Gap darunter),398.92,450.68,41,-11.48,4.45,62,61.3,88.3,71.1,35.3,25.2
 HD,"Home Depot, Inc. (The)",,,2026-10-15,oben,Short (Gap darunter),293.677,327.56,46,-10.34,5.21,62,61.3,90.2,58.5,66.7,25.2
 ROP,"Roper Technologies, Inc.",,,2026-10-15,oben,Short (Gap darunter),373.84,450.68,46,-17.05,6.61,62,61.3,88.3,71.1,35.3,25.2
-BESI.AS,BESI.AS,,,2026-10-15,unten,Long (Gap darüber),170.35,137.45,48,23.94,7.43,151,61.3,83.6,62.6,58.8,25.2
-BESI.AS,BESI.AS,,,2026-10-07,unten,Long (Gap darüber),190.1,137.45,54,38.3,11.89,151,61.3,83.6,62.6,58.8,25.2
-BESI.AS,BESI.AS,,,2026-10-06,unten,Long (Gap darüber),200.1,137.45,55,45.58,14.15,151,61.3,83.6,62.6,58.8,25.2
-BESI.AS,BESI.AS,,,2026-07-06,unten,Long (Gap darüber),266.2,137.45,121,93.67,29.08,151,61.3,83.6,62.6,58.8,13.6
+ABI.BR,AB INBEV,,,2026-05-05,oben,Short (Gap darunter),63.3638,70.94,165,-10.68,7.24,551,61.3,75.8,61.9,40.0,13.6
+BESI.AS,BESI.AS,,,2026-10-15,unten,Long (Gap darüber),170.35,137.3,48,24.07,7.46,151,61.3,83.6,62.6,58.8,25.2
+BESI.AS,BESI.AS,,,2026-10-07,unten,Long (Gap darüber),190.1,137.3,54,38.46,11.92,151,61.3,83.6,62.6,58.8,25.2
+BESI.AS,BESI.AS,,,2026-10-06,unten,Long (Gap darüber),200.1,137.3,55,45.74,14.17,151,61.3,83.6,62.6,58.8,25.2
+BESI.AS,BESI.AS,,,2026-07-06,unten,Long (Gap darüber),266.2,137.3,121,93.88,29.09,151,61.3,83.6,62.6,58.8,13.6
 CVNA,Carvana Co.,,,2026-10-29,oben,Short (Gap darunter),60.45,81.05,36,-25.42,7.77,67,61.2,81.8,61.1,61.2,25.2
-ASML.AS,ASML HOLDING,,,2026-12-22,unten,Long (Gap darüber),1292.4,1253.2,0,3.13,0.95,145,61.1,89.5,56.1,67.7,55.5
-ASML.AS,ASML HOLDING,,,2026-10-30,unten,Long (Gap darüber),1466.6,1253.2,37,17.03,5.19,145,61.1,89.5,56.1,67.7,25.2
-SPGI,S&P Global Inc.,,,2026-02-03,unten,Long (Gap darüber),490.8491,465.43,222,5.46,2.61,41,61.0,82.5,66.7,50.0,13.6
+ASML.AS,ASML HOLDING,,,2026-12-22,unten,Long (Gap darüber),1292.4,1251.6,0,3.26,0.99,145,61.1,89.5,56.1,67.7,55.5
+ASML.AS,ASML HOLDING,,,2026-10-30,unten,Long (Gap darüber),1466.6,1251.6,37,17.18,5.23,145,61.1,89.5,56.1,67.7,25.2
+SPGI,S&P Global Inc.,,,2026-02-03,unten,Long (Gap darüber),490.849,465.43,222,5.46,2.61,41,61.0,82.5,66.7,50.0,13.6
 CIEN,Ciena Corporation,,,2026-12-17,oben,Short (Gap darunter),280.5,293.56,2,-4.45,0.82,162,60.9,90.6,59.2,63.8,55.5
 CIEN,Ciena Corporation,,,2026-10-30,unten,Long (Gap darüber),340.01,293.56,35,15.82,2.91,162,60.9,90.6,59.2,63.8,25.2
 GEHC,GE HealthCare Technologies Inc.,,,2026-10-28,oben,Short (Gap darunter),71.803,77.82,37,-7.73,3.17,23,60.9,86.4,,60.9,25.2
@@ -354,18 +351,18 @@ JBL,Jabil Inc.,,,2026-12-16,oben,Short (Gap darunter),242.19,311.46,3,-22.24,6.5
 SWK,"Stanley Black & Decker, Inc.",,,2026-04-17,oben,Short (Gap darunter),66.7464,99.77,171,-33.1,9.94,87,60.9,90.7,62.3,57.7,13.6
 IEX,IDEX Corporation,,,2026-04-08,oben,Short (Gap darunter),190.7421,232.15,178,-17.84,10.05,64,60.9,85.7,65.4,41.7,13.6
 CIEN,Ciena Corporation,,,2026-06-04,unten,Long (Gap darüber),609.79,293.56,138,107.72,19.79,162,60.9,90.6,59.2,63.8,13.6
-BAYN.DE,Bayer AG,,,2026-10-30,oben,Short (Gap darunter),47.96,55.76,37,-13.99,5.04,79,60.8,83.3,62.5,56.5,25.2
-PUM.DE,PUMA SE,,,2026-12-14,unten,Long (Gap darüber),22.07,18.33,6,20.4,5.54,52,60.8,88.0,68.0,53.8,41.7
-RHM.DE,RHEINMETALL AG,,,2026-11-05,unten,Long (Gap darüber),970.0,794.0,33,22.17,5.95,79,60.8,83.3,62.5,56.5,25.2
-PUM.DE,PUMA SE,,,2026-07-30,unten,Long (Gap darüber),28.78,18.33,103,57.01,15.47,52,60.8,88.0,68.0,53.8,13.6
+BAYN.DE,Bayer AG,,,2026-10-30,oben,Short (Gap darunter),47.96,55.7,37,-13.9,5.0,79,60.8,83.3,62.5,56.5,25.2
+PUM.DE,PUMA SE,,,2026-12-14,unten,Long (Gap darüber),22.07,18.36,6,20.21,5.49,52,60.8,88.0,68.0,53.8,41.7
+RHM.DE,RHEINMETALL AG,,,2026-11-05,unten,Long (Gap darüber),970.0,795.2,33,21.98,5.91,79,60.8,83.3,62.5,56.5,25.2
+PUM.DE,PUMA SE,,,2026-07-30,unten,Long (Gap darüber),28.78,18.36,103,56.75,15.43,52,60.8,88.0,68.0,53.8,13.6
 TDG,Transdigm Group Incorporated,,,2026-02-03,unten,Long (Gap darüber),1404.6801,1279.04,222,9.82,4.31,61,60.7,83.3,65.3,41.7,13.6
-ABBN.SW,ABBN.SW,,,2026-01-29,oben,Short (Gap darunter),61.2338,68.7,228,-10.87,5.87,117,60.7,92.2,57.6,68.8,13.6
-ABBN.SW,ABBN.SW,,,2026-10-15,unten,Long (Gap darüber),78.88,68.7,48,14.82,8.01,117,60.7,92.2,57.6,68.8,25.2
-VOW3.DE,VOLKSWAGEN AG,,,2026-03-02,unten,Long (Gap darüber),94.2143,68.62,208,37.3,15.7,81,60.5,92.5,57.6,68.2,13.6
+ABBN.SW,ABBN.SW,,,2026-01-29,oben,Short (Gap darunter),61.2338,68.62,228,-10.76,5.81,117,60.7,92.2,57.6,68.8,13.6
+ABBN.SW,ABBN.SW,,,2026-10-15,unten,Long (Gap darüber),78.88,68.62,48,14.95,8.07,117,60.7,92.2,57.6,68.8,25.2
+VOW3.DE,VOLKSWAGEN AG,,,2026-03-02,unten,Long (Gap darüber),94.2143,68.54,208,37.46,15.75,81,60.5,92.5,57.6,68.2,13.6
 TSLA,"Tesla, Inc.",,,2026-12-07,unten,Long (Gap darüber),408.35,391.54,10,4.29,1.17,183,60.4,89.0,58.6,63.6,41.7
 HWM,Howmet Aerospace Inc.,,,2026-09-08,unten,Long (Gap darüber),257.9701,246.51,73,4.65,1.74,48,60.4,78.7,59.3,61.9,13.6
 TFC,Truist Financial Corporation,,,2026-12-03,unten,Long (Gap darüber),47.19,41.87,12,12.71,4.59,74,60.3,86.3,64.2,50.0,41.7
-FME.DE,Fresenius Medical Care AG,,,2026-08-04,unten,Long (Gap darüber),44.42,39.92,100,11.27,4.94,58,60.3,94.7,60.0,60.7,13.6
+FME.DE,Fresenius Medical Care AG,,,2026-08-04,unten,Long (Gap darüber),44.42,39.9,100,11.33,4.96,58,60.3,94.7,60.0,60.7,13.6
 ETN,"Eaton Corporation, PLC",,,2026-12-07,unten,Long (Gap darüber),340.94,337.04,10,1.16,0.4,110,60.2,88.0,65.0,46.4,41.7
 ETN,"Eaton Corporation, PLC",,,2026-12-17,oben,Short (Gap darunter),315.63,337.04,2,-6.35,2.17,110,60.2,88.0,65.0,46.4,55.5
 MRNA,"Moderna, Inc.",,,2026-12-17,oben,Short (Gap darunter),221.55,245.66,2,-9.81,1.32,56,60.0,85.2,67.9,51.9,55.5
@@ -373,14 +370,19 @@ STX,Seagate Technology Holdings PLC,,,2026-12-17,oben,Short (Gap darunter),569.7
 WEC,"WEC Energy Group, Inc.",,,2026-10-29,oben,Short (Gap darunter),110.9625,114.95,36,-3.47,2.26,5,60.0,100.0,100.0,0.0,25.2
 STX,Seagate Technology Holdings PLC,,,2026-11-27,oben,Short (Gap darunter),473.62,611.68,16,-22.57,4.45,147,60.0,87.9,53.7,68.3,41.7
 STX,Seagate Technology Holdings PLC,,,2026-04-06,oben,Short (Gap darunter),428.7603,611.68,180,-29.9,5.89,147,60.0,87.9,53.7,68.3,13.6
-SAN.PA,SANOFI,,,2026-11-24,oben,Short (Gap darunter),85.5,98.52,20,-13.22,6.82,60,60.0,91.4,64.4,46.7,25.2
+SAN.PA,SANOFI,,,2026-11-24,oben,Short (Gap darunter),85.5,98.44,20,-13.15,6.77,60,60.0,91.4,64.4,46.7,25.2
 STX,Seagate Technology Holdings PLC,,,2026-04-01,oben,Short (Gap darunter),391.4169,611.68,182,-36.01,7.09,147,60.0,87.9,53.7,68.3,13.6
-WPP.L,WPP.L,,,2026-08-06,oben,Short (Gap darunter),319.5378,413.2,97,-22.67,7.73,70,60.0,85.5,66.7,45.5,13.6
-CTEC.L,CTEC.L,,,2026-11-18,oben,Short (Gap darunter),252.6,293.2,24,-13.85,7.98,20,60.0,84.2,60.0,60.0,25.2
+WPP.L,WPP.L,,,2026-08-06,oben,Short (Gap darunter),319.5378,412.942,97,-22.62,7.71,70,60.0,85.5,66.7,45.5,13.6
+CTEC.L,CTEC.L,,,2026-11-18,oben,Short (Gap darunter),252.6,293.4,24,-13.91,8.02,20,60.0,84.2,60.0,60.0,25.2
 STX,Seagate Technology Holdings PLC,,,2026-10-06,unten,Long (Gap darüber),875.0,611.68,53,43.05,8.48,147,60.0,87.9,53.7,68.3,25.2
 MRNA,"Moderna, Inc.",,,2026-08-19,oben,Short (Gap darunter),64.46,245.66,86,-73.76,9.89,56,60.0,85.2,67.9,51.9,13.6
-SAN.PA,SANOFI,,,2026-10-30,oben,Short (Gap darunter),76.66,98.52,37,-22.19,11.45,60,60.0,91.4,64.4,46.7,25.2
+SAN.PA,SANOFI,,,2026-10-30,oben,Short (Gap darunter),76.66,98.44,37,-22.13,11.4,60,60.0,91.4,64.4,46.7,25.2
 STX,Seagate Technology Holdings PLC,,,2026-08-18,unten,Long (Gap darüber),977.8461,611.68,87,59.86,11.79,147,60.0,87.9,53.7,68.3,13.6
+ASM.AS,ASM.AS,,,2026-12-22,unten,Long (Gap darüber),642.0,621.2,0,3.35,1.03,133,59.8,89.1,58.2,61.5,55.5
+ASM.AS,ASM.AS,,,2026-01-02,oben,Short (Gap darunter),515.7918,621.2,249,-16.97,5.2,133,59.8,89.1,58.2,61.5,13.6
+ASM.AS,ASM.AS,,,2026-10-15,unten,Long (Gap darüber),818.0,621.2,48,31.68,9.7,133,59.8,89.1,58.2,61.5,25.2
+ASM.AS,ASM.AS,,,2026-10-13,unten,Long (Gap darüber),876.4,621.2,50,41.08,12.58,133,59.8,89.1,58.2,61.5,25.2
+ASM.AS,ASM.AS,,,2026-06-23,unten,Long (Gap darüber),1069.5,621.2,130,72.17,22.11,133,59.8,89.1,58.2,61.5,13.6
 WAB,Westinghouse Air Brake Technolo,,,2026-07-22,oben,Short (Gap darunter),263.1183,284.15,106,-7.4,3.28,72,59.7,87.3,63.6,47.1,13.6
 PWR,"Quanta Services, Inc.",,,2026-12-17,oben,Short (Gap darunter),607.23,662.64,2,-8.36,2.15,95,59.6,84.0,58.5,62.1,55.5
 TXN,Texas Instruments Incorporated,,,2026-12-17,oben,Short (Gap darunter),275.8,299.03,2,-7.77,2.28,90,59.6,83.7,59.3,60.0,55.5
@@ -399,48 +401,45 @@ ABT,Abbott Laboratories,,,2026-07-16,oben,Short (Gap darunter),89.3301,105.55,11
 TROW,"T. Rowe Price Group, Inc.",,,2026-07-31,unten,Long (Gap darüber),114.6455,94.02,99,21.94,8.46,84,59.5,87.8,57.9,63.0,13.6
 AMD,"Advanced Micro Devices, Inc.",,,2026-04-16,oben,Short (Gap darunter),258.18,504.94,172,-48.87,9.66,196,59.5,85.9,56.1,65.3,13.6
 AMD,"Advanced Micro Devices, Inc.",,,2026-04-08,oben,Short (Gap darunter),222.1,504.94,178,-56.01,11.07,196,59.5,85.9,56.1,65.3,13.6
-NDX1.DE,Nordex SE,,,2026-12-01,oben,Short (Gap darunter),35.84,39.3,15,-8.8,2.73,134,59.4,87.9,60.4,55.6,41.7
+NDX1.DE,Nordex SE,,,2026-12-01,oben,Short (Gap darunter),35.84,39.26,15,-8.71,2.7,134,59.4,87.9,60.4,55.6,41.7
 PNC,"PNC Financial Services Group, I",,,2026-12-03,unten,Long (Gap darüber),218.33,200.17,12,9.07,4.08,70,59.4,84.1,60.8,55.6,41.7
-NDX1.DE,Nordex SE,,,2026-06-23,unten,Long (Gap darüber),48.4,39.3,130,23.16,7.17,134,59.4,87.9,60.4,55.6,13.6
+NDX1.DE,Nordex SE,,,2026-06-23,unten,Long (Gap darüber),48.4,39.26,130,23.28,7.2,134,59.4,87.9,60.4,55.6,13.6
 MRSH,Marsh,,,2026-10-30,oben,Short (Gap darunter),197.17,207.55,35,-5.0,2.62,27,59.3,96.0,57.9,62.5,25.2
 OKTA,"Okta, Inc.",,,2026-08-27,oben,Short (Gap darunter),138.0,224.23,80,-38.46,5.62,54,59.3,92.2,82.4,48.6,13.6
-OR.PA,L'OREAL,,,2026-10-23,oben,Short (Gap darunter),413.2,453.2,42,-8.83,6.15,54,59.3,90.4,58.3,61.1,25.2
+OR.PA,L'OREAL,,,2026-10-23,oben,Short (Gap darunter),413.2,452.55,42,-8.7,6.05,54,59.3,90.4,58.3,61.1,25.2
 MRSH,Marsh,,,2026-10-15,oben,Short (Gap darunter),179.4,207.55,46,-13.56,7.11,27,59.3,96.0,57.9,62.5,25.2
 OKTA,"Okta, Inc.",,,2026-05-29,oben,Short (Gap darunter),96.64,224.23,142,-56.9,8.32,54,59.3,92.2,82.4,48.6,13.6
 OKTA,"Okta, Inc.",,,2026-04-16,oben,Short (Gap darunter),67.65,224.23,172,-69.83,10.21,54,59.3,92.2,82.4,48.6,13.6
-OR.PA,L'OREAL,,,2026-04-23,oben,Short (Gap darunter),340.0202,453.2,172,-24.97,17.39,54,59.3,90.4,58.3,61.1,13.6
+OR.PA,L'OREAL,,,2026-04-23,oben,Short (Gap darunter),340.0202,452.55,172,-24.87,17.29,54,59.3,90.4,58.3,61.1,13.6
 MCHP,Microchip Technology Incorporat,,,2026-12-17,oben,Short (Gap darunter),59.91,64.93,2,-7.73,1.91,126,59.2,88.7,57.0,63.0,55.5
-GXI.DE,Gerresheimer AG,,,2026-12-14,oben,Short (Gap darunter),34.46,37.6,6,-8.35,1.96,51,59.2,89.6,60.0,57.9,41.7
-GXI.DE,Gerresheimer AG,,,2026-12-01,oben,Short (Gap darunter),31.12,37.6,15,-17.23,4.04,51,59.2,89.6,60.0,57.9,41.7
-GXI.DE,Gerresheimer AG,,,2026-04-16,oben,Short (Gap darunter),18.07,37.6,177,-51.94,12.17,51,59.2,89.6,60.0,57.9,13.6
+GXI.DE,Gerresheimer AG,,,2026-12-14,oben,Short (Gap darunter),34.46,37.84,6,-8.93,2.11,51,59.2,89.6,60.0,57.9,41.7
+GXI.DE,Gerresheimer AG,,,2026-12-01,oben,Short (Gap darunter),31.12,37.84,15,-17.76,4.19,51,59.2,89.6,60.0,57.9,41.7
+GXI.DE,Gerresheimer AG,,,2026-04-16,oben,Short (Gap darunter),18.07,37.84,177,-52.25,12.32,51,59.2,89.6,60.0,57.9,13.6
 MCHP,Microchip Technology Incorporat,,,2026-06-23,unten,Long (Gap darüber),99.6706,64.93,126,53.5,13.23,126,59.2,88.7,57.0,63.0,13.6
-ASM.AS,ASM.AS,,,2026-12-22,unten,Long (Gap darüber),642.0,622.0,0,3.22,0.99,133,59.1,88.3,56.7,61.5,55.5
-ASM.AS,ASM.AS,,,2026-01-02,oben,Short (Gap darunter),515.7918,622.0,249,-17.08,5.24,133,59.1,88.3,56.7,61.5,13.6
-ASM.AS,ASM.AS,,,2026-10-15,unten,Long (Gap darüber),818.0,622.0,48,31.51,9.67,133,59.1,88.3,56.7,61.5,25.2
-ASM.AS,ASM.AS,,,2026-10-13,unten,Long (Gap darüber),876.4,622.0,50,40.9,12.55,133,59.1,88.3,56.7,61.5,25.2
-ASM.AS,ASM.AS,,,2026-06-23,unten,Long (Gap darüber),1069.5,622.0,130,71.95,22.07,133,59.1,88.3,56.7,61.5,13.6
+INTC,Intel Corporation,,,2026-12-04,unten,Long (Gap darüber),60.86,59.2,11,2.8,0.57,135,59.0,92.4,50.6,70.2,41.7
 FDX,FedEx Corporation,,,2026-02-03,oben,Short (Gap darunter),267.2865,303.07,222,-11.81,5.09,105,59.0,86.5,56.6,65.5,13.6
+INTC,Intel Corporation,,,2026-04-01,oben,Short (Gap darunter),44.23,59.2,182,-25.29,5.18,135,59.0,92.4,50.6,70.2,13.6
+GIS,"General Mills, Inc.",,,2026-09-03,unten,Long (Gap darüber),39.7838,30.07,75,32.3,10.4,39,59.0,78.4,54.5,64.7,13.6
+INTC,Intel Corporation,,,2026-10-30,unten,Long (Gap darüber),90.84,59.2,35,53.45,10.95,135,59.0,92.4,50.6,70.2,25.2
+GIS,"General Mills, Inc.",,,2026-02-17,unten,Long (Gap darüber),45.1361,30.07,213,50.1,16.14,39,59.0,78.4,54.5,64.7,13.6
 APTV,Aptiv PLC,,,2026-08-04,unten,Long (Gap darüber),56.22,37.59,97,49.56,14.64,95,58.9,89.4,60.7,56.4,13.6
-ABDN.L,ABDN.L,,,2026-12-11,unten,Long (Gap darüber),232.8,229.54,7,1.42,0.64,69,58.8,85.3,59.2,57.9,41.7
+ABDN.L,ABDN.L,,,2026-12-11,unten,Long (Gap darüber),232.8,229.6,7,1.39,0.63,69,58.8,85.3,59.2,57.9,41.7
 APH,Amphenol Corporation,,,2026-12-04,unten,Long (Gap darüber),81.95,79.21,11,3.46,1.04,82,58.8,87.2,57.7,60.7,41.7
 APH,Amphenol Corporation,,,2026-12-17,oben,Short (Gap darunter),73.84,79.21,2,-6.78,2.03,82,58.8,87.2,57.7,60.7,55.5
 APH,Amphenol Corporation,,,2026-05-26,oben,Short (Gap darunter),66.0926,79.21,145,-16.56,4.97,82,58.8,87.2,57.7,60.7,13.6
-APH,Amphenol Corporation,,,2026-05-22,oben,Short (Gap darunter),62.394,79.21,146,-21.23,6.37,82,58.8,87.2,57.7,60.7,13.6
+APH,Amphenol Corporation,,,2026-05-22,oben,Short (Gap darunter),62.3939,79.21,146,-21.23,6.37,82,58.8,87.2,57.7,60.7,13.6
 ROK,"Rockwell Automation, Inc.",,,2026-11-05,unten,Long (Gap darüber),431.2606,398.02,31,8.35,3.47,109,58.7,86.0,57.7,60.5,25.2
 ROK,"Rockwell Automation, Inc.",,,2026-08-04,unten,Long (Gap darüber),467.8916,398.02,97,17.55,7.3,109,58.7,86.0,57.7,60.5,13.6
 BKR,Baker Hughes Company,,,2026-12-17,oben,Short (Gap darunter),44.8,48.08,2,-6.82,2.33,112,58.6,88.3,59.5,55.6,55.5
 AVGO,Broadcom Inc.,,,2026-06-04,unten,Long (Gap darüber),470.1682,399.79,138,17.6,4.84,112,58.6,82.7,57.4,60.0,13.6
-ARGX.BR,ARGENX SE,,,2026-12-02,oben,Short (Gap darunter),918.8,1064.0,14,-13.65,5.3,71,58.6,89.9,73.0,42.4,41.7
+ARGX.BR,ARGENX SE,,,2026-12-02,oben,Short (Gap darunter),918.8,1065.5,14,-13.77,5.36,71,58.6,89.9,73.0,42.4,41.7
 AVGO,Broadcom Inc.,,,2026-12-10,oben,Short (Gap darunter),317.4644,399.79,7,-20.59,5.66,112,58.6,82.7,57.4,60.0,41.7
-ARGX.BR,ARGENX SE,,,2026-11-09,oben,Short (Gap darunter),815.8,1064.0,31,-23.33,9.06,71,58.6,89.9,73.0,42.4,25.2
-INTC,Intel Corporation,,,2026-12-04,unten,Long (Gap darüber),60.86,59.2,11,2.8,0.57,136,58.5,92.5,50.0,70.2,41.7
+ARGX.BR,ARGENX SE,,,2026-11-09,oben,Short (Gap darunter),815.8,1065.5,31,-23.44,9.12,71,58.6,89.9,73.0,42.4,25.2
 FIX,"Comfort Systems USA, Inc.",,,2026-12-17,oben,Short (Gap darunter),1157.8101,1217.41,2,-4.9,1.54,95,58.5,83.5,61.1,55.0,55.5
 FIX,"Comfort Systems USA, Inc.",,,2026-10-30,unten,Long (Gap darüber),1306.914,1217.41,35,7.35,2.31,95,58.5,83.5,61.1,55.0,25.2
 AME,"AMETEK, Inc.",,,2026-04-08,oben,Short (Gap darunter),218.3074,241.49,178,-9.6,4.16,65,58.5,87.5,64.8,27.3,13.6
 FIX,"Comfort Systems USA, Inc.",,,2026-10-22,unten,Long (Gap darüber),1388.8034,1217.41,41,14.08,4.42,95,58.5,83.5,61.1,55.0,25.2
-INTC,Intel Corporation,,,2026-04-01,oben,Short (Gap darunter),44.23,59.2,182,-25.29,5.18,136,58.5,92.5,50.0,70.2,13.6
 FIX,"Comfort Systems USA, Inc.",,,2026-10-15,unten,Long (Gap darüber),1512.5468,1217.41,46,24.24,7.61,95,58.5,83.5,61.1,55.0,25.2
-INTC,Intel Corporation,,,2026-10-30,unten,Long (Gap darüber),90.84,59.2,35,53.45,10.95,136,58.5,92.5,50.0,70.2,25.2
 DRI,"Darden Restaurants, Inc.",,,2026-12-18,oben,Short (Gap darunter),232.02,241.8,1,-4.04,1.59,78,58.4,85.7,55.6,71.4,55.5
 FOX,Fox Corporation,,,2026-07-01,oben,Short (Gap darunter),47.0328,64.13,120,-26.66,11.0,24,58.3,82.6,66.7,53.3,13.6
 SNPS,"Synopsys, Inc.",,,2026-12-09,oben,Short (Gap darunter),420.88,472.57,8,-10.94,2.99,75,58.1,85.1,57.5,58.8,41.7
@@ -448,8 +447,8 @@ COF,Capital One Financial Corporati,,,2026-01-23,unten,Long (Gap darüber),228.6
 COF,Capital One Financial Corporati,,,2026-01-12,unten,Long (Gap darüber),245.2008,170.37,237,43.92,17.32,124,58.1,89.3,63.2,41.4,13.6
 SKYD,Skydance Corporation,,,2026-10-14,unten,Long (Gap darüber),8.97,8.44,47,6.28,1.33,82,58.0,80.0,54.2,63.6,25.2
 SKYD,Skydance Corporation,,,2026-12-14,oben,Short (Gap darunter),7.21,8.44,5,-14.57,3.09,82,58.0,80.0,54.2,63.6,41.7
-HOLN.SW,HOLN.SW,,,2026-02-04,unten,Long (Gap darüber),79.2543,72.04,224,10.01,4.94,76,57.9,90.5,58.0,57.7,13.6
-HOLN.SW,HOLN.SW,,,2026-10-23,oben,Short (Gap darunter),64.48,72.04,42,-10.49,5.18,76,57.9,90.5,58.0,57.7,25.2
+HOLN.SW,HOLN.SW,,,2026-02-04,unten,Long (Gap darüber),79.2543,72.02,224,10.04,4.94,76,57.9,90.5,58.0,57.7,13.6
+HOLN.SW,HOLN.SW,,,2026-10-23,oben,Short (Gap darunter),64.48,72.02,42,-10.47,5.15,76,57.9,90.5,58.0,57.7,25.2
 IQV,"IQVIA Holdings, Inc.",,,2026-07-28,oben,Short (Gap darunter),213.48,272.0,102,-21.51,8.46,38,57.9,97.2,57.9,57.9,13.6
 IQV,"IQVIA Holdings, Inc.",,,2026-06-24,oben,Short (Gap darunter),172.84,272.0,125,-36.46,14.34,38,57.9,97.2,57.9,57.9,13.6
 BALL,Ball Corporation,,,2026-10-15,oben,Short (Gap darunter),60.287,62.71,46,-3.86,1.76,45,57.8,81.8,56.2,61.5,25.2
@@ -459,11 +458,13 @@ APD,"Air Products and Chemicals, Inc",,,2026-01-30,oben,Short (Gap darunter),253
 ROL,"Rollins, Inc.",,,2026-05-29,unten,Long (Gap darüber),48.8968,37.8,142,29.36,10.05,33,57.6,83.3,57.9,57.1,13.6
 ROL,"Rollins, Inc.",,,2026-02-12,unten,Long (Gap darüber),63.6234,37.8,215,68.32,23.38,33,57.6,83.3,57.9,57.1,13.6
 P,"Everpure, Inc.",,,2026-12-17,oben,Short (Gap darunter),122.17,137.17,2,-10.94,2.61,91,57.5,87.2,52.9,60.4,55.5
-RKT.L,RKT.L,,,2026-12-22,unten,Long (Gap darüber),5362.0,5030.0,0,6.6,3.79,41,57.5,92.5,56.0,60.0,55.5
+RKT.L,RKT.L,,,2026-12-22,unten,Long (Gap darüber),5362.0,5050.0,0,6.18,3.56,41,57.5,92.5,56.0,60.0,55.5
 P,"Everpure, Inc.",,,2026-12-16,oben,Short (Gap darunter),111.29,137.17,3,-18.87,4.51,91,57.5,87.2,52.9,60.4,55.5
 P,"Everpure, Inc.",,,2026-11-30,oben,Short (Gap darunter),101.6,137.17,15,-25.93,6.2,91,57.5,87.2,52.9,60.4,41.7
 P,"Everpure, Inc.",,,2026-11-27,oben,Short (Gap darunter),95.27,137.17,16,-30.55,7.3,91,57.5,87.2,52.9,60.4,41.7
 P,"Everpure, Inc.",,,2026-08-04,oben,Short (Gap darunter),80.66,137.17,97,-41.2,9.85,91,57.5,87.2,52.9,60.4,13.6
+MC.PA,LVMH,,,2026-01-28,unten,Long (Gap darüber),567.1292,369.35,231,53.55,23.83,106,57.5,92.3,56.2,60.6,13.6
+MC.PA,LVMH,,,2026-01-19,unten,Long (Gap darüber),584.4001,369.35,238,58.22,25.91,106,57.5,92.3,56.2,60.6,13.6
 IFF,International Flavors & Fragran,,,2026-11-04,unten,Long (Gap darüber),91.1773,79.08,32,15.3,6.54,68,57.4,91.0,59.1,54.2,25.2
 FICO,Fair Isaac Corporation,,,2026-10-26,unten,Long (Gap darüber),805.14,614.04,39,31.12,6.71,61,57.4,87.7,56.8,58.8,25.2
 FICO,Fair Isaac Corporation,,,2026-09-29,unten,Long (Gap darüber),832.0,614.04,58,35.5,7.65,61,57.4,87.7,56.8,58.8,25.2
@@ -471,7 +472,7 @@ FICO,Fair Isaac Corporation,,,2026-09-04,unten,Long (Gap darüber),1099.0,614.04
 FICO,Fair Isaac Corporation,,,2026-07-30,unten,Long (Gap darüber),1334.24,614.04,100,117.29,25.29,61,57.4,87.7,56.8,58.8,13.6
 NKE,"Nike, Inc.",,,2026-04-01,unten,Long (Gap darüber),50.1208,32.39,182,54.74,16.07,117,57.3,87.0,61.2,52.0,13.6
 NKE,"Nike, Inc.",,,2026-02-27,unten,Long (Gap darüber),61.436,32.39,205,89.68,26.32,117,57.3,87.0,61.2,52.0,13.6
-AKZA.AS,AKZA.AS,,,2026-11-30,oben,Short (Gap darunter),63.08,66.72,16,-5.46,3.16,71,57.1,85.7,53.8,66.7,41.7
+AKZA.AS,AKZA.AS,,,2026-11-30,oben,Short (Gap darunter),63.08,66.7,16,-5.43,3.14,71,57.1,85.7,53.8,66.7,41.7
 CARR,Carrier Global Corporation,,,2026-12-07,unten,Long (Gap darüber),56.0,49.47,10,13.2,4.16,36,57.1,85.7,60.0,56.7,41.7
 KPN.AS,KPN.AS,,,2026-10-15,oben,Short (Gap darunter),3.921,4.777,48,-17.92,12.17,35,57.1,85.3,56.2,66.7,25.2
 LII,"Lennox International, Inc.",,,2026-07-29,unten,Long (Gap darüber),530.3896,348.0,101,52.41,15.27,56,57.1,76.4,57.9,55.6,13.6
@@ -480,42 +481,38 @@ ITRK.L,ITRK.L,,,2026-04-14,oben,Short (Gap darunter),3827.2524,5935.0,177,-35.51
 BBY,"Best Buy Co., Inc.",,,2026-10-15,oben,Short (Gap darunter),88.2121,91.88,46,-3.99,1.05,116,56.9,86.8,52.4,68.8,25.2
 BBY,"Best Buy Co., Inc.",,,2026-05-28,oben,Short (Gap darunter),62.4759,91.88,143,-32.0,8.38,116,56.9,86.8,52.4,68.8,13.6
 WST,"West Pharmaceutical Services, I",,,2026-04-23,oben,Short (Gap darunter),276.1771,377.83,167,-26.9,8.91,58,56.9,91.2,54.3,60.9,13.6
-RMS.PA,HERMES INTL,,,2026-03-02,unten,Long (Gap darüber),2020.3938,1185.5,208,70.43,27.73,51,56.9,88.0,48.3,68.2,13.6
+RMS.PA,HERMES INTL,,,2026-03-02,unten,Long (Gap darüber),2020.3938,1186.5,208,70.28,27.7,51,56.9,88.0,48.3,68.2,13.6
 JCI,Johnson Controls International,,,2026-02-04,oben,Short (Gap darunter),123.3891,141.57,221,-12.84,5.17,74,56.8,83.6,57.1,56.2,13.6
-PHIA.AS,PHIA.AS,,,2026-11-03,oben,Short (Gap darunter),24.53,26.89,35,-8.78,5.56,81,56.8,85.0,59.6,51.7,25.2
-SY1.DE,Symrise AG,,,2026-06-09,oben,Short (Gap darunter),76.02,99.02,140,-23.23,14.09,44,56.8,93.0,67.9,37.5,13.6
-DGE.L,DGE.L,,,2026-11-05,oben,Short (Gap darunter),1821.0,1905.5,33,-4.43,2.56,30,56.7,89.7,53.3,60.0,25.2
+PHIA.AS,PHIA.AS,,,2026-11-03,oben,Short (Gap darunter),24.53,26.9,35,-8.81,5.59,81,56.8,85.0,59.6,51.7,25.2
+SY1.DE,Symrise AG,,,2026-06-09,oben,Short (Gap darunter),76.02,99.1,140,-23.29,14.07,44,56.8,93.0,67.9,37.5,13.6
+DGE.L,DGE.L,,,2026-11-05,oben,Short (Gap darunter),1821.0,1912.0,33,-4.76,2.76,30,56.7,89.7,53.3,60.0,25.2
 REGN,"Regeneron Pharmaceuticals, Inc.",,,2026-10-30,oben,Short (Gap darunter),827.3469,1029.86,35,-19.66,8.25,67,56.7,83.3,62.7,37.5,25.2
 DELL,Dell Technologies Inc.,,,2026-12-17,oben,Short (Gap darunter),324.82,355.68,2,-8.68,1.75,100,56.6,84.2,36.7,65.2,55.5
 DELL,Dell Technologies Inc.,,,2026-05-22,oben,Short (Gap darunter),253.609,355.68,146,-28.7,5.77,100,56.6,84.2,36.7,65.2,13.6
 DELL,Dell Technologies Inc.,,,2026-10-30,unten,Long (Gap darüber),472.17,355.68,35,32.75,6.59,100,56.6,84.2,36.7,65.2,25.2
 DELL,Dell Technologies Inc.,,,2026-05-06,oben,Short (Gap darunter),216.7411,355.68,158,-39.06,7.86,100,56.6,84.2,36.7,65.2,13.6
 DELL,Dell Technologies Inc.,,,2026-02-27,oben,Short (Gap darunter),125.2306,355.68,205,-64.79,13.03,100,56.6,84.2,36.7,65.2,13.6
-MC.PA,LVMH,,,2026-01-28,unten,Long (Gap darüber),567.1292,369.15,231,53.63,23.85,106,56.6,92.3,54.8,60.6,13.6
-MC.PA,LVMH,,,2026-01-19,unten,Long (Gap darüber),584.4001,369.15,238,58.31,25.93,106,56.6,92.3,54.8,60.6,13.6
 GD,General Dynamics Corporation,,,2026-04-29,oben,Short (Gap darunter),311.8605,374.88,163,-16.81,9.74,46,56.5,80.0,55.6,60.0,13.6
 EME,"EMCOR Group, Inc.",,,2026-12-17,oben,Short (Gap darunter),657.34,690.3,2,-4.77,1.79,95,56.4,83.0,61.3,46.9,55.5
-GIS,"General Mills, Inc.",,,2026-09-03,unten,Long (Gap darüber),39.7838,30.07,75,32.3,10.4,39,56.4,75.7,50.0,64.7,13.6
-GIS,"General Mills, Inc.",,,2026-02-17,unten,Long (Gap darüber),45.1361,30.07,213,50.1,16.14,39,56.4,75.7,50.0,64.7,13.6
 SMCI,"Super Micro Computer, Inc.",,,2026-12-17,oben,Short (Gap darunter),23.17,26.45,2,-12.4,2.4,136,56.3,88.7,42.9,64.0,55.5
 SMCI,"Super Micro Computer, Inc.",,,2026-10-30,unten,Long (Gap darüber),34.12,26.45,35,29.0,5.62,136,56.3,88.7,42.9,64.0,25.2
 TRMB,Trimble Inc.,,,2026-11-04,unten,Long (Gap darüber),64.35,56.29,32,14.32,5.64,87,56.3,87.2,55.9,57.1,25.2
 SMCI,"Super Micro Computer, Inc.",,,2026-10-14,unten,Long (Gap darüber),38.49,26.45,47,45.52,8.83,136,56.3,88.7,42.9,64.0,25.2
-BBOX.L,BBOX.L,,,2026-08-06,unten,Long (Gap darüber),170.7561,146.5,97,16.56,9.72,16,56.2,93.3,71.4,44.4,13.6
-RAND.AS,RAND.AS,,,2026-10-21,oben,Short (Gap darunter),35.18,42.67,44,-17.55,8.03,82,56.1,95.1,54.7,61.1,25.2
-COST,Costco Wholesale Corporation,,,2026-10-30,oben,Short (Gap darunter),967.7628,1030.5601,35,-6.09,3.28,50,56.0,87.8,51.4,69.2,25.2
+BBOX.L,BBOX.L,,,2026-08-06,unten,Long (Gap darüber),170.7561,146.4,97,16.64,9.76,16,56.2,93.3,71.4,44.4,13.6
+RAND.AS,RAND.AS,,,2026-10-21,oben,Short (Gap darunter),35.18,42.68,44,-17.57,7.99,82,56.1,95.1,54.7,61.1,25.2
+COST,Costco Wholesale Corporation,,,2026-10-30,oben,Short (Gap darunter),967.7629,1030.5601,35,-6.09,3.28,50,56.0,87.8,51.4,69.2,25.2
 TEL,TE Connectivity plc,,,2026-04-22,unten,Long (Gap darüber),239.8863,217.94,168,10.07,3.42,75,56.0,83.8,55.6,57.1,13.6
 DIS,Walt Disney Company (The),,,2026-08-05,oben,Short (Gap darunter),97.8101,130.73,96,-25.18,14.1,91,56.0,86.7,56.6,55.3,13.6
 MAS,Masco Corporation,,,2026-04-08,oben,Short (Gap darunter),58.95,77.24,178,-23.68,8.31,86,55.8,82.4,56.7,53.8,13.6
-PGHN.SW,PGHN.SW,,,2026-12-11,unten,Long (Gap darüber),603.6,592.0,7,1.96,0.87,71,55.7,82.4,41.2,69.4,41.7
-PGHN.SW,PGHN.SW,,,2026-09-01,unten,Long (Gap darüber),732.8,592.0,80,23.78,10.59,71,55.7,82.4,41.2,69.4,13.6
-PGHN.SW,PGHN.SW,,,2026-06-03,unten,Long (Gap darüber),811.4,592.0,144,37.06,16.5,71,55.7,82.4,41.2,69.4,13.6
+PGHN.SW,PGHN.SW,,,2026-12-11,unten,Long (Gap darüber),603.6,591.2,7,2.1,0.93,71,55.7,82.4,41.2,69.4,41.7
+PGHN.SW,PGHN.SW,,,2026-09-01,unten,Long (Gap darüber),732.8,591.2,80,23.95,10.65,71,55.7,82.4,41.2,69.4,13.6
+PGHN.SW,PGHN.SW,,,2026-06-03,unten,Long (Gap darüber),811.4,591.2,144,37.25,16.56,71,55.7,82.4,41.2,69.4,13.6
 QCOM,QUALCOMM Incorporated,,,2026-12-17,oben,Short (Gap darunter),158.63,165.15,2,-3.95,1.04,118,55.6,89.7,54.3,58.3,55.5
 KEYS,Keysight Technologies Inc.,,,2026-12-17,oben,Short (Gap darunter),317.25,329.13,2,-3.61,1.23,65,55.6,90.2,57.7,54.1,55.5
 TMUS,"T-Mobile US, Inc.",,,2026-12-18,oben,Short (Gap darunter),157.2,168.55,1,-6.73,2.37,73,55.6,87.5,62.3,36.8,55.5
 KEYS,Keysight Technologies Inc.,,,2026-10-15,unten,Long (Gap darüber),356.44,329.13,46,8.3,2.82,65,55.6,90.2,57.7,54.1,25.2
 ACN,Accenture plc,,,2026-10-01,oben,Short (Gap darunter),182.8333,218.71,56,-16.4,3.15,90,55.6,90.8,51.7,62.5,25.2
-CVS,CVS Health Corporation,,,2026-04-07,oben,Short (Gap darunter),72.1415,79.11,179,-8.81,3.33,72,55.6,89.9,55.8,55.2,13.6
+CVS,CVS Health Corporation,,,2026-04-07,oben,Short (Gap darunter),72.1414,79.11,179,-8.81,3.33,72,55.6,89.9,55.8,55.2,13.6
 TWLO,Twilio Inc.,,,2026-05-01,oben,Short (Gap darunter),148.565,178.33,161,-16.69,3.42,81,55.6,83.3,51.4,58.7,13.6
 CVS,CVS Health Corporation,,,2026-11-17,unten,Long (Gap darüber),88.02,79.11,23,11.26,4.25,72,55.6,89.9,55.8,55.2,25.2
 QCOM,QUALCOMM Incorporated,,,2026-04-24,oben,Short (Gap darunter),134.9975,165.15,166,-18.26,4.83,118,55.6,89.7,54.3,58.3,13.6
@@ -529,6 +526,7 @@ IDXX,"IDEXX Laboratories, Inc.",,,2026-11-02,oben,Short (Gap darunter),586.0,719
 CVS,CVS Health Corporation,,,2026-08-05,unten,Long (Gap darüber),102.5351,79.11,96,29.61,11.19,72,55.6,89.9,55.8,55.2,13.6
 IDXX,"IDEXX Laboratories, Inc.",,,2026-10-15,oben,Short (Gap darunter),529.63,719.28,46,-26.37,13.51,54,55.6,92.3,60.7,50.0,25.2
 UHS,"Universal Health Services, Inc.",,,2026-02-26,unten,Long (Gap darüber),227.3026,190.11,206,19.56,7.67,56,55.4,85.5,61.8,45.5,13.6
+CCC.L,CCC.L,,,2026-12-17,oben,Short (Gap darunter),4603.606,5087.0811,3,-9.5,3.51,48,55.3,78.7,48.6,75.0,55.5
 TSCO,Tractor Supply Company,,,2026-04-21,unten,Long (Gap darüber),43.2518,34.66,169,24.79,6.96,47,55.3,78.3,50.0,69.2,13.6
 PANW,"Palo Alto Networks, Inc.",,,2026-12-18,oben,Short (Gap darunter),466.89,493.26,1,-5.35,1.14,92,55.1,82.8,51.0,60.0,55.5
 PANW,"Palo Alto Networks, Inc.",,,2026-12-03,oben,Short (Gap darunter),407.05,493.26,12,-17.48,3.73,92,55.1,82.8,51.0,60.0,41.7
@@ -542,23 +540,23 @@ CRWD,"CrowdStrike Holdings, Inc.",,,2026-08-27,oben,Short (Gap darunter),191.32,
 CRWD,"CrowdStrike Holdings, Inc.",,,2026-05-07,oben,Short (Gap darunter),118.824,256.12,157,-53.61,9.55,62,55.0,89.7,42.9,58.7,13.6
 ORCL,Oracle Corporation,,,2026-06-11,unten,Long (Gap darüber),196.7652,120.98,133,62.64,14.31,109,55.0,91.6,49.1,61.1,13.6
 NDSN,Nordson Corporation,,,2026-04-08,oben,Short (Gap darunter),263.3637,328.12,178,-19.74,7.49,82,54.9,84.0,56.5,50.0,13.6
-SGRO.L,SGRO.L,,,2026-06-24,oben,Short (Gap darunter),743.9223,948.8,128,-21.59,13.16,42,54.8,87.8,57.7,50.0,13.6
+SGRO.L,SGRO.L,,,2026-06-24,oben,Short (Gap darunter),743.9223,949.2,128,-21.63,13.15,42,54.8,87.8,57.7,50.0,13.6
 PTC,PTC Inc.,,,2026-10-05,oben,Short (Gap darunter),148.03,196.57,54,-24.69,78.11,75,54.7,81.9,51.9,61.9,25.2
 PTC,PTC Inc.,,,2026-10-01,oben,Short (Gap darunter),140.44,196.57,56,-28.55,90.32,75,54.7,81.9,51.9,61.9,25.2
 PTC,PTC Inc.,,,2026-07-27,oben,Short (Gap darunter),118.77,196.57,103,-39.58,125.2,75,54.7,81.9,51.9,61.9,13.6
 EXPE,"Expedia Group, Inc.",,,2026-11-05,unten,Long (Gap darüber),294.6772,236.78,31,24.45,5.71,119,54.6,86.4,55.3,53.5,25.2
-FNTN.DE,freenet AG,,,2026-02-26,unten,Long (Gap darüber),28.1916,27.58,210,2.22,1.62,55,54.5,84.9,57.1,46.2,13.6
+FNTN.DE,freenet AG,,,2026-02-26,unten,Long (Gap darüber),28.1916,27.56,210,2.29,1.67,55,54.5,84.9,57.1,46.2,13.6
 HUBB,Hubbell Inc,,,2026-08-18,unten,Long (Gap darüber),500.6237,440.11,87,13.75,5.25,66,54.5,84.6,53.5,56.5,13.6
-BN.PA,DANONE,,,2026-07-29,unten,Long (Gap darüber),71.48,66.3,104,7.81,5.4,44,54.5,93.0,55.9,50.0,13.6
+BN.PA,DANONE,,,2026-07-29,unten,Long (Gap darüber),71.48,66.28,104,7.85,5.42,44,54.5,93.0,55.9,50.0,13.6
 LULU,lululemon athletica inc.,,,2026-09-04,unten,Long (Gap darüber),117.89,89.94,74,31.08,6.7,121,54.5,84.9,51.2,61.0,13.6
 ICE,Intercontinental Exchange Inc.,,,2026-10-29,oben,Short (Gap darunter),155.6673,177.5,36,-12.3,7.56,33,54.5,96.9,61.5,28.6,25.2
-FNTN.DE,freenet AG,,,2026-02-19,unten,Long (Gap darüber),30.924,27.58,215,12.12,8.83,55,54.5,84.9,57.1,46.2,13.6
+FNTN.DE,freenet AG,,,2026-02-19,unten,Long (Gap darüber),30.924,27.56,215,12.21,8.89,55,54.5,84.9,57.1,46.2,13.6
 ADBE,Adobe Inc.,,,2026-09-04,unten,Long (Gap darüber),283.84,202.61,74,40.09,10.43,110,54.5,81.7,57.6,50.0,13.6
 LULU,lululemon athletica inc.,,,2026-04-23,unten,Long (Gap darüber),161.21,89.94,167,79.24,17.09,121,54.5,84.9,51.2,61.0,13.6
 CSX,CSX Corporation,,,2026-04-23,oben,Short (Gap darunter),43.4283,48.1,167,-9.71,4.38,79,54.4,85.9,57.6,38.5,13.6
 APP,Applovin Corporation,,,2026-11-05,oben,Short (Gap darunter),275.48,496.16,31,-44.48,8.2,57,54.4,80.4,,54.4,25.2
 BSX,Boston Scientific Corporation,,,2026-05-27,unten,Long (Gap darüber),57.26,45.54,144,25.74,8.64,68,54.4,83.1,59.2,42.1,13.6
-MRK.DE,MERCK KGAA,,,2026-05-13,oben,Short (Gap darunter),115.0,153.0,159,-24.84,15.42,57,54.4,91.1,50.0,63.2,13.6
+MRK.DE,MERCK KGAA,,,2026-05-13,oben,Short (Gap darunter),115.0,153.05,159,-24.86,15.44,57,54.4,91.1,50.0,63.2,13.6
 BSX,Boston Scientific Corporation,,,2026-03-30,unten,Long (Gap darüber),68.85,45.54,184,51.19,17.18,68,54.4,83.1,59.2,42.1,13.6
 BSX,Boston Scientific Corporation,,,2026-02-04,unten,Long (Gap darüber),90.83,45.54,221,99.45,33.39,68,54.4,83.1,59.2,42.1,13.6
 MSFT,Microsoft Corporation,,,2026-12-21,oben,Short (Gap darunter),453.76,458.76,0,-1.09,0.41,94,54.3,87.9,50.9,60.0,55.5
@@ -568,12 +566,12 @@ WDAY,"Workday, Inc.",,,2026-11-17,unten,Long (Gap darüber),193.82,165.43,23,17.
 WDAY,"Workday, Inc.",,,2026-07-27,oben,Short (Gap darunter),136.0,165.43,103,-17.79,5.18,81,54.3,87.2,50.0,57.8,13.6
 WDAY,"Workday, Inc.",,,2026-07-01,oben,Short (Gap darunter),123.3,165.43,120,-25.47,7.42,81,54.3,87.2,50.0,57.8,13.6
 CEG,Constellation Energy Corporatio,,,2026-01-16,unten,Long (Gap darüber),333.0515,280.73,233,18.64,5.26,24,54.2,91.3,,54.2,13.6
-SIKA.SW,SIKA.SW,,,2026-07-28,oben,Short (Gap darunter),162.65,193.35,105,-15.88,8.43,59,54.2,87.0,53.3,55.2,13.6
-SIKA.SW,SIKA.SW,,,2026-07-27,oben,Short (Gap darunter),155.85,193.35,106,-19.39,10.29,59,54.2,87.0,53.3,55.2,13.6
-SIKA.SW,SIKA.SW,,,2026-06-12,oben,Short (Gap darunter),149.3,193.35,137,-22.78,12.09,59,54.2,87.0,53.3,55.2,13.6
+SIKA.SW,SIKA.SW,,,2026-07-28,oben,Short (Gap darunter),162.65,193.55,105,-15.96,8.48,59,54.2,87.0,53.3,55.2,13.6
+SIKA.SW,SIKA.SW,,,2026-07-27,oben,Short (Gap darunter),155.85,193.55,106,-19.48,10.35,59,54.2,87.0,53.3,55.2,13.6
+SIKA.SW,SIKA.SW,,,2026-06-12,oben,Short (Gap darunter),149.3,193.55,137,-22.86,12.15,59,54.2,87.0,53.3,55.2,13.6
 QIA.DE,Qiagen N.V.,,,2026-10-22,oben,Short (Gap darunter),43.65,45.49,43,-4.04,13.63,48,54.2,93.6,57.1,33.3,25.2
-SIKA.SW,SIKA.SW,,,2026-04-08,oben,Short (Gap darunter),133.3,193.35,181,-31.06,16.48,59,54.2,87.0,53.3,55.2,13.6
-SIKA.SW,SIKA.SW,,,2026-03-25,oben,Short (Gap darunter),127.2207,193.35,189,-34.2,18.15,59,54.2,87.0,53.3,55.2,13.6
+SIKA.SW,SIKA.SW,,,2026-04-08,oben,Short (Gap darunter),133.3,193.55,181,-31.13,16.54,59,54.2,87.0,53.3,55.2,13.6
+SIKA.SW,SIKA.SW,,,2026-03-25,oben,Short (Gap darunter),127.2207,193.55,189,-34.27,18.21,59,54.2,87.0,53.3,55.2,13.6
 GDDY,GoDaddy Inc.,,,2026-11-17,unten,Long (Gap darüber),112.13,101.27,23,10.72,2.63,37,54.1,83.3,52.6,55.6,25.2
 NTAP,"NetApp, Inc.",,,2026-10-30,unten,Long (Gap darüber),216.67,198.4,35,9.21,2.26,101,54.0,86.7,50.0,63.3,25.2
 NTAP,"NetApp, Inc.",,,2026-12-17,oben,Short (Gap darunter),179.5,198.4,2,-9.53,2.33,101,54.0,86.7,50.0,63.3,55.5
@@ -582,41 +580,38 @@ EL,"Estee Lauder Companies, Inc. (T",,,2026-08-19,oben,Short (Gap darunter),85.1
 ADSK,"Autodesk, Inc.",,,2026-07-01,oben,Short (Gap darunter),195.0,215.97,120,-9.71,2.58,106,53.8,89.5,49.3,62.9,13.6
 EIX,Edison International,,,2026-08-31,unten,Long (Gap darüber),67.8243,63.65,78,6.56,2.75,26,53.8,92.0,50.0,66.7,13.6
 AJG,Arthur J. Gallagher & Co.,,,2026-10-15,oben,Short (Gap darunter),238.2451,280.4,46,-15.03,6.41,26,53.8,84.0,60.0,33.3,25.2
-ADS.DE,adidas AG,,,2026-04-29,oben,Short (Gap darunter),135.9978,162.05,168,-16.08,6.88,104,53.8,90.3,47.8,64.9,13.6
+ADS.DE,adidas AG,,,2026-04-29,oben,Short (Gap darunter),135.9978,162.1,168,-16.1,6.89,104,53.8,90.3,47.8,64.9,13.6
 INF.L,INF.L,,,2026-04-01,oben,Short (Gap darunter),751.8002,915.0,184,-17.84,10.09,52,53.8,86.3,61.5,30.8,13.6
 VST,Vistra Corp.,,,2026-12-21,oben,Short (Gap darunter),140.07,148.9,0,-5.93,1.66,42,53.7,82.9,50.0,54.8,55.5
 CMG,"Chipotle Mexican Grill, Inc.",,,2026-11-04,oben,Short (Gap darunter),33.28,36.08,32,-7.76,2.12,96,53.7,81.7,54.1,52.4,25.2
 CMG,"Chipotle Mexican Grill, Inc.",,,2026-12-14,unten,Long (Gap darüber),39.93,36.08,5,10.67,2.91,96,53.7,81.7,54.1,52.4,41.7
 CMG,"Chipotle Mexican Grill, Inc.",,,2026-10-29,oben,Short (Gap darunter),29.24,36.08,36,-18.96,5.17,96,53.7,81.7,54.1,52.4,25.2
-LOGN.SW,LOGN.SW,,,2026-10-28,unten,Long (Gap darüber),90.24,84.96,39,6.21,2.62,115,53.5,84.1,52.5,55.9,25.2
-LOGN.SW,LOGN.SW,,,2026-12-17,oben,Short (Gap darunter),78.6,84.96,3,-7.49,3.15,115,53.5,84.1,52.5,55.9,55.5
+LOGN.SW,LOGN.SW,,,2026-10-28,unten,Long (Gap darüber),90.24,84.78,39,6.44,2.71,115,53.5,84.1,52.5,55.9,25.2
+LOGN.SW,LOGN.SW,,,2026-12-17,oben,Short (Gap darunter),78.6,84.78,3,-7.29,3.06,115,53.5,84.1,52.5,55.9,55.5
 STE,STERIS plc (Ireland),,,2026-11-04,oben,Short (Gap darunter),233.0444,248.71,32,-6.3,3.32,43,53.5,90.5,58.1,41.7,25.2
 URI,"United Rentals, Inc.",,,2026-04-23,oben,Short (Gap darunter),815.961,1107.24,167,-26.31,6.81,127,53.5,81.6,57.1,44.4,13.6
 URI,"United Rentals, Inc.",,,2026-04-08,oben,Short (Gap darunter),733.2402,1107.24,178,-33.78,8.74,127,53.5,81.6,57.1,44.4,13.6
-HFG.DE,HelloFresh SE,,,2026-02-12,unten,Long (Gap darüber),5.478,2.677,220,104.63,24.69,43,53.5,71.4,46.2,56.7,13.6
+HFG.DE,HelloFresh SE,,,2026-02-12,unten,Long (Gap darüber),5.478,2.66,220,105.94,24.72,43,53.5,71.4,46.2,56.7,13.6
 T,AT&T Inc.,,,2026-10-09,unten,Long (Gap darüber),24.2261,23.57,50,2.78,1.17,58,53.4,89.3,61.5,36.8,25.2
 T,AT&T Inc.,,,2026-04-08,unten,Long (Gap darüber),26.9609,23.57,178,14.39,6.04,58,53.4,89.3,61.5,36.8,13.6
 FFIV,"F5, Inc.",,,2026-12-03,oben,Short (Gap darunter),333.65,453.54,12,-26.43,4.7,121,53.3,86.7,57.3,37.5,41.7
 BDX,"Becton, Dickinson and Company",,,2026-08-06,oben,Short (Gap darunter),169.0565,207.25,95,-18.43,8.28,30,53.3,86.2,65.0,30.0,13.6
 MPC,Marathon Petroleum Corporation,,,2026-03-02,oben,Short (Gap darunter),198.153,362.5,204,-45.34,14.62,60,53.3,81.0,51.2,57.9,13.6
 MPC,Marathon Petroleum Corporation,,,2026-01-05,oben,Short (Gap darunter),163.0078,362.5,242,-55.03,17.74,60,53.3,81.0,51.2,57.9,13.6
-CCC.L,CCC.L,,,2026-12-17,oben,Short (Gap darunter),4603.606,5095.0,3,-9.64,3.56,48,53.2,78.7,45.7,75.0,55.5
-EL.PA,ESSILORLUXOTTICA,,,2026-03-02,unten,Long (Gap darüber),220.0006,158.1,208,39.15,15.38,49,53.1,95.7,55.9,46.7,13.6
-EL.PA,ESSILORLUXOTTICA,,,2026-02-18,unten,Long (Gap darüber),237.2919,158.1,216,50.09,19.68,49,53.1,95.7,55.9,46.7,13.6
 LHX,"L3Harris Technologies, Inc.",,,2026-07-30,unten,Long (Gap darüber),292.2332,272.31,100,7.32,3.69,51,52.9,84.0,52.4,55.6,13.6
 TRV,"The Travelers Companies, Inc.",,,2026-07-17,oben,Short (Gap darunter),335.8017,379.08,109,-11.42,6.32,51,52.9,90.0,51.4,57.1,13.6
 JBHT,"J.B. Hunt Transport Services, I",,,2026-09-16,unten,Long (Gap darüber),270.6327,220.78,67,22.58,7.33,51,52.9,86.0,55.6,46.7,13.6
 CTSH,Cognizant Technology Solutions,,,2026-07-27,oben,Short (Gap darunter),44.9907,60.24,103,-25.31,7.19,89,52.8,79.5,54.9,44.4,13.6
 AMZN,"Amazon.com, Inc.",,,2026-04-08,oben,Short (Gap darunter),213.97,269.62,178,-20.64,8.84,125,52.8,85.5,48.0,60.0,13.6
 GPC,Genuine Parts Company,,,2026-02-17,unten,Long (Gap darüber),141.109,116.81,213,20.8,5.51,55,52.7,83.3,57.5,40.0,13.6
-TMV.DE,TeamViewer SE,,,2026-11-03,unten,Long (Gap darüber),7.055,4.31,35,63.69,20.08,38,52.6,81.1,37.5,56.7,25.2
+TMV.DE,TeamViewer SE,,,2026-11-03,unten,Long (Gap darüber),7.055,4.282,35,64.76,20.28,38,52.6,81.1,37.5,56.7,25.2
 GOOG,Alphabet Inc.,,,2026-12-21,oben,Short (Gap darunter),279.26,285.87,0,-2.31,0.86,101,52.5,86.7,48.4,59.5,55.5
 GOOG,Alphabet Inc.,,,2026-12-17,oben,Short (Gap darunter),262.82,285.87,2,-8.06,2.99,101,52.5,86.7,48.4,59.5,55.5
 GOOG,Alphabet Inc.,,,2026-10-29,unten,Long (Gap darüber),319.4304,285.87,36,11.74,4.36,101,52.5,86.7,48.4,59.5,25.2
-BNR.DE,Brenntag SE,,,2026-11-11,unten,Long (Gap darüber),60.98,54.42,29,12.05,6.69,59,52.5,84.5,48.8,62.5,25.2
+BNR.DE,Brenntag SE,,,2026-11-11,unten,Long (Gap darüber),60.98,54.38,29,12.14,6.73,59,52.5,84.5,48.8,62.5,25.2
 PEP,"Pepsico, Inc.",,,2026-11-17,unten,Long (Gap darüber),144.6292,136.83,23,5.7,2.91,21,52.4,95.0,50.0,57.1,25.2
-MNG.L,MNG.L,,,2026-09-10,unten,Long (Gap darüber),344.5321,318.7,73,8.11,4.34,21,52.4,84.2,80.0,43.8,13.6
-MNG.L,MNG.L,,,2026-04-01,oben,Short (Gap darunter),275.2457,318.7,184,-13.63,7.31,21,52.4,84.2,80.0,43.8,13.6
+MNG.L,MNG.L,,,2026-09-10,unten,Long (Gap darüber),344.5321,318.6039,73,8.14,4.36,21,52.4,84.2,80.0,43.8,13.6
+MNG.L,MNG.L,,,2026-04-01,oben,Short (Gap darunter),275.2457,318.6039,184,-13.61,7.29,21,52.4,84.2,80.0,43.8,13.6
 DVA,DaVita Inc.,,,2026-02-03,oben,Short (Gap darunter),111.33,161.62,222,-31.12,11.9,69,52.2,86.6,57.1,40.0,13.6
 DVA,DaVita Inc.,,,2026-08-05,unten,Long (Gap darüber),222.8,161.62,96,37.85,14.47,69,52.2,86.6,57.1,40.0,13.6
 CRL,Charles River Laboratories Inte,,,2026-08-05,oben,Short (Gap darunter),237.24,350.07,96,-32.23,9.26,75,52.0,86.1,47.5,57.1,13.6
@@ -626,17 +621,17 @@ INTU,Intuit Inc.,,,2026-05-20,unten,Long (Gap darüber),394.3159,276.47,148,42.6
 CRL,Charles River Laboratories Inte,,,2026-06-24,oben,Short (Gap darunter),187.64,350.07,125,-46.4,13.33,75,52.0,86.1,47.5,57.1,13.6
 INTU,Intuit Inc.,,,2026-02-03,unten,Long (Gap darüber),480.739,276.47,222,73.88,20.6,75,52.0,84.3,44.4,59.0,13.6
 INTU,Intuit Inc.,,,2026-01-29,unten,Long (Gap darüber),530.8559,276.47,225,92.01,25.65,75,52.0,84.3,44.4,59.0,13.6
-INTU,Intuit Inc.,,,2026-01-14,unten,Long (Gap darüber),597.0857,276.47,235,115.97,32.33,75,52.0,84.3,44.4,59.0,13.6
+INTU,Intuit Inc.,,,2026-01-14,unten,Long (Gap darüber),597.0858,276.47,235,115.97,32.33,75,52.0,84.3,44.4,59.0,13.6
 GOOGL,Alphabet Inc.,,,2026-12-21,oben,Short (Gap darunter),283.27,290.16,0,-2.37,0.87,106,51.9,88.3,46.9,60.0,55.5
 NTRS,Northern Trust Corporation,,,2026-04-08,oben,Short (Gap darunter),144.152,153.96,178,-6.37,2.4,77,51.9,85.5,52.8,50.0,13.6
 GOOGL,Alphabet Inc.,,,2026-12-17,oben,Short (Gap darunter),266.76,290.16,2,-8.06,2.95,106,51.9,88.3,46.9,60.0,55.5
 GRMN,Garmin Ltd.,,,2026-07-29,oben,Short (Gap darunter),253.6521,278.13,101,-8.8,3.13,81,51.9,78.5,55.0,42.9,13.6
 GOOGL,Alphabet Inc.,,,2026-10-29,unten,Long (Gap darüber),322.4113,290.16,36,11.11,4.06,106,51.9,88.3,46.9,60.0,25.2
 GRMN,Garmin Ltd.,,,2026-02-18,oben,Short (Gap darunter),217.4658,278.13,212,-21.81,7.76,81,51.9,78.5,55.0,42.9,13.6
-ABN.AS,ABN.AS,,,2026-12-11,unten,Long (Gap darüber),38.7,37.87,7,2.19,1.08,57,51.8,81.1,56.7,46.2,41.7
-ABN.AS,ABN.AS,,,2026-05-13,oben,Short (Gap darunter),29.2337,37.87,159,-22.81,11.23,57,51.8,81.1,56.7,46.2,13.6
-ABN.AS,ABN.AS,,,2026-04-08,oben,Short (Gap darunter),27.006,37.87,183,-28.69,14.12,57,51.8,81.1,56.7,46.2,13.6
-ABN.AS,ABN.AS,,,2026-04-01,oben,Short (Gap darunter),25.9893,37.87,186,-31.37,15.44,57,51.8,81.1,56.7,46.2,13.6
+ABN.AS,ABN.AS,,,2026-12-11,unten,Long (Gap darüber),38.7,37.82,7,2.33,1.14,57,51.8,81.1,56.7,46.2,41.7
+ABN.AS,ABN.AS,,,2026-05-13,oben,Short (Gap darunter),29.2337,37.82,159,-22.7,11.16,57,51.8,81.1,56.7,46.2,13.6
+ABN.AS,ABN.AS,,,2026-04-08,oben,Short (Gap darunter),27.006,37.82,183,-28.59,14.06,57,51.8,81.1,56.7,46.2,13.6
+ABN.AS,ABN.AS,,,2026-04-01,oben,Short (Gap darunter),25.9893,37.82,186,-31.28,15.38,57,51.8,81.1,56.7,46.2,13.6
 EFX,"Equifax, Inc.",,,2026-10-20,oben,Short (Gap darunter),159.4397,168.62,43,-5.44,1.71,62,51.6,85.2,54.8,48.4,25.2
 GNRC,Generac Holdlings Inc.,,,2026-12-17,oben,Short (Gap darunter),219.53,228.43,2,-3.9,0.99,102,51.5,84.0,50.9,52.2,55.5
 GNRC,Generac Holdlings Inc.,,,2026-07-07,unten,Long (Gap darüber),256.0,228.43,117,12.07,3.05,102,51.5,84.0,50.9,52.2,13.6
@@ -648,7 +643,9 @@ FTNT,"Fortinet, Inc.",,,2026-12-03,oben,Short (Gap darunter),148.65,195.13,12,-2
 FTNT,"Fortinet, Inc.",,,2026-05-07,oben,Short (Gap darunter),90.11,195.13,157,-53.82,10.23,78,51.3,90.7,44.0,65.4,13.6
 HAS,"Hasbro, Inc.",,,2026-10-20,oben,Short (Gap darunter),99.4582,105.07,43,-5.34,1.38,80,51.2,82.1,51.8,50.0,25.2
 HAS,"Hasbro, Inc.",,,2026-10-15,oben,Short (Gap darunter),94.9053,105.07,46,-9.67,2.49,80,51.2,82.1,51.8,50.0,25.2
-BBY.L,BBY.L,,,2026-03-11,oben,Short (Gap darunter),709.878,951.5,199,-25.39,14.01,43,51.2,88.1,54.3,37.5,13.6
+BBY.L,BBY.L,,,2026-03-11,oben,Short (Gap darunter),709.878,952.5,199,-25.47,14.07,43,51.2,88.1,54.3,37.5,13.6
+EL.PA,ESSILORLUXOTTICA,,,2026-03-02,unten,Long (Gap darüber),220.0006,158.2,208,39.06,15.35,49,51.0,95.7,52.9,46.7,13.6
+EL.PA,ESSILORLUXOTTICA,,,2026-02-18,unten,Long (Gap darüber),237.2919,158.2,216,49.99,19.65,49,51.0,95.7,52.9,46.7,13.6
 TT,Trane Technologies plc,,,2026-12-07,unten,Long (Gap darüber),420.56,395.77,10,6.26,2.23,64,50.8,75.8,59.2,21.4,41.7
 TT,Trane Technologies plc,,,2026-10-29,unten,Long (Gap darüber),445.9173,395.77,36,12.67,4.52,64,50.8,75.8,59.2,21.4,25.2
 DHR,Danaher Corporation,,,2026-07-23,oben,Short (Gap darunter),179.8014,238.5,105,-24.61,10.64,65,50.8,85.9,50.0,52.0,13.6
@@ -657,11 +654,11 @@ HUM,Humana Inc.,,,2026-04-21,oben,Short (Gap darunter),209.649,439.91,169,-52.34
 HUM,Humana Inc.,,,2026-04-07,oben,Short (Gap darunter),183.8747,439.91,179,-58.2,15.81,79,50.6,90.8,60.4,35.5,13.6
 META,"Meta Platforms, Inc.",,,2026-11-27,oben,Short (Gap darunter),610.5932,722.49,16,-15.49,5.21,98,50.5,82.5,56.5,45.1,41.7
 AOS,A.O. Smith Corporation,,,2026-10-15,oben,Short (Gap darunter),57.5236,60.45,46,-4.84,1.82,62,50.0,83.6,51.1,47.1,25.2
-AZN.L,AZN.L,,,2026-10-30,oben,Short (Gap darunter),13166.0,13622.0,37,-3.35,1.96,42,50.0,95.1,51.6,45.5,25.2
-ABF.L,ABF.L,,,2026-12-10,unten,Long (Gap darüber),1898.0774,1821.5,8,4.2,2.34,43,50.0,88.1,60.7,28.6,41.7
+AZN.L,AZN.L,,,2026-10-30,oben,Short (Gap darunter),13166.0,13647.3311,37,-3.53,2.07,42,50.0,95.1,51.6,45.5,25.2
+ABF.L,ABF.L,,,2026-12-10,unten,Long (Gap darüber),1898.0774,1823.5,8,4.09,2.28,43,50.0,88.1,60.7,28.6,41.7
 IBM,International Business Machines,,,2026-12-03,oben,Short (Gap darunter),253.82,281.44,12,-9.81,2.6,91,50.0,86.7,51.4,45.0,41.7
 AON,Aon plc,,,2026-10-28,oben,Short (Gap darunter),302.9358,319.74,37,-5.26,2.74,34,50.0,97.0,52.4,46.2,25.2
-AFX.DE,Carl Zeiss Meditec AG,,,2026-01-20,unten,Long (Gap darüber),36.6554,33.34,237,9.94,3.05,54,50.0,90.6,51.6,47.8,13.6
+AFX.DE,Carl Zeiss Meditec AG,,,2026-01-20,unten,Long (Gap darüber),36.6554,33.44,237,9.62,2.96,54,50.0,90.6,51.6,47.8,13.6
 KO,Coca-Cola Company (The),,,2026-07-28,oben,Short (Gap darunter),83.1788,92.78,102,-10.35,6.71,32,50.0,86.7,51.9,40.0,13.6
 EXR,Extra Space Storage Inc,,,2026-10-15,oben,Short (Gap darunter),133.0399,155.2,46,-14.28,7.85,34,50.0,75.8,68.4,26.7,25.2
 GIVN.SW,GIVN.SW,,,2026-10-13,oben,Short (Gap darunter),3488.0,4207.0,50,-17.09,10.78,36,50.0,85.3,48.0,54.5,25.2
@@ -670,7 +667,7 @@ VZ,Verizon Communications Inc.,,,2026-01-30,oben,Short (Gap darunter),38.4411,50
 KO,Coca-Cola Company (The),,,2026-04-28,oben,Short (Gap darunter),75.3473,92.78,164,-18.79,12.19,32,50.0,86.7,51.9,40.0,13.6
 COO,"The Cooper Companies, Inc.",,,2026-03-06,unten,Long (Gap darüber),79.68,57.99,200,37.4,12.74,64,50.0,82.5,50.0,50.0,13.6
 DSFIR.AS,DSFIR.AS,,,2026-07-30,oben,Short (Gap darunter),84.66,117.75,103,-28.1,14.06,6,50.0,75.0,,50.0,13.6
-BEI.DE,BEIERSDORF AG,,,2026-03-03,unten,Long (Gap darüber),102.1526,76.76,207,33.08,19.11,34,50.0,84.8,46.2,62.5,13.6
+BEI.DE,BEIERSDORF AG,,,2026-03-03,unten,Long (Gap darüber),102.1526,76.8,207,33.01,19.08,34,50.0,84.8,46.2,62.5,13.6
 GIVN.SW,GIVN.SW,,,2026-06-09,oben,Short (Gap darunter),2928.0,4207.0,140,-30.4,19.17,36,50.0,85.3,48.0,54.5,13.6
 DSFIR.AS,DSFIR.AS,,,2026-05-06,oben,Short (Gap darunter),62.2394,117.75,164,-47.14,23.59,6,50.0,75.0,,50.0,13.6
 GPN,Global Payments Inc.,,,2026-12-10,unten,Long (Gap darüber),91.9307,87.85,7,4.65,1.56,86,49.4,89.3,50.0,48.3,41.7
@@ -682,7 +679,7 @@ BIIB,Biogen Inc.,,,2026-12-03,oben,Short (Gap darunter),261.85,297.38,12,-11.95,
 HII,"Huntington Ingalls Industries,",,,2026-05-05,unten,Long (Gap darüber),352.8287,317.98,159,10.96,4.68,35,48.6,79.4,55.6,41.2,13.6
 HRL,Hormel Foods Corporation,,,2026-12-03,unten,Long (Gap darüber),21.7,18.41,12,17.87,5.24,38,48.6,91.9,61.5,18.2,41.7
 GWW,"W.W. Grainger, Inc.",,,2026-05-07,oben,Short (Gap darunter),1166.6695,1421.3101,157,-17.92,8.92,58,48.3,80.4,53.5,33.3,13.6
-VOD.L,VOD.L,,,2026-07-10,oben,Short (Gap darunter),97.9602,126.95,115,-22.84,9.86,58,48.3,91.2,46.7,53.8,13.6
+VOD.L,VOD.L,,,2026-07-10,oben,Short (Gap darunter),97.9602,126.8,115,-22.74,9.81,58,48.3,91.2,46.7,53.8,13.6
 GWW,"W.W. Grainger, Inc.",,,2026-04-08,oben,Short (Gap darunter),1111.1371,1421.3101,178,-21.82,10.86,58,48.3,80.4,53.5,33.3,13.6
 A,"Agilent Technologies, Inc.",,,2026-07-23,oben,Short (Gap darunter),135.1685,186.86,105,-27.66,11.98,81,48.1,88.6,50.0,44.4,13.6
 A,"Agilent Technologies, Inc.",,,2026-05-28,oben,Short (Gap darunter),117.9968,186.86,143,-36.85,15.96,81,48.1,88.6,50.0,44.4,13.6
@@ -719,13 +716,13 @@ SJM,The J.M. Smucker Company,,,2026-10-15,oben,Short (Gap darunter),121.5277,124
 SJM,The J.M. Smucker Company,,,2026-06-09,oben,Short (Gap darunter),102.5512,124.48,135,-17.62,5.98,50,46.0,81.2,36.1,71.4,13.6
 DLTR,"Dollar Tree, Inc.",,,2026-11-24,oben,Short (Gap darunter),139.77,145.5,18,-3.94,1.13,71,45.7,79.7,43.5,50.0,41.7
 DLTR,"Dollar Tree, Inc.",,,2026-05-28,oben,Short (Gap darunter),96.89,145.5,143,-33.41,9.57,71,45.7,79.7,43.5,50.0,13.6
-DHER.DE,Delivery Hero SE,,,2026-05-11,oben,Short (Gap darunter),20.13,38.9,161,-48.25,47.69,46,45.7,77.8,38.5,48.5,13.6
+DHER.DE,Delivery Hero SE,,,2026-05-11,oben,Short (Gap darunter),20.13,38.91,161,-48.27,47.72,46,45.7,77.8,38.5,48.5,13.6
 TGT,Target Corporation,,,2026-12-10,unten,Long (Gap darüber),169.98,159.19,7,6.78,2.09,78,45.5,80.3,47.9,41.4,41.7
 TGT,Target Corporation,,,2026-08-03,oben,Short (Gap darunter),143.0273,159.19,98,-10.15,3.13,78,45.5,80.3,47.9,41.4,13.6
 AIZ,"Assurant, Inc.",,,2026-05-14,oben,Short (Gap darunter),242.9082,300.49,152,-19.16,9.7,55,45.5,88.9,43.9,50.0,13.6
 ILMN,"Illumina, Inc.",,,2026-10-30,unten,Long (Gap darüber),283.0,237.82,35,19.0,4.45,84,45.2,81.9,33.3,70.4,25.2
 MDT,Medtronic plc.,,,2026-06-03,oben,Short (Gap darunter),73.2136,92.7,139,-21.02,9.5,62,45.2,85.2,46.5,42.1,13.6
-LMP.L,LMP.L,,,2026-08-27,unten,Long (Gap darüber),194.2358,191.49,82,1.43,1.11,80,45.0,82.3,45.1,44.4,13.6
+LMP.L,LMP.L,,,2026-08-27,unten,Long (Gap darüber),194.2358,191.6,82,1.38,1.06,80,45.0,82.3,45.1,44.4,13.6
 PFE,"Pfizer, Inc.",,,2026-12-16,unten,Long (Gap darüber),26.49,26.11,3,1.46,0.59,30,44.8,79.3,42.9,50.0,55.5
 CHRW,"C.H. Robinson Worldwide, Inc.",,,2026-10-05,unten,Long (Gap darüber),153.6217,144.15,54,6.57,1.65,65,44.6,82.5,44.4,45.0,25.2
 CHRW,"C.H. Robinson Worldwide, Inc.",,,2026-07-24,unten,Long (Gap darüber),203.3346,144.15,104,41.06,10.33,65,44.6,82.5,44.4,45.0,13.6
@@ -739,10 +736,8 @@ PODD,Insulet Corporation,,,2026-03-13,unten,Long (Gap darüber),234.0,142.37,195
 WMT,Walmart Inc.,,,2026-10-15,oben,Short (Gap darunter),116.0087,121.66,46,-4.65,2.45,54,42.6,84.9,48.7,26.7,25.2
 CPAY,"Corpay, Inc.",,,2026-11-05,oben,Short (Gap darunter),421.44,458.63,31,-8.11,2.6,64,42.2,83.9,48.8,28.6,25.2
 CPAY,"Corpay, Inc.",,,2026-05-08,oben,Short (Gap darunter),312.93,458.63,156,-31.77,10.19,64,42.2,83.9,48.8,28.6,13.6
-CPG.L,CPG.L,,,2026-11-24,oben,Short (Gap darunter),33.85,36.7,20,-7.77,4.0,38,42.1,80.6,44.8,33.3,25.2
-CPG.L,CPG.L,,,2026-01-02,oben,Short (Gap darunter),23.4012,36.7,247,-36.24,18.67,38,42.1,80.6,44.8,33.3,13.6
 UNH,UnitedHealth Group Incorporated,,,2026-11-17,unten,Long (Gap darüber),406.4097,348.73,23,16.54,6.07,69,42.0,83.6,45.2,37.0,25.2
-UNH,UnitedHealth Group Incorporated,,,2026-04-07,oben,Short (Gap darunter),278.1738,348.73,179,-20.23,7.42,69,42.0,83.6,45.2,37.0,13.6
+UNH,UnitedHealth Group Incorporated,,,2026-04-07,oben,Short (Gap darunter),278.1737,348.73,179,-20.23,7.42,69,42.0,83.6,45.2,37.0,13.6
 KHC,The Kraft Heinz Company,,,2026-10-15,oben,Short (Gap darunter),22.5401,23.54,46,-4.25,1.42,24,41.7,82.6,43.8,37.5,25.2
 ZBH,"Zimmer Biomet Holdings, Inc.",,,2026-11-04,oben,Short (Gap darunter),97.82,102.88,32,-4.92,2.02,77,41.6,88.2,42.9,38.1,25.2
 ALLE,Allegion plc,,,2026-10-22,oben,Short (Gap darunter),158.5208,180.44,41,-12.15,5.72,41,41.5,87.2,54.5,26.3,25.2
@@ -751,23 +746,23 @@ DXCM,"DexCom, Inc.",,,2026-12-03,unten,Long (Gap darüber),84.61,80.29,12,5.38,1
 WAT,Waters Corporation,,,2026-05-05,oben,Short (Gap darunter),307.83,487.0,159,-36.79,15.24,71,40.8,90.0,39.2,45.0,13.6
 NN.AS,NN.AS,,,2026-04-01,oben,Short (Gap darunter),64.0579,82.38,186,-22.24,13.61,47,40.4,84.8,46.2,33.3,13.6
 KMB,Kimberly-Clark Corporation,,,2026-10-15,oben,Short (Gap darunter),98.4957,102.59,46,-3.99,1.74,40,40.0,89.7,38.5,42.9,25.2
-GEN,Gen Digital Inc.,,,2026-10-29,oben,Short (Gap darunter),24.2798,32.26,36,-24.74,7.45,80,40.0,83.3,40.9,35.7,25.2
-GEN,Gen Digital Inc.,,,2026-05-08,oben,Short (Gap darunter),20.0895,32.26,156,-37.73,11.37,80,40.0,83.3,40.9,35.7,13.6
 ADP,"Automatic Data Processing, Inc.",,,2026-10-15,oben,Short (Gap darunter),278.9049,307.76,46,-9.38,4.57,38,39.5,85.7,53.6,0.0,25.2
 ADP,"Automatic Data Processing, Inc.",,,2026-07-01,oben,Short (Gap darunter),223.0858,307.76,120,-27.51,13.41,38,39.5,85.7,53.6,0.0,13.6
 ADP,"Automatic Data Processing, Inc.",,,2026-04-29,oben,Short (Gap darunter),197.5373,307.76,163,-35.81,17.46,38,39.5,85.7,53.6,0.0,13.6
 MCK,McKesson Corporation,,,2026-12-18,oben,Short (Gap darunter),1032.66,1059.04,1,-2.49,1.36,57,39.3,63.6,38.5,41.2,55.5
 MCK,McKesson Corporation,,,2026-10-01,oben,Short (Gap darunter),865.4338,1059.04,56,-18.28,9.98,57,39.3,63.6,38.5,41.2,25.2
+GEN,Gen Digital Inc.,,,2026-10-29,oben,Short (Gap darunter),24.2798,32.26,36,-24.74,7.45,79,39.2,83.1,40.0,35.7,25.2
+GEN,Gen Digital Inc.,,,2026-05-08,oben,Short (Gap darunter),20.0895,32.26,156,-37.73,11.37,79,39.2,83.1,40.0,35.7,13.6
 CPRT,"Copart, Inc.",,,2026-10-15,oben,Short (Gap darunter),26.35,33.43,46,-21.18,6.39,49,38.8,83.3,36.1,46.2,25.2
 WM,"Waste Management, Inc.",,,2026-10-15,oben,Short (Gap darunter),214.9577,235.42,46,-8.69,5.44,31,38.7,90.0,40.0,36.4,25.2
 LH,Labcorp Holdings Inc.,,,2026-10-28,oben,Short (Gap darunter),331.6977,380.49,37,-12.82,6.95,39,38.5,91.9,39.4,33.3,25.2
 LH,Labcorp Holdings Inc.,,,2026-07-23,oben,Short (Gap darunter),280.9525,380.49,105,-26.16,14.17,39,38.5,91.9,39.4,33.3,13.6
-RTO.L,RTO.L,,,2026-07-30,unten,Long (Gap darüber),429.4607,380.9,102,12.75,7.73,60,38.3,79.3,28.6,52.0,13.6
-RTO.L,RTO.L,,,2026-10-22,oben,Short (Gap darunter),316.3,380.9,43,-16.96,10.29,60,38.3,79.3,28.6,52.0,25.2
+RTO.L,RTO.L,,,2026-07-30,unten,Long (Gap darüber),429.4607,380.8,102,12.78,7.75,60,38.3,79.3,28.6,52.0,13.6
+RTO.L,RTO.L,,,2026-10-22,oben,Short (Gap darunter),316.3,380.8,43,-16.94,10.27,60,38.3,79.3,28.6,52.0,25.2
 CHTR,"Charter Communications, Inc.",,,2026-12-08,oben,Short (Gap darunter),161.67,174.92,9,-7.57,1.45,35,38.2,81.8,33.3,43.8,41.7
 CHTR,"Charter Communications, Inc.",,,2026-04-24,unten,Long (Gap darüber),241.41,174.92,166,38.01,7.28,35,38.2,81.8,33.3,43.8,13.6
-DPLM.L,DPLM.L,,,2026-04-01,oben,Short (Gap darunter),5969.8358,7425.0,184,-19.6,10.56,38,36.8,83.3,43.5,26.7,13.6
-DPLM.L,DPLM.L,,,2026-03-18,oben,Short (Gap darunter),5074.8606,7425.0,194,-31.65,17.05,38,36.8,83.3,43.5,26.7,13.6
-GALD.SW,GALD.SW,,,2026-10-22,oben,Short (Gap darunter),176.35,181.8,43,-3.0,1.42,11,36.4,80.0,,36.4,25.2
+DPLM.L,DPLM.L,,,2026-04-01,oben,Short (Gap darunter),5969.8358,7415.0,184,-19.49,10.4,38,36.8,83.3,43.5,26.7,13.6
+DPLM.L,DPLM.L,,,2026-03-18,oben,Short (Gap darunter),5074.8606,7415.0,194,-31.56,16.84,38,36.8,83.3,43.5,26.7,13.6
+GALD.SW,GALD.SW,,,2026-10-22,oben,Short (Gap darunter),176.35,181.95,43,-3.08,1.46,11,36.4,80.0,,36.4,25.2
 RSG,"Republic Services, Inc.",,,2026-10-15,oben,Short (Gap darunter),224.65,242.61,46,-7.4,4.75,31,35.5,93.3,42.3,0.0,25.2
 VLTO,Veralto Corp,,,2026-10-30,oben,Short (Gap darunter),104.09,115.68,35,-10.02,5.31,3,33.3,100.0,,33.3,25.2
