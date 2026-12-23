@@ -1,0 +1,9 @@
+date,ticker,name,close,stop,t1,t2,news_dafuer,news_dagegen,entscheidung,quellen
+2026-12-23,HAS,"Hasbro, Inc.",105.07,99.85,110.29,115.52,0,2,Radar: nur beobachten,"Seaport Research Neutral (18.12.) + Wall Street Zen Hold (21.12.), Kurs -6 %; marketbeat.com"
+2026-12-23,LLY,Eli Lilly and Company,1314.47,1259.31,1369.63,1424.8,3,0,Rebound: Einstieg möglich,"FDA-Zulassung Foundayo Diabetes (11.12.), Wells Fargo Ziel 1500->1700 $ (15.12.), EU-Zulassung Foundayo (16.12.); swikblog.com, gurufocus.com"
+2026-12-23,CCEP.L,Coca-Cola Europacific Partners plc,8965.0,8730.87,9199.13,9433.27,1,0,Radar: nur beobachten,laufender Aktienrückkauf; ir.cocacolaep.com
+2026-12-23,UU.L,United Utilities Group plc,1505.0,1468.56,1541.44,1577.88,0,0,Radar: nur beobachten,Ofwat-Entscheid neutral laut Citi (16.12.); proactiveinvestors.com
+2026-12-23,HEN3.DE,Henkel AG & Co. KGaA (Vz.),85.68,84.15,87.21,88.74,0,1,Radar: nur beobachten,DZ Bank Kaufen->Halten (10.12.); aktiencheck.de
+2026-12-23,KGF.L,Kingfisher plc,353.1,342.26,363.94,374.79,1,0,Radar: nur beobachten,laufender Aktienrückkauf; londonstockexchange.com
+2026-12-23,SVT.L,Severn Trent plc,3182.0,3111.84,3252.16,3322.31,1,0,Radar: nur beobachten,Ofwat-Entscheid kleiner Pluspunkt laut Citi (16.12.); proactiveinvestors.com
+2026-12-23,DGE.L,Diageo plc,1899.0,1849.87,1948.13,1997.25,0,1,Radar: nur beobachten,RBC Outperform->Sector Perform (09.12.); defenseworld.net/optionfinance.fr
