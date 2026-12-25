@@ -8,3 +8,4 @@ date,ticker,name,close,stop,t1,t2,news_dafuer,news_dagegen,entscheidung,quellen
 2026-12-23,SVT.L,Severn Trent plc,3182.0,3111.84,3252.16,3322.31,1,0,Radar: nur beobachten,Ofwat-Entscheid kleiner Pluspunkt laut Citi (16.12.); proactiveinvestors.com
 2026-12-23,DGE.L,Diageo plc,1899.0,1849.87,1948.13,1997.25,0,1,Radar: nur beobachten,RBC Outperform->Sector Perform (09.12.); defenseworld.net/optionfinance.fr
 2026-12-24,KGF.L,Kingfisher plc,348.8,339.70,357.90,367.00,1,1,Radar: nur beobachten,"Dafür: laufender 300-Mio-GBP-Rückkauf (Käufe 14./15.12., tipranks); dagegen: Vistry-Warnung zum UK-Wohnungsmarkt drückt Heimwerker-Werte (kalkinemedia, 21.12.); Prognoseanhebung 24.11. außerhalb Fenster"
+2026-12-25,CLX,Clorox Company,103.70,100.19,107.21,110.71,0,0,Radar: nur beobachten,"Keine Faktoren dafür; Hintergrund Kosten-/Margendruck (Yahoo 24.12., nicht gezählt); 24.12. +2,1 % auf 105,84 $ (tradestie)"
