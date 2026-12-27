@@ -1,78 +1,79 @@
-# Backtest Fibonacci-Setups · 2026-12-20 08:15 UTC
+# Backtest Fibonacci-Setups · 2026-12-27 14:51 UTC
 
-Zeitraum 6y, 623 Titel, 161,804 Signaltage aus 16,439 Setups. Limit-Ausführungsquote 62 %. Gewinn = Ziel 1 (= 1 R, Abstand wie der Stop) vor dem Stop innerhalb von 60 Handelstagen. Altes Ziel (Swing-Extrem) erreichen nur 21.7 %.
+Zeitraum 6y, 760 Titel, 198,546 Signaltage aus 19,946 Setups. Limit-Ausführungsquote 62 %. Gewinn = Ziel 1 (= 1 R, Abstand wie der Stop) vor dem Stop innerhalb von 60 Handelstagen. Altes Ziel (Swing-Extrem) erreichen nur 21.6 %.
 
-**Basisquote:** 49.7 % aller ausgeführten Setups erreichen Ziel 1 vor dem Stop.
+**Basisquote:** 49.8 % aller ausgeführten Setups erreichen Ziel 1 vor dem Stop.
 
-**Modellgüte außerhalb der Trainingszeit** (ab 2025-12-17, 31,274 Signale): AUC 0.533 (0,5 = Zufall), Brier 0.249.
-**Schwellen:** Aufnahme in die Top 10 ab 55%, Verbleib bis 51%.
+**Modellgüte außerhalb der Trainingszeit** (ab 2025-12-22, 38,381 Signale): AUC 0.535 (0,5 = Zufall), Brier 0.249.
+**Schwellen:** Aufnahme in die Top 10 ab 57%, Verbleib bis 53%.
 
 ## Trefferquote nach übergeordnetem Trend (EMA 50/200)
 Long im Aufwärtstrend bzw. Short im Abwärtstrend = mit dem Trend.
 
 | rt                  |     n |   setups |   trefferquote |   avg_R |
 |:--------------------|------:|---------:|---------------:|--------:|
-| gegen Trend · long  | 16200 |     2256 |           51.5 |    0.02 |
-| gegen Trend · short | 33853 |     4230 |           47.7 |   -0.05 |
-| mit Trend · long    | 41797 |     5055 |           53.9 |    0.08 |
-| mit Trend · short   | 35449 |     4024 |           47   |   -0.06 |
-| seitwärts · long    | 15431 |     2783 |           52.7 |    0.05 |
-| seitwärts · short   | 19074 |     3099 |           44.9 |   -0.11 |
+| gegen Trend · long  | 20084 |     2756 |           51.9 |    0.03 |
+| gegen Trend · short | 41269 |     5112 |           47.6 |   -0.06 |
+| mit Trend · long    | 51334 |     6169 |           54.4 |    0.08 |
+| mit Trend · short   | 43433 |     4883 |           46.7 |   -0.07 |
+| seitwärts · long    | 18914 |     3347 |           52.7 |    0.05 |
+| seitwärts · short   | 23512 |     3791 |           45.4 |   -0.1  |
 
 ## Trefferquote nach EMA-Fächer (5>13>20>50>200, in Tradingrichtung, −1 … +1)
 
 | stack        |     n |   setups |   trefferquote |   avg_R |
 |:-------------|------:|---------:|---------------:|--------:|
-| klar dagegen | 68829 |    10129 |           49.3 |   -0.02 |
-| eher dagegen | 48817 |    10103 |           48.6 |   -0.03 |
-| eher dafür   | 28340 |     7844 |           49.9 |   -0.01 |
-| klar dafür   | 15818 |     4361 |           54   |    0.08 |
+| klar dagegen | 83777 |    12218 |           49.5 |   -0.02 |
+| eher dagegen | 59633 |    12233 |           48.9 |   -0.03 |
+| eher dafür   | 35344 |     9566 |           50   |   -0    |
+| klar dafür   | 19792 |     5354 |           53.4 |    0.07 |
 
 ## Umkehrkerze am Signaltag
 
 |   trigger |      n |   setups |   trefferquote |   avg_R |
 |----------:|-------:|---------:|---------------:|--------:|
-|         0 | 149160 |    16253 |           49.6 |   -0.01 |
-|         1 |  12644 |     7390 |           50.3 |   -0    |
+|         0 | 182995 |    19734 |           49.8 |   -0.01 |
+|         1 |  15551 |     9032 |           50.2 |   -0    |
 
 ## Kalibrierung außerhalb der Trainingszeit (vorhergesagt vs. eingetreten)
 
 | p             |     n |   setups |   trefferquote |   avg_R |
 |:--------------|------:|---------:|---------------:|--------:|
-| (-0.001, 0.4] |    68 |       31 |           42.6 |   -0.19 |
-| (0.4, 0.45]   |  3004 |      896 |           46.4 |   -0.09 |
-| (0.45, 0.5]   | 13032 |     2036 |           47.2 |   -0.07 |
-| (0.5, 0.55]   | 12061 |     1989 |           52.3 |    0.04 |
-| (0.55, 0.6]   |  2999 |      830 |           54   |    0.08 |
-| (0.6, 0.65]   |   110 |       64 |           52.7 |    0.04 |
+| (-0.001, 0.4] |   145 |       50 |           34.5 |   -0.34 |
+| (0.4, 0.45]   |  3884 |     1068 |           46.9 |   -0.07 |
+| (0.45, 0.5]   | 15677 |     2392 |           46.6 |   -0.08 |
+| (0.5, 0.55]   | 14272 |     2382 |           52.5 |    0.04 |
+| (0.55, 0.6]   |  4201 |     1003 |           53.9 |    0.08 |
+| (0.6, 0.65]   |   201 |       88 |           54.7 |    0.08 |
+| (0.65, 1.0]   |     1 |        1 |          100   |    1    |
 
 ## Modellgewichte (standardisiert, + = erhöht die Wahrscheinlichkeit)
 
 |                    |   Gewicht |
 |:-------------------|----------:|
-| is_short           |    -0.142 |
-| retrace            |    -0.114 |
-| x20_50_aligned     |    -0.061 |
-| ext_atr            |    -0.061 |
-| bench_aligned      |    -0.058 |
-| x50_200_aligned    |    -0.041 |
-| t1_atr             |    -0.034 |
-| rsi_side           |    -0.032 |
-| rs126              |    -0.031 |
-| rsi2_side          |    -0.02  |
-| x5_13_turn         |    -0.018 |
-| conf_ema           |    -0.015 |
-| zone_dist_abs      |    -0.01  |
-| d200_atr           |    -0.009 |
-| atr_pct            |    -0.005 |
-| rsi_turn           |     0.003 |
-| trigger            |     0.009 |
-| slope200           |     0.022 |
-| crv                |     0.035 |
-| trend_aligned      |     0.036 |
-| trend_against      |     0.04  |
-| zone_in            |     0.044 |
-| bars_since_extreme |     0.057 |
-| stack              |     0.071 |
+| is_short           |    -0.155 |
+| retrace            |    -0.109 |
+| bench_aligned      |    -0.068 |
+| x50_200_aligned    |    -0.064 |
+| x20_50_aligned     |    -0.058 |
+| ext_atr            |    -0.055 |
+| rsi_side           |    -0.053 |
+| t1_atr             |    -0.051 |
+| rs126              |    -0.034 |
+| x5_13_turn         |    -0.017 |
+| conf_ema           |    -0.016 |
+| rsi2_side          |    -0.009 |
+| zone_dist_abs      |    -0.008 |
+| atr_pct            |    -0.007 |
+| rsi_turn           |     0.001 |
+| trigger            |     0.005 |
+| slope200           |     0.012 |
+| d200_atr           |     0.023 |
+| trend_against      |     0.025 |
+| trend_aligned      |     0.034 |
+| zone_in            |     0.037 |
+| crv                |     0.04  |
+| stack              |     0.068 |
+| bars_since_extreme |     0.072 |
 
 Hinweis: heutiges Index-Universum (Survivorship Bias), Gebühren und Spreads nicht berücksichtigt.
