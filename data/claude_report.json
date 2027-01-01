@@ -1,6 +1,6 @@
 {
  "date": "04.01.2027",
- "market_line": "01.01.2027 USA Neutral (S&P 7.266 < SMA200 7.405) · DE Risk-on (DAX 26.585 > 25.155) · EU Risk-on · VIX 17,7 · Kurse Schluss 30.12. · Börsen heute zu, nächster Handelstag Mo 04.01.",
+ "market_line": "USA Neutral (S&P 7.266 < SMA200 7.405) · DE/EU Risk-on · VIX 17,7 · Kurse 30.12. · nächster Handelstag Mo 04.01.",
  "base_rate": 49.8,
  "summary": "2 Einstiege (Evergy, Keurig Dr Pepper Long), 4 Limits am Zonenrand (Illinois Tool Works, Arch Capital, American Electric Power Long; MTU Short), 4 beobachten. Rebound-Radar: keine Einstiege.",
  "removed": [
@@ -161,7 +161,7 @@
    "t2": 293.9,
    "crv": 2.58,
    "weeks": "ca. 1 Wo.",
-   "instrument": "KO-Put, KO ≥ 374,47 (max. 8x) oder Short direkt",
+   "instrument": "KO-Put, KO ≥ 374,47 (max. 8x)",
    "comment": "Chart 46 % · 4 Chartgründe · 2 News-Faktoren. Chart: Zone trifft EMA 20 (333.88); Zone trifft EMA 50 (340.32); EMA-Fächer klar in Tradingrichtung; offenes Gap in der Zone. Einstieg 335,21. Ziel 1 319,22 (-4.8 %), Ziel 2 309,54 (-7.7 %, Fib 38,2 % bis Swing-Extrem), Ziel 3 293,90 (-12.3 %). Stop 351,20 (+4.8 %).",
    "risks": "Short-Squeeze, falls MTU bis 15.01. auf Melrose verzichtet; Bernstein-Ziel 460 €",
    "news": "Dafür: Rothschild Redburn Sell, Ziel 300 € (16.12.); Melrose-Übernahmeprüfung (18.12., Kurs −8,8 %), bräuchte ca. 5 Mrd. € Kapitalerhöhung + Schulden (aktiencheck/DZ 19.–21.12.). Kein Faktor klar dagegen."
